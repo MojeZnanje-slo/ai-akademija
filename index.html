@@ -1,0 +1,2827 @@
+<!DOCTYPE html>
+<html lang="sl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Akademija za poslovne uporabnike: 24 × 45 min | MojeZnanje.si</title>
+  <meta name="description" content="AI Akademija za poslovne uporabnike na portalu MojeZnanje.si: 24 praktičnih delavnic po 45 minut za merljiv prihranek 3+ ur tedensko, varno delo s podatki in dokazljivo AI pismenost po EU AI Actu. Izvajalec: Housing Co. d.o.o." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mzBlue: {
+              DEFAULT: '#004b93',
+              dark: '#00356b',
+              light: '#eef5fc',
+            },
+            mzOrange: {
+              DEFAULT: '#f39200',
+              hover: '#d97f00',
+              light: '#fff5e6',
+            },
+            mzBg: '#f6f8fb',
+            mzText: '#0f172a',
+            mzMuted: '#475569',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: #0f172a;
+      background-color: #ffffff;
+    }
+    .visual-dot-grid {
+      background-image: radial-gradient(rgba(0, 75, 147, 0.09) 1px, transparent 1px);
+      background-size: 14px 14px;
+    }
+    /* Clean Print Stylesheet for AI Level & Benefits PDF Report */
+    @media print {
+      header, #hero, #mikroucenje, #izzivi, #sklopi, #katalog, #kontakt, footer,
+      .no-print, #workshopModal, #toastContainer, #quizIntroCard, #quizActiveCard {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      #preizkus {
+        padding: 0 !important;
+        background: #ffffff !important;
+        border: none !important;
+      }
+      #printReportHeader {
+        display: flex !important;
+      }
+      #quizResultCard {
+        display: block !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+      .print-avoid-break {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-mzOrange-light selection:text-mzBlue overflow-x-hidden">
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-3">
+        <!-- Brand Logo (Unaltered MZ logo.png) -->
+        <a href="#hero" class="flex items-center gap-3 shrink-0">
+          <div class="bg-white rounded-xl p-1 flex items-center">
+            <img
+              src="MZ logo.png"
+              alt="MojeZnanje.si"
+              class="h-12 w-auto object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+            />
+            <span class="hidden items-center text-xl font-extrabold tracking-tight text-mzBlue">
+              MojeZnanje<span class="text-mzOrange">.si</span>
+            </span>
+          </div>
+          <div class="hidden sm:block border-l border-slate-200 pl-3">
+            <span class="block text-[11px] font-bold uppercase tracking-wider text-mzOrange">Mikroučenje · 24 × 45 min</span>
+            <span class="block text-sm font-extrabold text-mzBlue leading-tight">AI Akademija · Housing Co. d.o.o.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-mzMuted">
+          <a href="#mikroucenje" class="hover:text-mzBlue transition-colors">Mikroučenje 24×45</a>
+          <a href="#sklopi" class="hover:text-mzBlue transition-colors">4 sklopi</a>
+          <a href="#preizkus" class="hover:text-mzBlue transition-colors">Preizkus AI znanja</a>
+          <a href="#katalog" class="hover:text-mzBlue transition-colors">Katalog 24 delavnic</a>
+          <a href="#kontakt" class="hover:text-mzBlue transition-colors">Povpraševanje</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-2.5">
+          <a
+            href="#preizkus"
+            class="hidden sm:inline-flex items-center gap-2 bg-mzOrange hover:bg-mzOrange-hover text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all"
+          >
+            <span>Preizkus AI znanja</span>
+          </a>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            onclick="toggleMobileMenu()"
+            class="lg:hidden p-2.5 rounded-xl text-mzMuted hover:text-mzBlue hover:bg-mzBlue-light transition-colors cursor-pointer"
+            aria-label="Odpri navigacijo"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-100">
+        <div class="flex flex-col gap-1.5 text-sm font-semibold text-mzMuted">
+          <a href="#mikroucenje" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">Mikroučenje 24×45</a>
+          <a href="#sklopi" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">4 sklopi</a>
+          <a href="#preizkus" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">Preizkus AI znanja</a>
+          <a href="#katalog" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">Katalog 24 delavnic</a>
+          <a href="#kontakt" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl bg-mzOrange-light text-mzOrange-hover font-bold">Povpraševanje</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="hero" class="relative overflow-hidden bg-gradient-to-br from-mzBlue via-[#004080] to-mzBlue-dark text-white">
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-white/5 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-28 -left-24 w-96 h-96 rounded-full bg-mzOrange/15 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mzOrange/20 border border-mzOrange/40 text-mzOrange-light text-xs font-bold tracking-wider uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-mzOrange"></span>
+            MIKROUČENJE NA MOJEZNANJE.SI · 24 DELAVNIC × 45 MINUT
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+            AI Akademija za poslovne uporabnike: <span class="text-mzOrange">24 praktičnih delavnic po 45 minut</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-blue-100 leading-relaxed mb-8 max-w-2xl">
+            Spremenite umetno inteligenco v osebnega asistenta vsakega zaposlenega. Sistematično mikroučenje 1× tedensko po 45 minut brez motenja delovnega procesa prinaša merljiv prihranek časa (3+ ure tedensko), varno delo s podatki in dokazljivo AI pismenost po EU AI Actu.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a
+              href="#preizkus"
+              class="inline-flex items-center gap-2.5 bg-mzOrange hover:bg-mzOrange-hover text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-black/20 transition-all"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              Preveri svojo raven AI znanja
+            </a>
+            <a
+              href="#katalog"
+              class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/35 font-semibold px-6 py-3.5 rounded-xl transition-all"
+            >
+              Prelistaj vseh 24 delavnic (45 min)
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual: Mikroučenje Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-7 shadow-2xl">
+            <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/15 mb-5">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-mzOrange-light">Ritem učenja ob delu</span>
+                <h2 class="text-lg sm:text-xl font-extrabold text-white mt-0.5">24 tednov · 24 delavnic · 45 min / teden</h2>
+              </div>
+              <div class="w-14 h-14 rounded-2xl bg-mzOrange text-white font-extrabold flex flex-col items-center justify-center shrink-0 shadow-lg">
+                <span class="text-lg leading-none">45</span>
+                <span class="text-[10px] font-bold uppercase tracking-wide mt-0.5">min</span>
+              </div>
+            </div>
+
+            <!-- 4-Step Formula Chain -->
+            <div class="space-y-3 mb-5">
+              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
+                <span class="w-8 h-8 rounded-xl bg-mzOrange text-white text-xs font-extrabold flex items-center justify-center shrink-0">01</span>
+                <div class="text-sm">
+                  <span class="font-bold text-white">Znanje (45 min)</span>
+                  <span class="block text-xs text-blue-100">V živo ali s posnetkom v videoteki MojeZnanje.si</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
+                <span class="w-8 h-8 rounded-xl bg-white text-mzBlue text-xs font-extrabold flex items-center justify-center shrink-0">02</span>
+                <div class="text-sm">
+                  <span class="font-bold text-white">Ponavljanje</span>
+                  <span class="block text-xs text-blue-100">Utrjevanje in knjižnica preizkušenih promptov</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
+                <span class="w-8 h-8 rounded-xl bg-blue-300 text-mzBlue-dark text-xs font-extrabold flex items-center justify-center shrink-0">03</span>
+                <div class="text-sm">
+                  <span class="font-bold text-white">3 kratka vprašanja</span>
+                  <span class="block text-xs text-blue-100">Hiter preizkus znanja in merljiv napredek</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
+                <span class="w-8 h-8 rounded-xl bg-emerald-500 text-white text-xs font-extrabold flex items-center justify-center shrink-0">04</span>
+                <div class="text-sm">
+                  <span class="font-bold text-white">Avtomatski certifikat</span>
+                  <span class="block text-xs text-blue-100">Dokazilo za HR evidenco in EU AI Act pismenost</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tools Strip -->
+            <div class="pt-4 border-t border-white/15">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-blue-200 mb-2">Praktično delo v vodilnih AI orodjih</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">ChatGPT</span>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">M365 Copilot</span>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">Claude</span>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">Gemini</span>
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">NotebookLM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 KPI Metrics Strip -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-extrabold text-mzOrange">24 delavnic</div>
+          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">1× tedensko, sistematično od osnov do AI agentov</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-extrabold text-white">45 minut</div>
+          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Kratka srečanja brez motenja delovnega procesa</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-extrabold text-mzOrange">3+ ure / teden</div>
+          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Merljiv prihranek časa pri vsakodnevnem delu</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
+          <div class="text-xl sm:text-2xl font-extrabold text-white">10 oddelkov</div>
+          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Prilagojeni primeri za vse poslovne funkcije</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5 sm:col-span-2 lg:col-span-1">
+          <div class="text-xl sm:text-2xl font-extrabold text-emerald-300">EU AI Act</div>
+          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Certifikat kot dokazilo o AI pismenosti za HR</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MICROLEARNING 24x45 SECTION ==================== -->
+  <section id="mikroucenje" class="py-16 lg:py-20 bg-mzBg border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
+          Moč mikroučenja · 24 × 45 minut
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-mzBlue mb-3">
+          Zakaj mikroučenje 24 × 45 minut deluje bolje od celodnevnih seminarjev?
+        </h2>
+        <p class="text-mzMuted text-sm sm:text-base">
+          Prava digitalna preobrazba ne nastane na enem 8-urnem predavanju, temveč skozi dosleden tedenski ritem kratkih, 100 % praktičnih delavnic, ki takoj spremenijo delovne navade.
+        </p>
+      </div>
+
+      <!-- Comparison Cards: 8h Seminar vs Microlearning 24x45 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-14">
+        <!-- Left: Classic 8-Hour Seminar -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between gap-3 mb-5 pb-4 border-b border-slate-100">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Klasični pristop</span>
+              <h3 class="text-xl font-extrabold text-mzText mt-0.5">Celodnevni 8-urni seminar</h3>
+            </div>
+            <span class="w-11 h-11 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </span>
+          </div>
+          <ul class="space-y-3.5 text-sm text-mzMuted">
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✕</span>
+              <span><strong>Preobremenjenost z informacijami:</strong> Po 8 urah teorije si udeleženci zapomnijo le delček snovi in se vrnejo k starim navadam.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✕</span>
+              <span><strong>Izpad celotnega delovnega dne:</strong> Težko usklajevanje terminov za ekipe v operativi, prodaji in proizvodnji.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✕</span>
+              <span><strong>Brez spremljanja in utrjevanja:</strong> Enkraten dogodek ne sledi hitremu razvoju AI orodij in ne nudi sprotnega preverjanja znanja.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✕</span>
+              <span><strong>Težje dokazljiva AI pismenost:</strong> Težko je dokazati redno usposabljanje različnih oddelkov po zahtevah EU AI Acta.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: Microlearning 24 x 45 min -->
+        <div class="bg-gradient-to-br from-mzBlue to-mzBlue-dark text-white rounded-3xl p-6 sm:p-8 shadow-lg border border-mzBlue relative overflow-hidden">
+          <div class="pointer-events-none absolute -top-12 -right-12 w-44 h-44 rounded-full bg-mzOrange/20 blur-2xl"></div>
+          <div class="relative flex items-center justify-between gap-3 mb-5 pb-4 border-b border-white/15">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-mzOrange-light">Program MojeZnanje.si</span>
+              <h3 class="text-xl font-extrabold text-white mt-0.5">Mikroučenje: 45 min tedensko × 24 tednov</h3>
+            </div>
+            <span class="w-11 h-11 rounded-2xl bg-mzOrange text-white flex items-center justify-center shrink-0 shadow">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </span>
+          </div>
+          <ul class="relative space-y-3.5 text-sm text-blue-50">
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-mzOrange text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
+              <span><strong>Takojšnja uporaba naslednji dan:</strong> Vsak teden ena konkretna tema in ena nova delovna navada neposredno na lastnih datotekah.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-mzOrange text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
+              <span><strong>Nič izpada dela v podjetju:</strong> 45 minut tedensko se brez težav vključi v delovnik vseh oddelkov brez celodnevne odsotnosti.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-mzOrange text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
+              <span><strong>V živo ali kadarkoli v videoteki MojeZnanje.si:</strong> Če zaposleni manjka na terminu v živo, delavnico in test opravi takrat, ko ima čas.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-mzOrange text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
+              <span><strong>Kumulativni učinek skozi 24 tednov:</strong> Postopen prehod od varnih osnov in Excela do lastnih oddelčnih AI agentov in merljivega ROI.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 4-Step MojeZnanje.si Methodology -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-mzOrange">Preizkušena metodologija MojeZnanje.si</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-mzBlue mt-1">
+              Kako poteka vsaka od 24 mini delavnic?
+            </h3>
+          </div>
+          <span class="inline-flex items-center gap-2 text-xs font-bold text-mzBlue bg-mzBlue-light px-3.5 py-1.5 rounded-full self-start md:self-auto">
+            Znanje (45 min) → Ponavljanje → 3 vprašanja → Certifikat
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-mzBlue text-white text-xs font-extrabold">01 · Znanje</span>
+                <span class="text-xs font-bold text-mzOrange">45 min</span>
+              </div>
+              <h4 class="text-base font-extrabold text-mzText mb-2">Znanje (45 min)</h4>
+              <p class="text-xs text-mzMuted leading-relaxed">
+                V živo ali posnetek v videoteki MojeZnanje.si – 100 % praktični pisarniški primeri v orodjih ChatGPT, M365 Copilot, Claude, Gemini in NotebookLM.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-mzOrange text-white text-xs font-extrabold">02 · Ponavljanje</span>
+                <span class="text-xs font-bold text-mzBlue">Praksa</span>
+              </div>
+              <h4 class="text-base font-extrabold text-mzText mb-2">Ponavljanje</h4>
+              <p class="text-xs text-mzMuted leading-relaxed">
+                Interaktivno utrjevanje na MojeZnanje.si in knjižnica preizkušenih promptov za takojšnjo uporabo ter izdelavo lastnih predlog na delovnem mestu.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-mzBlue text-white text-xs font-extrabold">03 · Preizkus</span>
+                <span class="text-xs font-bold text-mzOrange">3 vprašanja</span>
+              </div>
+              <h4 class="text-base font-extrabold text-mzText mb-2">Preizkus znanja</h4>
+              <p class="text-xs text-mzMuted leading-relaxed">
+                3 kratka vprašanja po vsaki delavnici za hitro preverjanje usvajanja vsebin in merljiv napredek posameznika ter ekipe.
+              </p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-extrabold">04 · Certifikat</span>
+                <span class="text-xs font-bold text-emerald-700">EU AI Act</span>
+              </div>
+              <h4 class="text-base font-extrabold text-mzText mb-2">Avtomatski certifikat</h4>
+              <p class="text-xs text-mzMuted leading-relaxed">
+                Osebni certifikat za vsak opravljen mini tečaj – uradna sledljivost za HR evidenco in podpora dokazljivi AI pismenosti (EU AI Act).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHALLENGES, HR VALUE & IMPLEMENTATION ==================== -->
+  <section id="izzivi" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <!-- Challenges & HR Value Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- 3 Challenges -->
+        <div class="bg-mzBg rounded-3xl p-6 sm:p-8 border border-slate-200">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-3">
+            Izzivi pri uvajanju AI v podjetjih
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-mzText mb-6">Zakaj ad-hoc uporaba AI ni dovolj?</h3>
+          <div class="space-y-4">
+            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-xl bg-mzBlue-light text-mzBlue font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
+              <div>
+                <h4 class="text-sm font-extrabold text-mzText">Znanje ostaja pri posameznikih</h4>
+                <p class="text-xs text-mzMuted mt-1 leading-relaxed">AI pogosto uporabljajo predvsem posamezni navdušenci, medtem ko celotne ekipe potrebujejo skupne, poenotene osnove.</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
+              <div>
+                <h4 class="text-sm font-extrabold text-mzText">Občutljivi podatki v javnih orodjih</h4>
+                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Nenadzorovan vnos poslovnih skrivnosti, pogodb in osebnih podatkov v javna orodja ustvarja resna varnostna in GDPR tveganja.</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-xl bg-mzOrange-light text-mzOrange-hover font-extrabold text-sm flex items-center justify-center shrink-0">03</span>
+              <div>
+                <h4 class="text-sm font-extrabold text-mzText">Zahteve glede AI pismenosti</h4>
+                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Evropski Akt o umetni inteligenci (EU AI Act) odpira vprašanje dokazljive usposobljenosti in odgovorne uporabe AI pri delu.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Benefits for HR & Management -->
+        <div class="bg-mzBlue-light/60 rounded-3xl p-6 sm:p-8 border border-blue-200/80">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzBlue bg-white border border-blue-200 px-3 py-1 rounded-full mb-3">
+            Vrednost za HR in vodstvo
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-mzBlue mb-6">Kaj podjetje pridobi z AI Akademijo?</h3>
+          <div class="space-y-4">
+            <div class="bg-white rounded-2xl p-4 border border-blue-100 flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-xl bg-mzBlue text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </span>
+              <div>
+                <h4 class="text-sm font-extrabold text-mzText">Sistematičen razvoj kompetenc</h4>
+                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Skupna učna pot za različne ravni predznanja in vseh 10 poslovnih vlog – od osnov do postopnega nadgrajevanja znanja.</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-blue-100 flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-xl bg-mzOrange text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                </svg>
+              </span>
+              <div>
+                <h4 class="text-sm font-extrabold text-mzText">Merljiv napredek</h4>
+                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Kratek preizkus znanja po vsaki 45-minutni delavnici omogoča jasen vpogled v usvajanje vsebin na ravni oddelkov.</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-blue-100 flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </span>
+              <div>
+                <h4 class="text-sm font-extrabold text-mzText">Dokazila o usposabljanju za HR evidenco</h4>
+                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Avtomatsko izdani osebni certifikati podpirajo kadrovsko evidenco izobraževanj ter izkazovanje AI pismenosti.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Step Implementation Strip -->
+      <div class="bg-mzBg rounded-3xl p-6 sm:p-8 border border-slate-200">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+          <h3 class="text-lg sm:text-xl font-extrabold text-mzBlue">Enostaven začetek izvedbe v 3 korakih</h3>
+          <span class="text-xs font-semibold text-mzMuted">Cilj: samozavestnejša ekipa in odgovornejša uporaba AI</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-mzBlue text-white font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
+            <div>
+              <h4 class="text-sm font-extrabold text-mzText">Dogovor o udeležencih</h4>
+              <p class="text-xs text-mzMuted mt-1">Opredelimo oddelke, ciljne skupine in trenutno raven predznanja v podjetju.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-mzOrange text-white font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
+            <div>
+              <h4 class="text-sm font-extrabold text-mzText">Uskladitev tedenskega termina (45 min)</h4>
+              <p class="text-xs text-mzMuted mt-1">Določimo optimalen tedenski termin v živo ter uredimo dostop do videoteke in gradiv na MojeZnanje.si.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">03</span>
+            <div>
+              <h4 class="text-sm font-extrabold text-mzText">Potrditev začetka in spremljanje napredka</h4>
+              <p class="text-xs text-mzMuted mt-1">Določimo nosilca programa, spremljamo udeležbo, opravljene teste in izdane certifikate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4 MODULES OVERVIEW ==================== -->
+  <section id="sklopi" class="py-16 bg-mzBg border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
+          Celovita učna pot 24 mini tečajev
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-mzBlue mb-3">
+          4 vsebinski sklopi – od osnov do lastnih AI agentov
+        </h2>
+        <p class="text-mzMuted text-sm sm:text-base">
+          Kliknite na posamezni sklop za takojšnje filtriranje delavnic v spodnjem katalogu.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Sklop 1 -->
+        <button
+          type="button"
+          onclick="filterByModuleAndScroll(1)"
+          class="text-left group bg-white hover:bg-mzBlue-light border border-slate-200 hover:border-mzBlue/40 rounded-2xl p-6 transition-all shadow-sm hover:shadow-md cursor-pointer flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-mzBlue text-white">Sklop 1</span>
+              <span class="text-xs font-bold text-mzMuted">Delavnice 1–4</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-mzText group-hover:text-mzBlue mb-2 leading-snug">
+              Temelji učinkovite in varne uporabe AI v podjetju
+            </h3>
+            <p class="text-xs text-mzMuted leading-relaxed">
+              Hiter začetek (3+ ure prihranka/teden), formula za prompte brez halucinacij, GDPR/varnost podatkov in M365 Copilot v praksi.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
+            <span>4 delavnice × 45 min</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+          </div>
+        </button>
+
+        <!-- Sklop 2 -->
+        <button
+          type="button"
+          onclick="filterByModuleAndScroll(2)"
+          class="text-left group bg-white hover:bg-mzBlue-light border border-slate-200 hover:border-mzBlue/40 rounded-2xl p-6 transition-all shadow-sm hover:shadow-md cursor-pointer flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-mzBlue text-white">Sklop 2</span>
+              <span class="text-xs font-bold text-mzMuted">Delavnice 5–9</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-mzText group-hover:text-mzBlue mb-2 leading-snug">
+              Podatki, Excel, analitika in poenostavitev poročanja
+            </h3>
+            <p class="text-xs text-mzMuted leading-relaxed">
+              Excel formule in makri, Executive Summary, odkrivanje trendov, 100-stranski PDF/pogodbe z NotebookLM in zapisniki sestankov v 5 min.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
+            <span>5 delavnic × 45 min</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+          </div>
+        </button>
+
+        <!-- Sklop 3 -->
+        <button
+          type="button"
+          onclick="filterByModuleAndScroll(3)"
+          class="text-left group bg-white hover:bg-mzOrange-light/60 border border-slate-200 hover:border-mzOrange/50 rounded-2xl p-6 transition-all shadow-sm hover:shadow-md cursor-pointer flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-mzOrange text-white">Sklop 3</span>
+              <span class="text-xs font-bold text-mzMuted">Delavnice 10–19</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-mzText group-hover:text-mzBlue mb-2 leading-snug">
+              AI po poslovnih funkcijah in oddelkih
+            </h3>
+            <p class="text-xs text-mzMuted leading-relaxed">
+              10 specializiranih delavnic: Finance/Računovodstvo, Proizvodnja/Operativa, Nabava, B2B Prodaja, Marketing/PR, HR, Podpora strankam, Administracija, Pravo/Compliance in Vodstvo.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
+            <span>10 delavnic × 45 min</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+          </div>
+        </button>
+
+        <!-- Sklop 4 -->
+        <button
+          type="button"
+          onclick="filterByModuleAndScroll(4)"
+          class="text-left group bg-white hover:bg-mzBlue-light border border-slate-200 hover:border-mzBlue/40 rounded-2xl p-6 transition-all shadow-sm hover:shadow-md cursor-pointer flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-mzBlue text-white">Sklop 4</span>
+              <span class="text-xs font-bold text-mzMuted">Delavnice 20–24</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-mzText group-hover:text-mzBlue mb-2 leading-snug">
+              Optimizacija procesov, avtomatizacija in prihodnost AI
+            </h3>
+            <p class="text-xs text-mzMuted leading-relaxed">
+              Lean As-Is/To-Be, ponovljivi AI Workflows, AI agenti brez programiranja, uvajanje AI kulture in ROI ter AI Update &amp; EU AI Act.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
+            <span>5 delavnic × 45 min</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE AI KNOWLEDGE ASSESSMENT ==================== -->
+  <section id="preizkus" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Print-Only PDF Report Header -->
+      <div id="printReportHeader" class="hidden items-center justify-between border-b-2 border-mzBlue pb-4 mb-6">
+        <div class="flex items-center gap-4">
+          <img src="MZ logo.png" alt="MojeZnanje.si" class="h-12 w-auto object-contain" onerror="this.style.display='none';" />
+          <div>
+            <h1 class="text-xl font-extrabold text-mzBlue">Poročilo: Ocena ravni AI znanja &amp; koristi AI Akademije</h1>
+            <p class="text-xs text-mzMuted">AI Akademija (24 × 45 min) | Housing Co. d.o.o., Verovškova 55a, 1000 Ljubljana | www.MojeZnanje.si</p>
+          </div>
+        </div>
+        <div class="text-right text-xs text-mzMuted">
+          <div id="printDateText" class="font-semibold text-mzText"></div>
+          <div id="printDeptText" class="font-bold text-mzBlue mt-0.5"></div>
+        </div>
+      </div>
+
+      <!-- Section Heading (hidden in print) -->
+      <div class="text-center max-w-3xl mx-auto mb-10 no-print">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
+          Diagnostika ravni znanja · 3 minute
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-mzBlue mb-3">
+          Preizkus AI znanja: Kje ste danes in kaj pridobite s 24 delavnicami?
+        </h2>
+        <p class="text-mzMuted text-sm sm:text-base">
+          Preizkus <strong>ne izloča delavnic</strong> – vseh 24 kratkih srečanj po 45 minut tvori celovito mikroučno pot. Rezultat natančno oceni vašo trenutno raven AI pismenosti in pokaže konkretne koristi, ki jih prav na tej ravni pridobite z akademijo.
+        </p>
+      </div>
+
+      <!-- STEP 1: INTRO & DEPARTMENT SELECTION -->
+      <div id="quizIntroCard" class="bg-mzBg rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm no-print">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-mzText">1. Izberite svoje delovno področje</h3>
+            <p class="text-xs sm:text-sm text-mzMuted mt-1">
+              Izbor uporabimo za personalizacijo opisa konkretnih koristi AI Akademije za vaš oddelek.
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold text-mzBlue bg-white border border-blue-200 px-3 py-1.5 rounded-full self-start sm:self-auto">
+            12 vprašanj · 4 stebri AI
+          </span>
+        </div>
+
+        <div id="deptGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mb-8">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs text-mzMuted">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-mzBlue"></span>Osnove &amp; Prompting</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-500"></span>Varnost &amp; EU AI Act</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>Podatki &amp; Dokumenti</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-mzOrange"></span>Procesi &amp; AI agenti</span>
+          </div>
+
+          <button
+            type="button"
+            onclick="startAssessment()"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl text-sm font-extrabold text-white bg-mzOrange hover:bg-mzOrange-hover shadow-md transition-all cursor-pointer"
+          >
+            Začni 3-minutni preizkus AI znanja (12 vprašanj)
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2: ACTIVE 12-QUESTION QUIZ -->
+      <div id="quizActiveCard" class="hidden bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-md no-print">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <span id="qPillarBadge" class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-mzBlue-light text-mzBlue">
+            Steber 1: Osnove &amp; Prompting
+          </span>
+          <span id="qCounterText" class="text-xs font-extrabold text-mzMuted">
+            Vprašanje 1 od 12
+          </span>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mb-7">
+          <div id="qProgressBar" class="h-full bg-mzOrange rounded-full transition-all duration-300" style="width: 8.33%;"></div>
+        </div>
+
+        <h3 id="qText" class="text-lg sm:text-xl font-extrabold text-mzText leading-snug mb-6"></h3>
+
+        <div id="qOptionsContainer" class="space-y-3 mb-8"></div>
+
+        <div class="pt-5 border-t border-slate-100 flex items-center justify-between gap-3">
+          <button
+            id="qPrevBtn"
+            type="button"
+            onclick="prevQuizQuestion()"
+            class="px-4 py-2.5 rounded-xl text-sm font-semibold text-mzMuted hover:text-mzBlue hover:bg-slate-100 transition-colors cursor-pointer"
+          >
+            &larr; Nazaj
+          </button>
+          <button
+            id="qNextBtn"
+            type="button"
+            onclick="nextQuizQuestion()"
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-mzBlue hover:bg-mzBlue-dark transition-all cursor-pointer"
+          >
+            Naprej &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3: DIAGNOSTIC REPORT (AI LEVEL + CONCRETE BENEFITS OF ALL 24 WORKSHOPS) -->
+      <div id="quizResultCard" class="hidden space-y-6">
+        <!-- Top Level & Score Overview -->
+        <div class="bg-mzBg rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm print-avoid-break">
+          <div class="flex flex-col md:flex-row items-center gap-7 pb-7 border-b border-slate-200/80">
+            <!-- Circular Donut Chart -->
+            <div class="relative w-36 h-36 shrink-0 flex items-center justify-center">
+              <svg class="w-36 h-36 -rotate-90" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" stroke="#e2e8f0" stroke-width="11" fill="none" />
+                <circle
+                  id="scoreDonutCircle"
+                  cx="60"
+                  cy="60"
+                  r="50"
+                  stroke="#f39200"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                  fill="none"
+                  stroke-dasharray="314.16"
+                  stroke-dashoffset="314.16"
+                  class="transition-all duration-700"
+                />
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                <span id="resScorePct" class="text-3xl font-extrabold text-mzBlue leading-none">0%</span>
+                <span id="resScoreFrac" class="text-xs font-bold text-mzMuted mt-1">0 / 12</span>
+              </div>
+            </div>
+
+            <!-- Level Description -->
+            <div class="flex-1 text-center md:text-left">
+              <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 mb-2">
+                <span id="resLevelTag" class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-mzBlue text-white">
+                  Raven 1
+                </span>
+                <span id="resDeptTag" class="text-xs font-bold px-3 py-1 rounded-full bg-white border border-slate-200 text-mzMuted">
+                  Področje
+                </span>
+              </div>
+              <h3 id="resLevelTitle" class="text-xl sm:text-2xl font-extrabold text-mzText leading-snug mb-2"></h3>
+              <p class="text-xs font-bold uppercase tracking-wider text-mzOrange mb-1">Kaj pomeni vaša raven:</p>
+              <p id="resLevelMeaning" class="text-sm text-mzMuted leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- 4 Pillars Breakdown -->
+          <div class="mt-6">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-mzBlue mb-3.5">Uspešnost po 4 stebrih AI pismenosti</h4>
+            <div id="resPillarBars" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+        </div>
+
+        <!-- Concrete Benefits of the 24 x 45 min Workshops at This Level -->
+        <div class="bg-white rounded-3xl border-2 border-mzBlue/20 p-6 sm:p-8 shadow-sm print-avoid-break">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-mzOrange">Prilagojeno vaši ravni znanja</span>
+              <h3 class="text-xl font-extrabold text-mzBlue mt-0.5">
+                Konkretne koristi 24 delavnic (po 45 min) za vas
+              </h3>
+            </div>
+            <span class="text-xs font-bold px-3 py-1 rounded-full bg-mzBlue-light text-mzBlue self-start sm:self-auto">
+              Celoten program: 24 × 45 min
+            </span>
+          </div>
+
+          <div id="resBenefitsList" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- 4 Level-Specific Benefits Rendered via JS -->
+          </div>
+        </div>
+
+        <!-- Personalized Department Impact & Annual Time Savings Estimate -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 print-avoid-break">
+          <div class="lg:col-span-7 bg-mzBlue-light/70 rounded-3xl border border-blue-200 p-6">
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-8 h-8 rounded-xl bg-mzBlue text-white flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </span>
+              <h4 id="resDeptHeading" class="text-base font-extrabold text-mzBlue">Poudarek za vaše delovno področje</h4>
+            </div>
+            <p id="resDeptBenefit" class="text-sm text-mzText leading-relaxed mb-3"></p>
+            <div id="resDeptWorkshops" class="text-xs font-semibold text-mzBlue bg-white/80 rounded-xl px-3.5 py-2.5 border border-blue-100"></div>
+          </div>
+
+          <div class="lg:col-span-5 bg-gradient-to-br from-mzOrange to-mzOrange-hover text-white rounded-3xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-orange-100">Ocena donosnosti mikroučenja</span>
+              <div class="text-3xl sm:text-4xl font-extrabold mt-1">150+ ur / leto</div>
+              <p class="text-xs sm:text-sm text-orange-50 mt-2 leading-relaxed">
+                Potencialni letni prihranek časa na zaposlenega ob dosledni uporabi AI (3+ ure prihranka tedensko ob le 45 minutah učenja na teden).
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/25 text-xs font-semibold text-white flex items-center justify-between">
+              <span>Vložek: 24 × 45 min (18 ur)</span>
+              <span class="px-2 py-0.5 rounded-md bg-white/20 font-extrabold">8× povrnjen čas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible Review of All 12 Answers -->
+        <div class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm no-print">
+          <button
+            type="button"
+            onclick="toggleAnswersReview()"
+            class="w-full px-6 py-4 flex items-center justify-between gap-3 text-left hover:bg-mzBg transition-colors cursor-pointer"
+          >
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-xl bg-mzBlue-light text-mzBlue flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                </svg>
+              </span>
+              <div>
+                <div class="text-sm font-extrabold text-mzText">Poglej razlago mojih odgovorov (vseh 12 vprašanj)</div>
+                <div class="text-xs text-mzMuted">Preverite pravilne rešitve in kratke strokovne napotke iz programa.</div>
+              </div>
+            </div>
+            <svg id="reviewChevron" class="w-5 h-5 text-mzMuted transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="answersReviewPanel" class="hidden border-t border-slate-200 p-6 bg-mzBg/50 space-y-3.5"></div>
+        </div>
+
+        <!-- Result Action Buttons -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 no-print">
+          <div class="flex flex-wrap gap-3">
+            <button
+              type="button"
+              onclick="printAssessmentReport()"
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-bold text-mzBlue bg-white border-2 border-mzBlue hover:bg-mzBlue-light transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+              </svg>
+              Natisni / Shrani poročilo (PDF)
+            </button>
+            <button
+              type="button"
+              onclick="restartAssessment()"
+              class="px-5 py-3 rounded-xl text-sm font-bold text-mzMuted bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer"
+            >
+              Ponovi preizkus
+            </button>
+          </div>
+
+          <button
+            type="button"
+            onclick="transferResultToInquiry()"
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-mzOrange hover:bg-mzOrange-hover shadow-sm transition-all cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            Prenesi rezultat v povpraševanje
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CATALOG OF ALL 24 WORKSHOPS ==================== -->
+  <section id="katalog" class="py-16 lg:py-20 bg-mzBg border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
+            Celovit program · 24 delavnic po 45 minut
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-mzBlue">
+            Katalog vseh 24 delavnic AI Akademije
+          </h2>
+          <p class="text-mzMuted text-sm sm:text-base mt-1">
+            Vsaka delavnica traja natanko 45 minut (v živo ali v videoteki MojeZnanje.si) in se zaključi s konkretnim praktičnim rezultatom.
+          </p>
+        </div>
+
+        <!-- Search Box -->
+        <div class="relative w-full lg:w-96">
+          <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input
+            id="catalogSearch"
+            type="text"
+            oninput="renderCatalog()"
+            placeholder="Išči po naslovu, oddelku ali temi (npr. Excel, HR, NotebookLM, 8D)..."
+            class="w-full pl-11 pr-4 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none transition-all"
+          />
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap gap-2 mb-8" id="catalogTabs">
+        <button type="button" onclick="setCatalogFilter(0)" data-mod="0" class="catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-colors cursor-pointer bg-mzBlue text-white shadow-sm">
+          Vseh 24 delavnic
+        </button>
+        <button type="button" onclick="setCatalogFilter(1)" data-mod="1" class="catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer bg-white text-mzMuted border border-slate-200 hover:bg-mzBlue-light hover:text-mzBlue">
+          Sklop 1: Temelji (1–4)
+        </button>
+        <button type="button" onclick="setCatalogFilter(2)" data-mod="2" class="catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer bg-white text-mzMuted border border-slate-200 hover:bg-mzBlue-light hover:text-mzBlue">
+          Sklop 2: Podatki &amp; Excel (5–9)
+        </button>
+        <button type="button" onclick="setCatalogFilter(3)" data-mod="3" class="catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer bg-white text-mzMuted border border-slate-200 hover:bg-mzBlue-light hover:text-mzBlue">
+          Sklop 3: Po oddelkih (10–19)
+        </button>
+        <button type="button" onclick="setCatalogFilter(4)" data-mod="4" class="catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer bg-white text-mzMuted border border-slate-200 hover:bg-mzBlue-light hover:text-mzBlue">
+          Sklop 4: Procesi &amp; AI agenti (20–24)
+        </button>
+      </div>
+
+      <!-- 24 Workshops Grid -->
+      <div id="catalogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered immediately on load -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="catalogEmpty" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200">
+        <p class="text-sm font-bold text-mzText">Za iskani pojem ni bilo najdenih delavnic.</p>
+        <button type="button" onclick="resetCatalogSearch()" class="mt-3 text-xs font-bold text-mzBlue hover:underline cursor-pointer">
+          Ponastavi iskanje in pokaži vseh 24 delavnic
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CORPORATE INQUIRY & CONTACT ==================== -->
+  <section id="kontakt" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Provider Block -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
+              Korporativna ponudba
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-mzBlue mb-3">
+              Zagotovite svojemu podjetju AI prednost na portalu MojeZnanje.si
+            </h2>
+            <p class="text-sm text-mzMuted leading-relaxed">
+              V 24 tednih po 45 minut tedensko opremite vse oddelke s praktičnim znanjem, knjižnico promptov, stalnim dostopom do videoteke in uradnimi certifikati za HR evidenco ter skladnost z EU AI Actom.
+            </p>
+          </div>
+
+          <div class="bg-mzBg rounded-3xl p-6 border border-slate-200 space-y-4">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-mzBlue">Izvajalec programa</h3>
+            <div class="space-y-3.5 text-sm text-mzText">
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-mzOrange shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                </svg>
+                <div>
+                  <div class="font-extrabold">Housing Co. d.o.o.</div>
+                  <div class="text-mzMuted">Verovškova 55a, 1000 Ljubljana</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-mzOrange shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <a href="mailto:sales@housing.si" class="font-bold text-mzBlue hover:underline">sales@housing.si</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-mzOrange shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                </svg>
+                <div class="flex items-center gap-2.5 font-semibold">
+                  <a href="https://www.housing.si" target="_blank" rel="noopener" class="text-mzBlue hover:underline">www.housing.si</a>
+                  <span class="text-slate-300">·</span>
+                  <a href="https://www.mojeznanje.si" target="_blank" rel="noopener" class="text-mzBlue hover:underline">www.MojeZnanje.si</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Inquiry Form -->
+        <div class="lg:col-span-7 bg-mzBg rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+            <h3 class="text-lg font-extrabold text-mzText">Pošljite povpraševanje za AI Akademijo</h3>
+            <span id="quizAttachedBadge" class="hidden text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+              ✓ Rezultat preizkusa je priložen
+            </span>
+          </div>
+
+          <form id="inquiryForm" onsubmit="handleInquirySubmit(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inqName" class="block text-xs font-bold text-mzMuted mb-1.5">Ime in priimek *</label>
+                <input id="inqName" type="text" required placeholder="Ana Novak" class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none" />
+              </div>
+              <div>
+                <label for="inqCompany" class="block text-xs font-bold text-mzMuted mb-1.5">Podjetje / Organizacija *</label>
+                <input id="inqCompany" type="text" required placeholder="Podjetje d.o.o." class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inqEmail" class="block text-xs font-bold text-mzMuted mb-1.5">Poslovna e-pošta *</label>
+                <input id="inqEmail" type="email" required placeholder="ime.priimek@podjetje.si" class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none" />
+              </div>
+              <div>
+                <label for="inqParticipants" class="block text-xs font-bold text-mzMuted mb-1.5">Okvirno število udeležencev</label>
+                <input id="inqParticipants" type="text" placeholder="npr. 30 zaposlenih" class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none" />
+              </div>
+            </div>
+
+            <div>
+              <label for="inqMessage" class="block text-xs font-bold text-mzMuted mb-1.5">Opombe, želeni termin ali rezultat preizkusa</label>
+              <textarea
+                id="inqMessage"
+                rows="5"
+                placeholder="Npr. zanimamo se za celotno 24-tedensko izvedbo AI Akademije (45 min tedensko) z dostopom do videoteke MojeZnanje.si..."
+                class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none"
+              ></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+              <button
+                type="button"
+                onclick="copyInquiryToClipboard()"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-bold text-mzBlue bg-white border border-slate-300 hover:bg-mzBlue-light transition-colors cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Kopiraj povpraševanje v odložišče
+              </button>
+
+              <button
+                type="submit"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-mzOrange hover:bg-mzOrange-hover shadow-sm transition-all cursor-pointer"
+              >
+                Odpri e-pošto (sales@housing.si)
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation Panel -->
+          <div id="inquiryConfirmation" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900">
+            <div class="font-extrabold mb-1">Povpraševanje je pripravljeno!</div>
+            <p class="leading-relaxed">
+              Če se vaš e-poštni program ni odprl samodejno, kliknite
+              <a id="directMailtoLink" href="mailto:sales@housing.si" class="underline font-bold text-mzBlue">tukaj za neposredno odprtje e-pošte za sales@housing.si</a>
+              ali uporabite gumb za kopiranje povpraševanja v odložišče.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-mzBg border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <div class="bg-white p-1.5 rounded-xl border border-slate-200/80">
+            <img
+              src="MZ logo.png"
+              alt="MojeZnanje.si"
+              class="h-11 w-auto object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+            />
+            <span class="hidden items-center text-lg font-extrabold text-mzBlue">
+              MojeZnanje<span class="text-mzOrange">.si</span>
+            </span>
+          </div>
+          <div class="text-xs text-mzMuted">
+            <div class="font-extrabold text-mzText">AI Akademija za poslovne uporabnike: 24 mini tečajev (24 × 45 min)</div>
+            <div>Housing Co. d.o.o., Verovškova 55a, 1000 Ljubljana</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 text-xs font-semibold text-mzMuted">
+          <a href="mailto:sales@housing.si" class="text-mzBlue hover:underline font-bold">sales@housing.si</a>
+          <span>·</span>
+          <a href="https://www.housing.si" target="_blank" rel="noopener" class="hover:text-mzBlue">www.housing.si</a>
+          <span>·</span>
+          <a href="https://www.mojeznanje.si" target="_blank" rel="noopener" class="hover:text-mzBlue">www.MojeZnanje.si</a>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-slate-200 text-center md:text-left text-[11px] text-slate-500">
+        Usposabljanje podpira AI pismenost, ne nadomešča presoje pravne skladnosti.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== WORKSHOP DETAIL MODAL ==================== -->
+  <div id="workshopModal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 relative">
+      <!-- Modal Header -->
+      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-slate-200 px-6 py-4 flex items-start justify-between gap-4 z-10">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span id="modalCode" class="text-xs font-extrabold px-2.5 py-0.5 rounded-md bg-mzBlue text-white">DELAVNICA 01</span>
+            <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-md bg-mzOrange text-white">45 min</span>
+            <span id="modalModuleBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-mzBlue-light text-mzBlue">Sklop 1</span>
+          </div>
+          <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold text-mzText leading-snug"></h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeModal()"
+          class="p-2 rounded-xl text-slate-400 hover:text-mzText hover:bg-slate-100 transition-colors cursor-pointer shrink-0"
+          aria-label="Zapri okno"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-5 text-sm text-mzText">
+        <!-- SVG Illustration Banner -->
+        <div id="modalVisualBanner" class="rounded-2xl border border-slate-200/80 p-4 flex items-center justify-center visual-dot-grid overflow-hidden"></div>
+
+        <!-- Key Question -->
+        <div class="bg-mzBlue-light/80 rounded-2xl p-4 border border-blue-100">
+          <div class="text-xs font-bold uppercase tracking-wider text-mzBlue mb-1">Ključno vprašanje</div>
+          <p id="modalQuestion" class="text-sm sm:text-base font-bold text-mzBlue-dark leading-relaxed"></p>
+        </div>
+
+        <!-- Description -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-mzBlue mb-1.5">Podrobni opis delavnice</h4>
+          <p id="modalDesc" class="text-mzMuted leading-relaxed"></p>
+        </div>
+
+        <!-- Target Audience -->
+        <div class="bg-mzBg rounded-2xl p-4 border border-slate-200/80">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-mzMuted mb-1">Komu je namenjena</h4>
+          <p id="modalAudience" class="text-sm font-semibold text-mzText"></p>
+        </div>
+
+        <!-- 5 Content Bullets -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-mzBlue mb-2.5">Vsebina delavnice po točkah</h4>
+          <ul id="modalContent" class="space-y-2 text-mzMuted list-disc list-inside leading-relaxed"></ul>
+        </div>
+
+        <!-- Practical Result -->
+        <div class="bg-mzOrange-light rounded-2xl p-4 border border-orange-200">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-mzOrange-hover mb-1">Praktični rezultat</h4>
+          <p id="modalResult" class="text-sm font-bold text-mzText leading-relaxed"></p>
+        </div>
+
+        <!-- Microlearning Footer Strip -->
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/80 text-xs text-mzMuted flex flex-wrap gap-x-6 gap-y-1.5">
+          <span><strong>Trajanje:</strong> 45 min (v živo ali videoteka MojeZnanje.si)</span>
+          <span><strong>Formula:</strong> Znanje → Ponavljanje → 3 vprašanja → Certifikat</span>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="sticky bottom-0 bg-white border-t border-slate-200 px-6 py-4 flex items-center justify-between gap-3">
+        <button
+          type="button"
+          onclick="closeModal()"
+          class="px-5 py-2.5 rounded-xl text-sm font-bold text-mzMuted bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer"
+        >
+          Zapri
+        </button>
+        <a
+          href="#kontakt"
+          onclick="closeModal()"
+          class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-mzOrange hover:bg-mzOrange-hover transition-colors"
+        >
+          Povpraševanje za AI Akademijo &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // =========================================================================
+    // 1. MODULES & ALL 24 WORKSHOPS DATA (01 TO 24)
+    // =========================================================================
+    const MODULES = {
+      1: { short: 'Sklop 1: Temelji', name: 'Sklop 1: Temelji učinkovite in varne uporabe AI v podjetju', badgeClass: 'bg-mzBlue-light text-mzBlue' },
+      2: { short: 'Sklop 2: Podatki & Excel', name: 'Sklop 2: Podatki, Excel, analitika in poenostavitev poročanja', badgeClass: 'bg-emerald-50 text-emerald-700' },
+      3: { short: 'Sklop 3: Po oddelkih', name: 'Sklop 3: AI po poslovnih funkcijah in oddelkih', badgeClass: 'bg-mzOrange-light text-mzOrange-hover' },
+      4: { short: 'Sklop 4: Procesi & AI agenti', name: 'Sklop 4: Optimizacija procesov, avtomatizacija in prihodnost AI', badgeClass: 'bg-indigo-50 text-indigo-700' }
+    };
+
+    const WORKSHOPS = [
+      {
+        num: '01', module: 1,
+        title: 'AI pri vsakodnevnem delu: Kje in kako začeti?',
+        question: 'Kako umetno inteligenco spremeniti v vsakodnevnega osebnega asistenta, ki vam prihrani vsaj 3 ure tedensko?',
+        desc: 'Umetna inteligenca ni več oddaljena prihodnost, temveč praktično orodje na vsakem službenem računalniku. Spoznali bomo vodilna orodja (ChatGPT, Microsoft Copilot, Claude, Gemini) in na konkretnih pisarniških primerih pokazali, kako v nekaj sekundah urediti e-pošto, povzeti dolge dopise in pospešiti pripravo vsakodnevnih dokumentov.',
+        audience: 'Vsem zaposlenim v podjetju, tudi tistim brez predhodnega znanja o umetni inteligenci.',
+        content: [
+          'Pregled aktualnih AI orodij za poslovno rabo (ChatGPT, Microsoft Copilot in ostali).',
+          'Pisanje, krajšanje in prilagajanje tona poslovnih e-sporočil.',
+          'Hitro povzemanje dolgih dokumentov, člankov in poročil.',
+          'Priprava izhodišč za sestanke, idejnih osnutkov in dopisov.',
+          'Kako prepoznati naloge na lastnem delovnem mestu, kjer AI prinese največji prihranek časa.'
+        ],
+        result: 'Vsak udeleženec identificira 3 do 5 konkretnih nalog iz svojega vsakodnevnega dela, kjer lahko takoj začne uporabljati AI.'
+      },
+      {
+        num: '02', module: 1,
+        title: 'Učinkovito delo z AI: Od povprečnih vprašanj do vrhunskih rezultatov',
+        question: 'Kako strukturirati navodila (prompte), da vam AI poda natančne, uporabne in preverljive odgovore?',
+        desc: 'Razlika med splošnim odgovorom in vrhunskim poslovnim izdelkom je v načinu podajanja navodil. Spoznali boste preprosto formulo za pisanje učinkovitih promptov, metode iterativnega izpopolnjevanja in načine za preprečevanje halucinacij.',
+        audience: 'Zaposlenim v vseh oddelkih, ki želijo izboljšati kakovost in hitrost dela z besedili ter podatki.',
+        content: [
+          'Anatomija odličnega poslovnega prompta: vloga, kontekst, naloga in želena oblika izpisa.',
+          'Iterativno delo z AI: kako s podvprašanji voditi pogovor do končnega izdelka.',
+          'Uporaba priloženih dokumentov in predlog kot vira konteksta.',
+          'Prepoznavanje omejitev AI in preprečevanje t. i. halucinacij.',
+          'Kritično preverjanje rezultatov pred uporabo v poslovni praksi.'
+        ],
+        result: 'Udeleženec si pripravi osebni nabor preizkušenih promptov za svoje najpogostejše delovne naloge.'
+      },
+      {
+        num: '03', module: 1,
+        title: 'Varna in odgovorna uporaba AI: Zaščita poslovnih in osebnih podatkov',
+        question: 'Katere podatke smete deliti z umetno inteligenco in kako zaščititi podjetje pred varnostnimi tveganji?',
+        desc: 'S širjenjem AI narašča tveganje nenamernega razkritja poslovnih skrivnosti, finančnih in osebnih podatkov. Na praktičnih primerih bomo razmejili varno in tvegano uporabo, spoznali anonimizacijo ter ključna pravila za vsakega zaposlenega.',
+        audience: 'Vsem zaposlenim, ki pri delu obravnavajo poslovno dokumentacijo, osebne podatke ali zaupne informacije.',
+        content: [
+          'Razlika med javnimi (brezplačnimi) in poslovnimi (Enterprise) različicami AI orodij.',
+          'Katere poslovne, finančne in osebne podatke (GDPR) je strogo prepovedano vnašati v javni AI.',
+          'Praktične tehnike anonimizacije dokumentov in tabel pred obdelavo z AI.',
+          'Varnostne grožnje, povezane z AI: napredni phishing, lažna predstavljanja (deepfake) in zlonamerna orodja.',
+          'Odgovornost uporabnika in upoštevanje internih pravil podjetja.'
+        ],
+        result: 'Zaposleni zna natančno presoditi, katere informacije lahko varno obdeluje z AI in kako podatke predhodno zaščititi.'
+      },
+      {
+        num: '04', module: 1,
+        title: 'Microsoft 365 Copilot v praksi: Pametnejše delo v Wordu, Outlooku in Teamsih',
+        question: 'Kako izkoristiti umetno inteligenco neposredno v programih, ki jih že uporabljate vsak dan?',
+        desc: 'Microsoft 365 Copilot prinaša AI neposredno v Teams, Outlook, Word in PowerPoint brez preklapljanja med okni. Zgoščen prikaz najbolj uporabnih funkcij za takojšen dvig osebne in timske produktivnosti.',
+        audience: 'Poslovnim uporabnikom okolja Microsoft 365, ki želijo pospešiti pisarniško komunikacijo in pripravo dokumentov.',
+        content: [
+          'Microsoft Teams in Copilot: avtomatski povzetki sestankov, izpis dogovorjenih nalog in odgovori na vprašanja v živo.',
+          'Outlook in Copilot: hitro čiščenje e-poštnega predala, povzemanje dolgih verig sporočil in priprava odgovorov.',
+          'Word in Copilot: ustvarjanje novih dokumentov iz obstoječih datotek, preoblikovanje odstavkov in povzemanje.',
+          'PowerPoint in Copilot: pretvorba Wordovega dokumenta v strukturirano predstavitev v nekaj klikih.',
+          'Kako Copilot varno črpa podatke znotraj vašega podjetniškega okolja (SharePoint, OneDrive).'
+        ],
+        result: 'Udeleženec obvlada ključne bližnjice in ukaze za uporabo Copilota pri sestankih, e-pošti in kreiranju dokumentov.'
+      },
+      {
+        num: '05', module: 2,
+        title: 'AI in Excel: Od zapletenih formul do urejenih tabel brez stresa',
+        question: 'Kako z umetno inteligenco rešiti vsak izziv v Excelu – tudi če ne poznate naprednih funkcij?',
+        desc: 'Uporabite AI kot osebnega Excel inštruktorja: v navadnem slovenskem jeziku opišite cilj, AI pa pripravi formulo (XLOOKUP, INDEX/MATCH, gnezdeni IF), odpravi napake v tabeli ali spiše VBA makro.',
+        audience: 'Vsem, ki pri delu uporabljajo Excel – od administracije in prodaje do financ in proizvodnje.',
+        content: [
+          'Generiranje in razlaga kompleksnih Excel formul z opisom v slovenskem jeziku.',
+          'Odkrivanje in odpravljanje napak v obstoječih tabelah (#N/A, #VALUE!, napačni sklici).',
+          'Hitro čiščenje, združevanje in preoblikovanje neurejenih podatkov (datumi, šifre, besedila).',
+          'Pomoč AI pri postavitvi vrtilnih tabel (Pivot Tables) in pogojnem oblikovanju.',
+          'Ustvarjanje preprostih VBA makrov za avtomatizacijo klikov brez znanja programiranja.'
+        ],
+        result: 'Udeleženec zna s pomočjo AI v manj kot minuti sestaviti poljubno Excel formulo in očistiti neurejen izvoz podatkov.'
+      },
+      {
+        num: '06', module: 2,
+        title: 'Poenostavitev poslovnega poročanja in priprava vodstvenih povzetkov',
+        question: 'Kako surove podatke in dolge tabele v nekaj minutah spremeniti v jasno, prepričljivo poslovno poročilo?',
+        desc: 'Poenostavite celoten cikel tedenskega, mesečnega in kvartalnega poročanja – od združevanja podatkov do pisanja strukturiranih vodstvenih povzetkov (Executive Summary) z jasnimi ugotovitvami in ukrepi.',
+        audience: 'Vodjem oddelkov, analitikom, projektnim vodjem, komercialistom in vsem, ki redno pripravljajo poslovna poročila.',
+        content: [
+          'Pretvorba surovih podatkov in alinej v strukturirano poslovno poročilo.',
+          'Pisanje jasnih vodstvenih povzetkov (Executive Summary) s poudarkom na ključnih ugotovitvah.',
+          'Oblikovanje komentarjev ob odstopanjih (plan proti realizaciji) in utemeljevanje rezultatov.',
+          'Standardizacija predlog za redna tedenska in mesečna poročila s pomočjo AI.',
+          'Prilagajanje istega poročila različnim ciljnim skupinam (uprava, vodje oddelkov, zunanji partnerji).'
+        ],
+        result: 'Udeleženec izdela predlogo prompta, ki čas priprave njegovih rednih poročil skrajša za vsaj polovico.'
+      },
+      {
+        num: '07', module: 2,
+        title: 'Hitra analiza podatkov in odkrivanje trendov z AI',
+        question: 'Kako iz poslovnih tabel izluščiti ključne vzorce, anomalije in napovedi brez naprednega statističnega znanja?',
+        desc: 'Varno (anonimizirano) naložite poslovne tabele o prodaji, stroških, zalogah ali reklamacijah in se s podatki pogovarjajte v naravnem jeziku za odkrivanje trendov, sezonskih nihanj in grafičnih prikazov.',
+        audience: 'Zaposlenim v prodaji, nabavi, financah, kontrolingu in operativi, ki želijo odločitve podpreti s podatki.',
+        content: [
+          'Priprava in anonimizacija podatkovne tabele pred uvozom v analitično AI orodje.',
+          'Postavljanje pravih analitičnih vprašanj: iskanje korelacij, trendov in anomalij v podatkih.',
+          'Izdelava preglednih grafov in vizualizacij neposredno prek pogovora z AI.',
+          'Primerjalna analiza obdobij (YoY, MoM) in segmentacija podatkov (npr. po pravilu 80/20 – Pareto).',
+          'Kritična presoja in preverjanje točnosti izračunov, ki jih pripravi umetna inteligenca.'
+        ],
+        result: 'Udeleženec zna samostojno izvesti hitro analizo podatkovne tabele in iz nje pridobiti 3 ključne poslovne uvide z grafičnim prikazom.'
+      },
+      {
+        num: '08', module: 2,
+        title: 'Delo z obsežnimi dokumenti, pogodbami in tehnično dokumentacijo',
+        question: 'Kako v nekaj minutah preučiti 100-stranski razpis, tehnični priročnik ali pravilnik in v njem najti točno to, kar iščete?',
+        desc: 'Pametno branje in navzkrižna primerjava obsežnih PDF dokumentov, razpisov, predpisov in pogodb z orodji NotebookLM, Claude, ChatGPT in Copilot – izključno na podlagi priloženega vira s točnimi navedbami strani in členov.',
+        audience: 'Strokovnim sodelavcem, nabavnikom, pravnikom, tehnologom in vsem, ki delajo z obsežno dokumentacijo.',
+        content: [
+          'Nalaganje in obdelava obsežnih PDF, Word in spletnih dokumentov v AI orodjih.',
+          'Iskanje specifičnih informacij, pogojev, rokov in obveznosti v dolgih besedilih.',
+          'Primerjava dveh različic dokumenta ali ponudb različnih dobaviteljev v pregledni tabeli.',
+          'Uporaba orodja Google NotebookLM za gradnjo preverljive baze znanja iz internih priročnikov brez halucinacij.',
+          'Pretvorba kompleksnih strokovnih ali tehničnih besedil v preprosta navodila za sodelavce.'
+        ],
+        result: 'Udeleženec zna v nekaj minutah analizirati obsežen dokument, izvleči ključna tveganja ali zahteve in jih zbrati v pregledni tabeli.'
+      },
+      {
+        num: '09', module: 2,
+        title: 'AI pri vodenju projektov, sestankih in sledenju nalogam',
+        question: 'Od kaotičnih zapiskov s sestanka do strukturiranega zapisnika, časovnice in jasnih zadolžitev v 5 minutah.',
+        desc: 'AI prevzame administrativni del projektnega vodenja: pretvorba zapiskov ali transkripta v zapisnik z roki in nosilci nalog, izdelava projektnega načrta (WBS) in predvidevanje projektnih tveganj.',
+        audience: 'Projektnim vodjem, vodjem timov, koordinatorjem in vsem, ki organizirajo ali vodijo sestanke.',
+        content: [
+          'Pretvorba neurejenih zapiskov ali transkripta sestanka v pregleden zapisnik in seznam nalog (Action Items).',
+          'Pomoč AI pri razdelitvi projekta na faze, mejnike in delovne pakete.',
+          'Hitro sestavljanje e-sporočil za spremljanje napredka in opominjanje na roke.',
+          'Analiza projektnih tveganj: kako z AI predvideti ozka grla in pripraviti rezervne scenarije.',
+          'Poročanje o stanju projekta (Status Report) za vodstvo in naročnike.'
+        ],
+        result: 'Udeleženec osvoji pripravljen sistem, s katerim po vsakem sestanku v manj kot 5 minutah razpošlje strukturiran zapisnik in akcijski načrt.'
+      },
+      {
+        num: '10', module: 3,
+        title: 'AI za računovodje in finančnike: Manj ročnega dela, več nadzora',
+        question: 'Kako z umetno inteligenco pospešiti finančne analize, preverjanje podatkov in pripravo pojasnil k izkazom?',
+        desc: 'Spoznajte, kje AI računovodjem in finančnikom dejansko prihrani čas (in kje ga ne smemo uporabljati za slepo računanje): avtomatizacija tabel, odkrivanje neujemanj v knjižbah in hitro pisanje finančnih obrazložitev.',
+        audience: 'Računovodjem, knjigovodjem, finančnikom, kontrolerjem in vodjem financ.',
+        content: [
+          'Kako varno uporabljati AI v računovodstvu in financah ob strogem varovanju zaupnosti podatkov.',
+          'Pomoč AI pri usklajevanju postavk, iskanju neujemanj in podvojenih zapisov v preglednicah.',
+          'Hitro pisanje obrazložitev k bilancam, izkazom poslovnega izida in odstopanjem v proračunu (Budget vs. Actual).',
+          'Priprava jasnih odgovorov za vodstvo ali stranke glede davčnih, računovodskih in finančnih vprašanj.',
+          'Oblikovanje denarnih tokov (Cash Flow) in finančnih projekcij s pomočjo naprednih Excel ukazov, ki jih generira AI.'
+        ],
+        result: 'Udeleženec zna z AI hitro odkriti odstopanja v finančnih tabelah in pripraviti jedrnato finančno obrazložitev za vodstvo.'
+      },
+      {
+        num: '11', module: 3,
+        title: 'AI v proizvodnji in operativi: Optimizacija procesov, kakovosti in vzdrževanja',
+        question: 'Kako umetno inteligenco praktično uporabiti v proizvodnem podjetju – od delovnih navodil do analize zastojev?',
+        desc: 'Praktični prihranki časa za vodje proizvodnje, tehnologe, vzdrževalce in službo kakovosti: standardizirana delovna navodila (SOP), analiza zastojev in izmeta (Root Cause Analysis), metode 8D/5-Why ter predaja izmen.',
+        audience: 'Vodjem proizvodnje, tehnologom, inženirjem kakovosti (QA/QC), vodjem vzdrževanja in planerjem.',
+        content: [
+          'Hitra izdelava in posodabljanje standardnih delovnih navodil (SOP) ter varnostnih protokolov (tudi z večjezičnimi prevodi za tuje delavce).',
+          'Uporaba AI pri analizi kakovosti in reševanju reklamacij (metodi 5x Zakaj / 5-Why in priprava 8D poročil).',
+          'Analiza podatkov o zastojih strojev (OEE), izmetu in ozkih grlih v proizvodnji.',
+          'Pomoč pri načrtovanju preventivnega vzdrževanja in iskanju rešitev v obsežnih tehničnih priročnikih strojev.',
+          'Poenostavitev poročanja ob menjavi izmen in dnevnega operativnega spremljanja proizvodnje.'
+        ],
+        result: 'Udeleženec zna v 10 minutah pripraviti strukturirano 8D poročilo o reklamaciji ali jasno delovno navodilo za proizvodno linijo.'
+      },
+      {
+        num: '12', module: 3,
+        title: 'AI v nabavi in oskrbovalnih verigah: Boljša pogajanja in nadzor nad dobavitelji',
+        question: 'Kako z umetno inteligenco hitreje primerjati ponudbe, se pripraviti na pogajanja in zmanjšati nabavna tveganja?',
+        desc: 'AI kot analitični asistent nabavne službe v nekaj minutah primerja kompleksne ponudbe različnih dobaviteljev, izpostavi skrite stroške in plačilne pogoje ter pomaga pripraviti prepričljivo pogajalsko strategijo.',
+        audience: 'Nabavnikom, vodjem nabave, logistom in skrbnikom oskrbovalnih verig.',
+        content: [
+          'Hitra primerjava ponudb več dobaviteljev (cene, paritete Incoterms, dobavni roki, garancije) v enotni tabeli.',
+          'Priprava povpraševanj (RFQ/RFP) in tehničnih specifikacij s pomočjo AI.',
+          'Načrtovanje pogajalske strategije: simulacija pogajanj z AI in priprava argumentov za znižanje cen.',
+          'Ocena tveganj dobaviteljev in analiza tržnih gibanj surovin.',
+          'Avtomatizacija komunikacije z dobavitelji (reklamacije dobav, urgence, potrditve naročil).'
+        ],
+        result: 'Udeleženec pridobi predlogo za takojšnjo primerjavo ponudb in pripravo pogajalskih argumentov pred sestankom z dobaviteljem.'
+      },
+      {
+        num: '13', module: 3,
+        title: 'AI v B2B prodaji: Od priprave na stranko do zmagovalne ponudbe',
+        question: 'Kako zmanjšati čas prodajne administracije in povečati uspešnost zaključevanja poslov?',
+        desc: 'AI kot prodajni kopilot v vseh fazah prodajnega lijaka: od hitre priprave na prvi klic in razumevanja kupčeve panoge do personaliziranih sporočil, prepričljivih ROI ponudb in premagovanja ugovorov glede cene.',
+        audience: 'B2B prodajalcem, skrbnikom ključnih strank (KAM), komercialistom in vodjem prodaje.',
+        content: [
+          'Hitra raziskava potencialne stranke in njene panoge pred prodajnim sestankom v 3 minutah.',
+          'Pisanje visoko personaliziranih prodajnih sporočil (Outreach & Follow-up), ki dejansko dobijo odgovor.',
+          'Strukturiranje prepričljivih B2B ponudb in poslovnih predlogov s poudarkom na vrednosti za kupca (ROI).',
+          'Priprava na težke prodajne pogovore: premagovanje ugovorov kupcev s pomočjo AI simulacije.',
+          'Hitro povzemanje prodajnih sestankov za vnos v CRM sistem.'
+        ],
+        result: 'Udeleženec izdela lasten prodajni pomočnik za hitro pripravo na stranko in pisanje prodajnih ponudb.'
+      },
+      {
+        num: '14', module: 3,
+        title: 'AI v marketingu in korporativnem komuniciranju',
+        question: 'Kako ustvarjati kakovostne vsebine, kampanje in objave hitreje, ne da bi pri tem izgubili pristen glas podjetja?',
+        desc: 'Naučite AI slog in ton vaše blagovne znamke (Brand Voice), načrtujte celovite kampanje, reciklirajte eno vsebino za več kanalov (splet, LinkedIn, e-novice, PR) in analizirajte konkurenco brez generičnega tona.',
+        audience: 'Marketingašem, skrbnikom družbenih omrežij, PR strokovnjakom in produktnim vodjem.',
+        content: [
+          'Kako AI naučiti ton komunikacije vašega podjetja (Brand Voice), da besedila ne zvenijo umetno.',
+          'Načrtovanje vsebinskega koledarja in trženjskih kampanj za različne ciljne skupine (Buyer Personas).',
+          'Recikliranje vsebin: kako iz enega strokovnega članka ali webinarja v 10 minutah ustvariti 5 LinkedIn objav in e-novičnik.',
+          'Pisanje prodajno usmerjenih besedil za spletne strani (Landing Pages), oglase in sporočila za javnost (PR).',
+          'Uporaba AI za SEO optimizacijo in analizo tržnega pozicioniranja konkurence.'
+        ],
+        result: 'Udeleženec definira »Brand Voice« navodilo za svoje podjetje in pripravi večkanalni paket vsebin za izbrani produkt ali dogodek.'
+      },
+      {
+        num: '15', module: 3,
+        title: 'AI v kadrovski službi (HR): Sodobno zaposlovanje, onboarding in razvoj zaposlenih',
+        question: 'Kako z umetno inteligenco razbremeniti kadrovsko službo administracije in se posvetiti ljudem?',
+        desc: 'Pospešite pripravo zaposlitvenih oglasov, strukturiranih selekcijskih vprašanj, 30-60-90 dnevnih načrtov uvajanja (onboarding) ter internih anket ob strogem spoštovanju zasebnosti kandidatov in zaposlenih.',
+        audience: 'Kadrovikom, HR poslovnim partnerjem, vodjem kadrovskih služb in vodjem, ki zaposlujejo nove sodelavce.',
+        content: [
+          'Pisanje privlačnih in natančnih zaposlitvenih oglasov ter opisov delovnih mest.',
+          'Priprava strukturiranih vprašanj in praktičnih nalog za selekcijske razgovore glede na iskane kompetence.',
+          'Izdelava strukturiranega 30-60-90 dnevnega onboarding načrta za nove sodelavce.',
+          'Pomoč pri pripravi kompetenčnih modelov, vprašalnikov za letne razgovore in internih pravilnikov.',
+          'Etična in varna uporaba AI v kadrovskih procesih (varstvo osebnih podatkov in preprečevanje pristranskosti).'
+        ],
+        result: 'Udeleženec v živo pripravi zaposlitveni oglas, nabor selekcijskih vprašanj in onboarding načrt za izbrano delovno mesto.'
+      },
+      {
+        num: '16', module: 3,
+        title: 'AI v podpori strankam in reševanju reklamacij',
+        question: 'Kako na zahtevna vprašanja in pritožbe strank odgovarjati hitreje, bolj strokovno in vedno mirno?',
+        desc: 'Kako z AI v nekaj sekundah oblikovati empatičen, strokoven odgovor na pritožbo, poenotiti odgovore celotne ekipe ter iz prejetih vprašanj strank hitro zgraditi pregledno bazo znanja (FAQ).',
+        audience: 'Zaposlenim v podpori strankam (Customer Support), skrbnikom reklamacij, komercialistom in servisnim službam.',
+        content: [
+          'Pretvorba jeznih ali nejasnih sporočil strank v jasen povzetek problema.',
+          'Pisanje empatičnih, profesionalnih in rešitveno usmerjenih odgovorov na reklamacije in pritožbe.',
+          'Gradnja in posodabljanje interne baze znanja ter pogostih vprašanj (FAQ) s pomočjo AI.',
+          'Večjezična podpora: hitro in kulturno prilagojeno komuniciranje s tujimi strankami v njihovem jeziku.',
+          'Analiza povratnih informacij strank za odkrivanje najpogostejših težav z izdelki ali storitvami.'
+        ],
+        result: 'Udeleženec si pripravi knjižnico predlog in promptov za hitro ter profesionalno reševanje zahtevnih situacij s strankami.'
+      },
+      {
+        num: '17', module: 3,
+        title: 'AI v administraciji in tajništvu: Pametna pisarna brez rutine',
+        question: 'Kako avtomatizirati vsakodnevno pisarniško korespondenco, organizacijo dogodkov in urejanje dokumentacije?',
+        desc: 'Praktični triki za pisanje rutinskih obvestil, vabil, dopisov uradom, vrhunsko prevajanje in pripravo kontrolnih seznamov, s katerimi rutinska pisarniška opravila zaključite v tretjini časa.',
+        audience: 'Poslovnim sekretarjem, vodjem pisarn (Office Managerjem), administratorjem in strokovnim asistentom.',
+        content: [
+          'Hitro sestavljanje uradnih dopisov, pooblastil, internih obvestil in vabil v brezhibni slovenščini.',
+          'Vrhunsko prevajanje in lektoriranje poslovnih besedil v tuje jezike z ohranjanjem pravega poslovnega tona.',
+          'Organizacija poslovnih dogodkov, sej in službenih potovanj s pomočjo AI kontrolnih seznamov in urnikov.',
+          'Pretvorba fotografij tabel, računov ali ročnih zapiskov v urejeno digitalno obliko (Word/Excel).',
+          'Urejanje in standardizacija internih navodil za delovanje pisarne.'
+        ],
+        result: 'Udeleženec osvoji nabor hitrih AI orodij in ukazov za vsakodnevno korespondenco, prevajanje in organizacijo pisarne.'
+      },
+      {
+        num: '18', module: 3,
+        title: 'AI pri pregledu pogodb, pravilnikov in skladnosti poslovanja (Compliance)',
+        question: 'Kako z umetno inteligenco hitreje pregledati pravna besedila, interne akte in preveriti skladnost z zahtevami?',
+        desc: 'AI kot prvi pomočnik za hiter pregled splošnih pogojev, NDA, dobaviteljskih pogodb in internih pravilnikov: takojšnje prepoznavanje tveganih členov, manjkajočih določb in neskladij ob obveznem strokovnem nadzoru.',
+        audience: 'Pravnikom v podjetjih, pooblaščencem za skladnost in varstvo podatkov (DPO), direktorjem in vodjem nabave/prodaje.',
+        content: [
+          'Hiter pregled pogodb (NDA, nabavne in prodajne pogodbe): iskanje tveganih klavzul, pogodbenih kazni in odpovednih rokov.',
+          'Primerjava prejete pogodbe z internimi standardi podjetja (kaj je spremenjeno ali izpuščeno).',
+          'Pomoč pri pripravi osnutkov internih pravilnikov, politik in navodil.',
+          'Povzemanje novosti v zakonodaji in panogi v razumljive točke za vodstvo in zaposlene.',
+          'Zlata pravila varnosti in obveznega človeškega strokovnega pregleda pri pravnih besedilih.'
+        ],
+        result: 'Udeleženec zna s pomočjo strukturiranega prompta v nekaj minutah opraviti prvi varnostni pregled osnutka pogodbe ali pravilnika.'
+      },
+      {
+        num: '19', module: 3,
+        title: 'AI za vodje in direktorje: Strateško razmišljanje, odločanje in vodenje ekip',
+        question: 'Kako umetno inteligenco uporabiti kot strateškega sogovornika (sparing partnerja) pri vodenju podjetja ali oddelka?',
+        desc: 'Zasnovano za srednji in višji menedžment: uporaba AI kot »hudičevega advokata« za preverjanje trdnosti poslovnih idej, pripravo strateških scenarijev ter kakovostno pripravo na zahtevne pogovore z zaposlenimi.',
+        audience: 'Direktorjem, članom uprav, vodjem oddelkov, poslovnih enot in timov.',
+        content: [
+          'AI kot strateški sparing partner: testiranje poslovnih odločitev, iskanje slepih peg in izdelava scenarijev.',
+          'Hitra priprava strateških analiz (SWOT, PESTEL, analiza poslovnih tveganj in priložnosti).',
+          'Pomoč vodji pri komunikaciji sprememb, postavljanju ciljev (OKR / KPI) in delegiranju nalog.',
+          'Priprava na zahtevne vodstvene pogovore, reševanje konfliktov in izvedbo rednih letnih razgovorov.',
+          'Kako kot vodja spremljati in spodbujati pametno uporabo AI v svoji ekipi.'
+        ],
+        result: 'Vodja osvoji nabor strateških promptov za pripravo odločitev, načrtovanje ciljev oddelka in vodenje zahtevnih pogovorov.'
+      },
+      {
+        num: '20', module: 4,
+        title: 'AI in optimizacija poslovnih procesov: Odkrivanje in odpravljanje ozkih grl',
+        question: 'Kako z umetno inteligenco analizirati potek dela v vašem oddelku in odpraviti nepotrebne korake?',
+        desc: 'Preden proces avtomatiziramo, ga optimiziramo. Naučite se obstoječi delovni proces (As-Is) opisati umetni inteligenci ter z njeno pomočjo prepoznati ozka grla, odvečne korake in vitki predlog (To-Be).',
+        audience: 'Vodjem oddelkov, procesnim vodjem, analitikom in vsem, ki želijo izboljšati učinkovitost dela v svoji ekipi.',
+        content: [
+          'Kako popisati obstoječi delovni proces (As-Is), da ga AI lahko analizira.',
+          'Identifikacija ozkih grl, ročnega prenašanja podatkov in nepotrebnih korakov potrjevanja.',
+          'Oblikovanje optimiziranega predloga procesa (To-Be) po načelih vitkega poslovanja (Lean).',
+          'Določitev točk v procesu, kjer lahko nalogo prevzame ali pospeši umetna inteligenca.',
+          'Izračun prihranka časa in priprava predloga izboljšave za vodstvo.'
+        ],
+        result: 'Udeleženec analizira en konkreten proces iz svojega dela in pripravi načrt za njegovo skrajšanje ter poenostavitev.'
+      },
+      {
+        num: '21', module: 4,
+        title: 'Od posameznih promptov do ponovljivih AI delovnih tokov (Workflows)',
+        question: 'Kako sestaviti zaporedje AI korakov, ki vsakič znova zagotovi vrhunski in poenoten rezultat za celoten oddelek?',
+        desc: 'Prehod od improviziranih enkratnih vprašanj k standardiziranim, ponovljivim verigam korakov (AI Workflows) in deljeni knjižnici promptov za ključne ponavljajoče se naloge oddelka.',
+        audience: 'Naprednejšim poslovnim uporabnikom, vodjem timov in koordinatorjem, ki želijo poenotiti kakovost dela.',
+        content: [
+          'Razlika med enkratnim pozivom (promptom) in strukturiranim delovnim tokom (AI Workflow).',
+          'Tehnika veriženja ukazov (Prompt Chaining): razdelitev kompleksne naloge na 3 do 4 obvladljive korake.',
+          'Ustvarjanje standardiziranih AI predlog s spremenljivkami za poenoteno delo celotnega oddelka.',
+          'Povezovanje različnih orodij v enoten delovni tok (npr. od izvoza iz ERP sistema prek AI analize do končne predstavitve).',
+          'Vzpostavitev interne knjižnice najboljših AI praks v podjetju.'
+        ],
+        result: 'Udeleženec sestavi večstopenjski ponovljivi AI delovni tok za eno ključnih ponavljajočih se nalog v svojem oddelku.'
+      },
+      {
+        num: '22', module: 4,
+        title: 'Uvod v AI agente in prilagojene pomočnike za podjetja',
+        question: 'Kako brez znanja programiranja ustvariti lastnega AI asistenta, ki pozna vaše interne dokumente, pravila in postopke?',
+        desc: 'Prikaz izdelave specializiranega AI pomočnika brez vrstice kode (Custom GPTs, Copilot agenti v Microsoft Copilot Studio, Claude Projects), opremljenega z vašimi pravilniki, katalogi in postopki.',
+        audience: 'Vodjem oddelkov, IT koordinatorjem, skrbnikom procesov in zaposlenim, ki želijo avtomatizirati specifična znanja.',
+        content: [
+          'Kaj so prilagojeni AI pomočniki in AI agenti ter kako se razlikujejo od običajnega klepetalnika.',
+          'Praktični prikaz izdelave lastnega AI pomočnika (v okolju Microsoft Copilot / ChatGPT) brez programiranja.',
+          'Kako agentu napisati sistemska navodila (System Instructions) in ga opremiti z interno bazo znanja.',
+          'Primeri najboljših internih AI agentov v podjetjih (HR pomočnik, IT Helpdesk asistent, prodajni svetovalec).',
+          'Varnostne omejitve, pravice dostopa in testiranje zanesljivosti internega AI agenta.'
+        ],
+        result: 'Udeleženec pripravi celotno zasnovo (navodila in nabor virov) za svojega prvega oddelčnega AI agenta.'
+      },
+      {
+        num: '23', module: 4,
+        title: 'Uvajanje AI v podjetju: Kako premagati odpor, organizirati delo in meriti učinke',
+        question: 'Kako poskrbeti, da zaposleni umetno inteligenco dejansko sprejmejo in uporabljajo v praksi ter kako izmeriti prihranek?',
+        desc: 'Preverjeni koraki za uspešno vpeljavo AI kulture v podjetje: interni AI ambasadorji, odprava strahov, jasen 1-stranski interni pravilnik (AI Policy), hitri piloti (Quick Wins) in merjenje ROI.',
+        audience: 'Vodstvu podjetij, HR vodjem, vodjem IT, projektnim vodjem digitalizacije in vodjem timov.',
+        content: [
+          'Najpogostejše ovire in strahovi zaposlenih ob uvajanju umetne inteligence ter kako jih nasloviti.',
+          'Vloga internih AI ambasadorjev in izmenjava dobrih praks med oddelki.',
+          'Kako pripraviti enostaven in jasen interni pravilnik (AI Policy) na eni strani A4.',
+          'Kako izbrati prave pilotne projekte s hitrimi in vidnimi rezultati (Quick Wins).',
+          'Merjenje učinkov uporabe AI: spremljanje prihranjenih ur, kakovosti in zadovoljstva zaposlenih.'
+        ],
+        result: 'Udeleženec pridobi praktični akcijski načrt za uspešno vpeljavo in spremljanje uporabe AI v svoji organizaciji ali oddelku.'
+      },
+      {
+        num: '24', module: 4,
+        title: 'AI Update: Najnovejši trendi, orodja in zahteve EU AI Acta v praksi',
+        question: 'Kaj je novega v svetu umetne inteligence in kaj morajo podjetja ter zaposleni vedeti o novi evropski regulativi?',
+        desc: 'Pregled najnovejših funkcionalnosti vodilnih orodij (ChatGPT, Microsoft Copilot), novih poslovnih primerov uporabe ter praktična razlaga obvezne »AI pismenosti« (AI Literacy) in označevanja AI vsebin po EU AI Actu.',
+        audience: 'Vsem zaposlenim, vodjem in odgovornim osebam, ki želijo ostati na tekočem z novostmi in zakonskimi zahtevami.',
+        content: [
+          'Pregled najpomembnejših novosti in nadgradenj v orodjih Microsoft Copilot, ChatGPT in ostalih vodilnih rešitvah.',
+          'Novi poslovni primeri uporabe (Use Cases), ki so se v zadnjih mesecih izkazali za najbolj učinkovite.',
+          'EU AI Act v praksi: kaj pomeni obvezna »AI pismenost« zaposlenih in katere prakse so prepovedane.',
+          'Pravila glede transparentnosti in označevanja vsebin, ustvarjenih z umetno inteligenco.',
+          'Pogled naprej: kako ohranjati konkurenčno prednost s stalnim nadgrajevanjem AI znanj v podjetju.'
+        ],
+        result: 'Udeleženec pozna najnovejše funkcionalnosti AI orodij in razume zakonske zahteve EU AI Acta za svoje delovno mesto.'
+      }
+    ];
+
+    // =========================================================================
+    // 2. 24 UNIQUE MULTICOLOR INLINE SVG ILLUSTRATIONS (01 TO 24)
+    // =========================================================================
+    const WORKSHOP_VISUALS = {
+      '01': {
+        bg: 'linear-gradient(135deg, #eef5fc 0%, #fff5e6 100%)',
+        tag: 'AI asistent',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="16" width="84" height="64" rx="10" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <path d="M26 26L62 48L98 26" stroke="#004b93" stroke-width="2" stroke-linecap="round"/>
+          <rect x="30" y="56" width="44" height="5" rx="2.5" fill="#93c5fd"/>
+          <rect x="30" y="65" width="32" height="5" rx="2.5" fill="#cbd5e1"/>
+          <circle cx="130" cy="48" r="23" fill="#004b93" stroke="#ffffff" stroke-width="2.5"/>
+          <path d="M130 33L133.5 44.5L145 48L133.5 51.5L130 63L126.5 51.5L115 48L126.5 44.5L130 33Z" fill="#f39200"/>
+          <rect x="92" y="10" width="44" height="18" rx="9" fill="#10b981"/>
+          <text x="114" y="22" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800" font-family="Inter, sans-serif">3+ h/ted</text>
+        </svg>`
+      },
+      '02': {
+        bg: 'linear-gradient(135deg, #eef2ff 0%, #eef5fc 100%)',
+        tag: 'Prompt formula',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="16" y="16" width="54" height="26" rx="7" fill="#004b93"/>
+          <text x="43" y="32" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800" font-family="Inter, sans-serif">VLOGA</text>
+          <rect x="16" y="52" width="54" height="26" rx="7" fill="#f39200"/>
+          <text x="43" y="68" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800" font-family="Inter, sans-serif">KONTEKST</text>
+          <path d="M72 29L94 46M72 65L94 50" stroke="#004b93" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="94" y="20" width="70" height="56" rx="10" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <rect x="104" y="32" width="40" height="5" rx="2.5" fill="#004b93"/>
+          <rect x="104" y="43" width="50" height="4" rx="2" fill="#94a3b8"/>
+          <rect x="104" y="52" width="36" height="4" rx="2" fill="#94a3b8"/>
+          <circle cx="152" cy="64" r="10" fill="#10b981"/>
+          <path d="M148 64L151 67L157 61" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>`
+      },
+      '03': {
+        bg: 'linear-gradient(135deg, #fef2f2 0%, #eef5fc 100%)',
+        tag: 'GDPR ščit',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M62 12L94 22V48C94 66 80 78 62 84C44 78 30 66 30 48V22L62 12Z" fill="#004b93" stroke="#ffffff" stroke-width="2"/>
+          <rect x="52" y="44" width="20" height="16" rx="4" fill="#f39200"/>
+          <path d="M56 44V38C56 34.7 58.7 32 62 32C65.3 32 68 34.7 68 38V44" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+          <rect x="104" y="18" width="58" height="60" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+          <rect x="112" y="27" width="42" height="12" rx="4" fill="#fee2e2"/>
+          <text x="133" y="36" text-anchor="middle" fill="#dc2626" font-size="8.5" font-weight="800" font-family="Inter, sans-serif">GDPR</text>
+          <rect x="112" y="46" width="38" height="6" rx="2" fill="#0f172a"/>
+          <rect x="112" y="57" width="28" height="6" rx="2" fill="#0f172a"/>
+          <text x="133" y="73" text-anchor="middle" fill="#004b93" font-size="7" font-weight="800" font-family="Inter, sans-serif">ANONIMIZIRANO</text>
+        </svg>`
+      },
+      '04': {
+        bg: 'linear-gradient(135deg, #eef2ff 0%, #fdf4ff 55%, #fff5e6 100%)',
+        tag: 'M365 Copilot',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g04" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#004b93"/>
+              <stop offset="55%" stop-color="#6366f1"/>
+              <stop offset="100%" stop-color="#f39200"/>
+            </linearGradient>
+          </defs>
+          <rect x="20" y="18" width="28" height="24" rx="6" fill="#2b579a"/>
+          <text x="34" y="34" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">W</text>
+          <rect x="20" y="52" width="28" height="24" rx="6" fill="#0f6cbd"/>
+          <text x="34" y="68" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">O</text>
+          <rect x="132" y="18" width="28" height="24" rx="6" fill="#5b5fc7"/>
+          <text x="146" y="34" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">T</text>
+          <rect x="132" y="52" width="28" height="24" rx="6" fill="#d24726"/>
+          <text x="146" y="68" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">P</text>
+          <line x1="48" y1="30" x2="70" y2="44" stroke="#93c5fd" stroke-width="2"/>
+          <line x1="48" y1="64" x2="70" y2="52" stroke="#93c5fd" stroke-width="2"/>
+          <line x1="132" y1="30" x2="110" y2="44" stroke="#c4b5fd" stroke-width="2"/>
+          <line x1="132" y1="64" x2="110" y2="52" stroke="#fdba74" stroke-width="2"/>
+          <circle cx="90" cy="48" r="22" fill="url(#g04)" stroke="#ffffff" stroke-width="2.5"/>
+          <path d="M90 35L93 45L103 48L93 51L90 61L87 51L77 48L87 45L90 35Z" fill="#ffffff"/>
+        </svg>`
+      },
+      '05': {
+        bg: 'linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%)',
+        tag: 'Excel & AI',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="14" width="140" height="26" rx="7" fill="#ffffff" stroke="#107c41" stroke-width="2"/>
+          <rect x="20" y="14" width="32" height="26" rx="7" fill="#107c41"/>
+          <text x="36" y="31" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-style="italic" font-family="Georgia, serif">fx</text>
+          <text x="58" y="31" fill="#107c41" font-size="10" font-weight="800" font-family="monospace">=XLOOKUP(AI)</text>
+          <rect x="22" y="48" width="88" height="34" rx="7" fill="#ffffff" stroke="#107c41" stroke-width="1.6"/>
+          <rect x="22" y="48" width="88" height="11" rx="4" fill="#d1fae5"/>
+          <line x1="51" y1="48" x2="51" y2="82" stroke="#a7f3d0" stroke-width="1.4"/>
+          <line x1="80" y1="48" x2="80" y2="82" stroke="#a7f3d0" stroke-width="1.4"/>
+          <circle cx="140" cy="65" r="18" fill="#004b93"/>
+          <path d="M140 53L142.8 62.2L152 65L142.8 67.8L140 77L137.2 67.8L128 65L137.2 62.2L140 53Z" fill="#f39200"/>
+        </svg>`
+      },
+      '06': {
+        bg: 'linear-gradient(135deg, #eef5fc 0%, #f8fafc 100%)',
+        tag: 'Executive Summary',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="16" width="52" height="64" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+          <rect x="26" y="26" width="36" height="4" rx="2" fill="#cbd5e1"/>
+          <rect x="26" y="35" width="30" height="4" rx="2" fill="#cbd5e1"/>
+          <rect x="26" y="44" width="34" height="4" rx="2" fill="#cbd5e1"/>
+          <rect x="26" y="53" width="24" height="4" rx="2" fill="#cbd5e1"/>
+          <path d="M76 48H96M91 42L97 48L91 54" stroke="#f39200" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="104" y="14" width="60" height="68" rx="8" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <rect x="104" y="14" width="60" height="16" rx="8" fill="#004b93"/>
+          <text x="134" y="25" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="800">POVZETEK</text>
+          <rect x="112" y="38" width="12" height="16" rx="2" fill="#f39200"/>
+          <rect x="128" y="34" width="12" height="20" rx="2" fill="#004b93"/>
+          <rect x="144" y="42" width="12" height="12" rx="2" fill="#10b981"/>
+          <rect x="112" y="62" width="44" height="4" rx="2" fill="#64748b"/>
+          <rect x="112" y="70" width="30" height="4" rx="2" fill="#94a3b8"/>
+        </svg>`
+      },
+      '07': {
+        bg: 'linear-gradient(135deg, #f0fdf4 0%, #eef5fc 100%)',
+        tag: 'Trendi & Pareto',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="12" width="140" height="72" rx="10" fill="#ffffff" stroke="#004b93" stroke-width="1.8"/>
+          <rect x="32" y="52" width="14" height="22" rx="3" fill="#bfdbfe"/>
+          <rect x="52" y="42" width="14" height="32" rx="3" fill="#60a5fa"/>
+          <rect x="72" y="34" width="14" height="40" rx="3" fill="#004b93"/>
+          <rect x="92" y="46" width="14" height="28" rx="3" fill="#f39200"/>
+          <rect x="112" y="26" width="14" height="48" rx="3" fill="#10b981"/>
+          <path d="M39 46L59 36L79 28L99 40L119 20L142 24" stroke="#f39200" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="119" cy="20" r="4.5" fill="#f39200" stroke="#ffffff" stroke-width="1.5"/>
+          <text x="142" y="72" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">80/20</text>
+        </svg>`
+      },
+      '08': {
+        bg: 'linear-gradient(135deg, #eef2ff 0%, #e0f2fe 100%)',
+        tag: 'NotebookLM & PDF',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="22" y="20" width="56" height="64" rx="6" fill="#dbeafe" stroke="#004b93" stroke-width="1.5"/>
+          <rect x="30" y="14" width="58" height="66" rx="7" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <rect x="38" y="24" width="42" height="12" rx="3" fill="#fee2e2"/>
+          <text x="59" y="33" text-anchor="middle" fill="#dc2626" font-size="8.5" font-weight="800">100 STR.</text>
+          <rect x="38" y="43" width="38" height="4" rx="2" fill="#94a3b8"/>
+          <rect x="38" y="52" width="30" height="4" rx="2" fill="#cbd5e1"/>
+          <rect x="38" y="61" width="36" height="4" rx="2" fill="#94a3b8"/>
+          <circle cx="122" cy="46" r="22" fill="#ffffff" stroke="#f39200" stroke-width="2.5"/>
+          <line x1="138" y1="62" x2="152" y2="76" stroke="#f39200" stroke-width="4" stroke-linecap="round"/>
+          <text x="122" y="44" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">ČLEN</text>
+          <text x="122" y="55" text-anchor="middle" fill="#10b981" font-size="8.5" font-weight="800">[1][2]</text>
+        </svg>`
+      },
+      '09': {
+        bg: 'linear-gradient(135deg, #f0f9ff 0%, #fff7ed 100%)',
+        tag: 'Zapisnik v 5 min',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="14" width="140" height="68" rx="10" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <rect x="30" y="24" width="14" height="14" rx="4" fill="#10b981"/>
+          <path d="M33.5 31L36 33.5L40.5 28.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+          <rect x="50" y="27" width="46" height="8" rx="4" fill="#004b93"/>
+          <rect x="30" y="45" width="14" height="14" rx="4" fill="#f39200"/>
+          <rect x="64" y="48" width="54" height="8" rx="4" fill="#f39200"/>
+          <rect x="30" y="65" width="14" height="10" rx="3" fill="#dbeafe"/>
+          <rect x="92" y="66" width="56" height="8" rx="4" fill="#60a5fa"/>
+          <rect x="114" y="24" width="36" height="14" rx="7" fill="#eef5fc"/>
+          <text x="132" y="34" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">5 MIN</text>
+        </svg>`
+      },
+      '10': {
+        bg: 'linear-gradient(135deg, #ecfdf5 0%, #eef5fc 100%)',
+        tag: 'Finance & Bilanca',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="22" y="14" width="58" height="68" rx="8" fill="#004b93"/>
+          <rect x="30" y="22" width="42" height="14" rx="4" fill="#eef5fc"/>
+          <text x="51" y="32" text-anchor="middle" fill="#004b93" font-size="9.5" font-weight="800">€ 100%</text>
+          <rect x="30" y="42" width="11" height="10" rx="2" fill="#60a5fa"/>
+          <rect x="45" y="42" width="11" height="10" rx="2" fill="#60a5fa"/>
+          <rect x="60" y="42" width="12" height="10" rx="2" fill="#f39200"/>
+          <rect x="30" y="57" width="11" height="10" rx="2" fill="#60a5fa"/>
+          <rect x="45" y="57" width="11" height="10" rx="2" fill="#60a5fa"/>
+          <rect x="60" y="57" width="12" height="10" rx="2" fill="#10b981"/>
+          <rect x="90" y="16" width="68" height="64" rx="8" fill="#ffffff" stroke="#107c41" stroke-width="2"/>
+          <text x="124" y="34" text-anchor="middle" fill="#107c41" font-size="9" font-weight="800">BILANCA</text>
+          <rect x="100" y="44" width="48" height="7" rx="3.5" fill="#d1fae5"/>
+          <rect x="100" y="44" width="34" height="7" rx="3.5" fill="#10b981"/>
+          <rect x="100" y="58" width="48" height="7" rx="3.5" fill="#fef3c7"/>
+          <rect x="100" y="58" width="42" height="7" rx="3.5" fill="#f39200"/>
+        </svg>`
+      },
+      '11': {
+        bg: 'linear-gradient(135deg, #fff7ed 0%, #f1f5f9 100%)',
+        tag: 'Proizvodnja & 8D',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="56" cy="48" r="22" fill="#ffffff" stroke="#004b93" stroke-width="4" stroke-dasharray="9 5"/>
+          <circle cx="56" cy="48" r="9" fill="#f39200"/>
+          <rect x="94" y="16" width="66" height="28" rx="7" fill="#ffffff" stroke="#004b93" stroke-width="1.8"/>
+          <text x="127" y="34" text-anchor="middle" fill="#004b93" font-size="10" font-weight="800">SOP / OEE</text>
+          <rect x="94" y="52" width="66" height="28" rx="7" fill="#f39200"/>
+          <text x="127" y="70" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">8D • 5-Why</text>
+        </svg>`
+      },
+      '12': {
+        bg: 'linear-gradient(135deg, #eef5fc 0%, #f0fdfa 100%)',
+        tag: 'Nabava & Ponudbe',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M90 16V78M68 78H112M44 34H136" stroke="#004b93" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M44 34L32 58H56L44 34Z" fill="#dbeafe" stroke="#004b93" stroke-width="1.8"/>
+          <path d="M136 34L124 58H148L136 34Z" fill="#d1fae5" stroke="#10b981" stroke-width="2"/>
+          <circle cx="90" cy="34" r="6" fill="#f39200"/>
+          <text x="44" y="70" text-anchor="middle" fill="#475569" font-size="8" font-weight="800">PON. A</text>
+          <text x="136" y="70" text-anchor="middle" fill="#047857" font-size="8" font-weight="800">TOP ✓</text>
+        </svg>`
+      },
+      '13': {
+        bg: 'linear-gradient(135deg, #fff5e6 0%, #eef5fc 100%)',
+        tag: 'B2B Prodaja',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 18H96L74 46V74L46 82V46L24 18Z" fill="#dbeafe" stroke="#004b93" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M36 28H84" stroke="#004b93" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M46 40H74" stroke="#f39200" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="104" y="16" width="56" height="64" rx="9" fill="#ffffff" stroke="#f39200" stroke-width="2"/>
+          <text x="132" y="36" text-anchor="middle" fill="#004b93" font-size="11" font-weight="800">B2B</text>
+          <rect x="114" y="44" width="36" height="16" rx="8" fill="#10b981"/>
+          <text x="132" y="55" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800">ROI ↑</text>
+          <rect x="114" y="67" width="36" height="4" rx="2" fill="#cbd5e1"/>
+        </svg>`
+      },
+      '14': {
+        bg: 'linear-gradient(135deg, #fdf2f8 0%, #fff7ed 100%)',
+        tag: 'Brand Voice & PR',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M34 42L78 24V72L34 54V42Z" fill="#f39200" stroke="#004b93" stroke-width="2" stroke-linejoin="round"/>
+          <rect x="24" y="40" width="12" height="16" rx="3" fill="#004b93"/>
+          <path d="M40 56L46 74H56L50 58" fill="#004b93"/>
+          <rect x="96" y="14" width="64" height="18" rx="6" fill="#004b93"/>
+          <text x="128" y="26" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800">LinkedIn 5×</text>
+          <rect x="96" y="39" width="64" height="18" rx="6" fill="#ffffff" stroke="#f39200" stroke-width="1.8"/>
+          <text x="128" y="51" text-anchor="middle" fill="#d97706" font-size="8.5" font-weight="800">Brand Voice</text>
+          <rect x="96" y="64" width="64" height="18" rx="6" fill="#e0f2fe" stroke="#004b93" stroke-width="1.5"/>
+          <text x="128" y="76" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">SEO &amp; PR</text>
+        </svg>`
+      },
+      '15': {
+        bg: 'linear-gradient(135deg, #f5f3ff 0%, #eef5fc 100%)',
+        tag: 'HR 30-60-90',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="52" cy="34" r="13" fill="#004b93"/>
+          <path d="M30 74C30 61 40 53 52 53C64 53 74 61 74 74" fill="#93c5fd" stroke="#004b93" stroke-width="2"/>
+          <rect x="86" y="16" width="74" height="64" rx="9" fill="#ffffff" stroke="#004b93" stroke-width="1.8"/>
+          <text x="123" y="32" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">ONBOARDING</text>
+          <rect x="94" y="40" width="18" height="24" rx="4" fill="#dbeafe"/>
+          <text x="103" y="55" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">30</text>
+          <rect x="115" y="40" width="18" height="24" rx="4" fill="#fef3c7"/>
+          <text x="124" y="55" text-anchor="middle" fill="#d97706" font-size="8.5" font-weight="800">60</text>
+          <rect x="136" y="40" width="18" height="24" rx="4" fill="#d1fae5"/>
+          <text x="145" y="55" text-anchor="middle" fill="#047857" font-size="8.5" font-weight="800">90</text>
+        </svg>`
+      },
+      '16': {
+        bg: 'linear-gradient(135deg, #ecfdf5 0%, #f0f9ff 100%)',
+        tag: 'Podpora & FAQ',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M34 52V46C34 31.6 45.6 20 60 20C74.4 20 86 31.6 86 46V52" stroke="#004b93" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="28" y="46" width="12" height="22" rx="5" fill="#004b93"/>
+          <rect x="80" y="46" width="12" height="22" rx="5" fill="#004b93"/>
+          <path d="M60 44C60 40 54 38 52 42C50 46 60 54 60 54C60 54 70 46 68 42C66 38 60 40 60 44Z" fill="#f39200"/>
+          <rect x="104" y="20" width="56" height="24" rx="7" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+          <text x="132" y="35" text-anchor="middle" fill="#047857" font-size="9" font-weight="800">FAQ BAZA</text>
+          <rect x="104" y="52" width="56" height="24" rx="7" fill="#004b93"/>
+          <text x="132" y="67" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800">EMPATIJA ✓</text>
+        </svg>`
+      },
+      '17': {
+        bg: 'linear-gradient(135deg, #f8fafc 0%, #eef5fc 100%)',
+        tag: 'Pametna pisarna',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="14" width="66" height="68" rx="8" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <rect x="24" y="14" width="66" height="16" rx="8" fill="#004b93"/>
+          <circle cx="40" cy="42" r="4" fill="#10b981"/>
+          <rect x="50" y="40" width="30" height="4" rx="2" fill="#64748b"/>
+          <circle cx="40" cy="56" r="4" fill="#10b981"/>
+          <rect x="50" y="54" width="26" height="4" rx="2" fill="#64748b"/>
+          <circle cx="40" cy="70" r="4" fill="#f39200"/>
+          <rect x="50" y="68" width="28" height="4" rx="2" fill="#64748b"/>
+          <rect x="102" y="20" width="56" height="24" rx="7" fill="#fff5e6" stroke="#f39200" stroke-width="1.8"/>
+          <text x="130" y="35" text-anchor="middle" fill="#d97706" font-size="9" font-weight="800">SL ↔ EN</text>
+          <rect x="102" y="52" width="56" height="24" rx="7" fill="#eef5fc" stroke="#004b93" stroke-width="1.8"/>
+          <text x="130" y="67" text-anchor="middle" fill="#004b93" font-size="9" font-weight="800">DOPISI</text>
+        </svg>`
+      },
+      '18': {
+        bg: 'linear-gradient(135deg, #f1f5f9 0%, #fef2f2 100%)',
+        tag: 'Pogodbe & Compliance',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="12" width="74" height="72" rx="8" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <text x="61" y="28" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">NDA / POGODBA</text>
+          <rect x="34" y="36" width="54" height="4" rx="2" fill="#94a3b8"/>
+          <rect x="34" y="46" width="54" height="8" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+          <rect x="34" y="60" width="44" height="4" rx="2" fill="#94a3b8"/>
+          <rect x="34" y="69" width="34" height="4" rx="2" fill="#cbd5e1"/>
+          <circle cx="130" cy="44" r="20" fill="#ffffff" stroke="#f39200" stroke-width="2.5"/>
+          <line x1="144" y1="58" x2="156" y2="70" stroke="#f39200" stroke-width="4" stroke-linecap="round"/>
+          <text x="130" y="48" text-anchor="middle" fill="#004b93" font-size="11" font-weight="800">§</text>
+        </svg>`
+      },
+      '19': {
+        bg: 'linear-gradient(135deg, #eef5fc 0%, #fff5e6 100%)',
+        tag: 'Vodstvo & Strategija',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="58" cy="48" r="28" fill="#ffffff" stroke="#004b93" stroke-width="2.2"/>
+          <circle cx="58" cy="48" r="18" fill="#eef5fc" stroke="#93c5fd" stroke-width="1.5"/>
+          <polygon points="58,28 65,48 58,68 51,48" fill="#f39200"/>
+          <circle cx="58" cy="48" r="4" fill="#004b93"/>
+          <rect x="100" y="16" width="60" height="28" rx="7" fill="#004b93"/>
+          <text x="130" y="34" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">SWOT</text>
+          <rect x="100" y="52" width="60" height="28" rx="7" fill="#ffffff" stroke="#f39200" stroke-width="2"/>
+          <text x="130" y="70" text-anchor="middle" fill="#d97706" font-size="10" font-weight="800">OKR / KPI</text>
+        </svg>`
+      },
+      '20': {
+        bg: 'linear-gradient(135deg, #ecfdf5 0%, #f0f9ff 100%)',
+        tag: 'Lean Procesi',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="18" width="54" height="22" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+          <text x="45" y="32" text-anchor="middle" fill="#dc2626" font-size="9" font-weight="800">AS-IS</text>
+          <path d="M74 29H94M89 24L95 29L89 34" stroke="#004b93" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="98" y="18" width="64" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1.8"/>
+          <text x="130" y="32" text-anchor="middle" fill="#047857" font-size="9" font-weight="800">TO-BE ✓</text>
+          <rect x="18" y="54" width="144" height="24" rx="8" fill="#ffffff" stroke="#004b93" stroke-width="1.8"/>
+          <rect x="24" y="60" width="96" height="12" rx="6" fill="#004b93"/>
+          <text x="72" y="69" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="800">LEAN OPTIMIZACIJA</text>
+          <rect x="124" y="60" width="32" height="12" rx="6" fill="#f39200"/>
+          <text x="140" y="69" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="800">-50%</text>
+        </svg>`
+      },
+      '21': {
+        bg: 'linear-gradient(135deg, #eff6ff 0%, #eef2ff 100%)',
+        tag: 'AI Workflows',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="16" y="32" width="38" height="36" rx="8" fill="#004b93"/>
+          <text x="35" y="54" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">1</text>
+          <path d="M54 50H69M65 45L70 50L65 55" stroke="#f39200" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="71" y="32" width="38" height="36" rx="8" fill="#f39200"/>
+          <text x="90" y="54" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">2</text>
+          <path d="M109 50H124M120 45L125 50L120 55" stroke="#004b93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="126" y="32" width="38" height="36" rx="8" fill="#10b981"/>
+          <text x="145" y="54" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">3 ✓</text>
+          <text x="90" y="21" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">PROMPT CHAINING</text>
+        </svg>`
+      },
+      '22': {
+        bg: 'linear-gradient(135deg, #eef2ff 0%, #fdf4ff 50%, #fff5e6 100%)',
+        tag: 'AI Agenti (No-Code)',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="22" width="60" height="54" rx="14" fill="#004b93" stroke="#ffffff" stroke-width="2"/>
+          <line x1="54" y1="11" x2="54" y2="22" stroke="#f39200" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="54" cy="11" r="4" fill="#f39200"/>
+          <circle cx="42" cy="45" r="5" fill="#ffffff"/>
+          <circle cx="66" cy="45" r="5" fill="#ffffff"/>
+          <rect x="42" y="58" width="24" height="5" rx="2.5" fill="#f39200"/>
+          <rect x="102" y="18" width="58" height="24" rx="6" fill="#ffffff" stroke="#004b93" stroke-width="1.8"/>
+          <text x="131" y="33" text-anchor="middle" fill="#004b93" font-size="8" font-weight="800">NAVODILA</text>
+          <rect x="102" y="52" width="58" height="24" rx="6" fill="#fff5e6" stroke="#f39200" stroke-width="1.8"/>
+          <text x="131" y="67" text-anchor="middle" fill="#d97706" font-size="8" font-weight="800">BAZA ZNANJA</text>
+          <path d="M84 39L102 30M84 57L102 64" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+        </svg>`
+      },
+      '23': {
+        bg: 'linear-gradient(135deg, #fff5e6 0%, #ecfdf5 100%)',
+        tag: 'AI Kultura & ROI',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="46" cy="36" r="10" fill="#f39200"/>
+          <path d="M30 62C30 53 37 48 46 48C55 48 62 53 62 62" fill="#fed7aa"/>
+          <circle cx="76" cy="30" r="11" fill="#004b93"/>
+          <path d="M58 62C58 51 66 45 76 45C86 45 94 51 94 62" fill="#93c5fd"/>
+          <rect x="104" y="14" width="58" height="68" rx="8" fill="#ffffff" stroke="#004b93" stroke-width="2"/>
+          <text x="133" y="30" text-anchor="middle" fill="#004b93" font-size="8.5" font-weight="800">AI POLICY</text>
+          <text x="133" y="42" text-anchor="middle" fill="#f39200" font-size="8" font-weight="800">1× A4</text>
+          <rect x="114" y="50" width="38" height="4" rx="2" fill="#cbd5e1"/>
+          <rect x="114" y="60" width="38" height="14" rx="5" fill="#10b981"/>
+          <text x="133" y="70" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800">ROI ↑</text>
+        </svg>`
+      },
+      '24': {
+        bg: 'linear-gradient(135deg, #eef5fc 0%, #e0e7ff 100%)',
+        tag: 'EU AI Act & Trendi',
+        svg: `<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M58 12L92 22V48C92 66 77 78 58 84C39 78 24 66 24 48V22L58 12Z" fill="#004b93"/>
+          <circle cx="58" cy="48" r="20" stroke="#f39200" stroke-width="2.2" stroke-dasharray="3 5"/>
+          <text x="58" y="46" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="800">EU AI</text>
+          <text x="58" y="58" text-anchor="middle" fill="#f39200" font-size="9.5" font-weight="800">ACT</text>
+          <rect x="104" y="18" width="58" height="26" rx="7" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+          <text x="133" y="34" text-anchor="middle" fill="#047857" font-size="8" font-weight="800">AI LITERACY</text>
+          <rect x="104" y="52" width="58" height="26" rx="7" fill="#fff5e6" stroke="#f39200" stroke-width="2"/>
+          <text x="133" y="68" text-anchor="middle" fill="#d97706" font-size="8" font-weight="800">AI UPDATE</text>
+        </svg>`
+      }
+    };
+
+    function getWorkshopVisual(num) {
+      try {
+        if (WORKSHOP_VISUALS && WORKSHOP_VISUALS[num]) {
+          return WORKSHOP_VISUALS[num];
+        }
+      } catch (err) {
+        console.error('Napaka pri izrisu SVG ilustracije za delavnico ' + num, err);
+      }
+      return {
+        bg: 'linear-gradient(135deg, #eef5fc 0%, #f6f8fb 100%)',
+        tag: 'AI Akademija',
+        svg: '<svg viewBox="0 0 180 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="18" width="120" height="60" rx="10" fill="#ffffff" stroke="#004b93" stroke-width="2"/><text x="90" y="53" text-anchor="middle" fill="#004b93" font-size="14" font-weight="800">AI</text></svg>'
+      };
+    }
+
+    // =========================================================================
+    // 3. DEPARTMENTS, 4 AI PILLARS, 12 BUSINESS QUESTIONS & 4 LEVELS
+    // =========================================================================
+    const DEPARTMENTS = [
+      {
+        id: 'pisarna',
+        name: 'Splošno poslovno / Pisarna',
+        shortDesc: 'E-pošta, sestanki, dokumenti, Excel in Copilot.',
+        benefit: 'Na vašem področju AI Akademija takoj odpravi rutinsko pretipkavanje e-pošte, povzemanje dolgih dopisov in urejanje tabel. Z M365 Copilotom, pametnimi prompti in avtomatizacijo zapisnikov v 5 minutah boste prihranili največ vsakodnevnega časa.',
+        highlightWorkshops: 'Ključni poudarki za vas: Delavnice 01, 02, 04 (Copilot), 05 (Excel), 09 (Zapisniki) in 17 (Pametna pisarna).'
+      },
+      {
+        id: 'finance',
+        name: 'Finance / Analitika',
+        shortDesc: 'Excel formule, bilance, poročila, odstopanja in trendi.',
+        benefit: 'V financah in analitiki akademija prinaša varno delo s tabelami (anonimizacija), generiranje zahtevnih Excel formul in VBA makrov v slovenščini ter 50 % hitrejšo pripravo vodstvenih povzetkov (Executive Summary) in pojasnil k odstopanjem (Budget vs. Actual).',
+        highlightWorkshops: 'Ključni poudarki za vas: Delavnice 03 (Varnost), 05 (Excel), 06 (Poročanje), 07 (Trendi) in 10 (Računovodstvo & finance).'
+      },
+      {
+        id: 'prodaja',
+        name: 'Prodaja / Marketing',
+        shortDesc: 'B2B ponudbe, priprava na stranke, Brand Voice in kampanje.',
+        benefit: 'Prodajnim in marketinškim ekipam akademija skrajša pripravo na B2B kupca na 3 minute, pomaga oblikovati prepričljive ROI ponudbe ter nauči AI pristnega tona znamke (Brand Voice) za recikliranje ene vsebine v več kanalov brez generičnega prizvoka.',
+        highlightWorkshops: 'Ključni poudarki za vas: Delavnice 02 (Prompti), 06 (Povzetki), 13 (B2B prodaja), 14 (Marketing & PR) in 21 (AI Workflows).'
+      },
+      {
+        id: 'proizvodnja',
+        name: 'Proizvodnja / Nabava / Operativa',
+        shortDesc: 'SOP navodila, 8D reklamacije, OEE in primerjava ponudb.',
+        benefit: 'V proizvodnji, operativi in nabavi akademija prinaša takojšnje rezultate: večjezična delovna navodila (SOP) in 8D/5-Why poročila v 10 minutah, hitro primerjavo ponudb dobaviteljev (Incoterms, roki) ter Lean odpravo ozkih grl.',
+        highlightWorkshops: 'Ključni poudarki za vas: Delavnice 08 (Tehnična dokumentacija), 11 (Proizvodnja), 12 (Nabava) in 20 (Lean procesi).'
+      },
+      {
+        id: 'hr',
+        name: 'HR / Podpora / Administracija',
+        shortDesc: 'Zaposlovanje, 30-60-90 onboarding, reklamacije, FAQ in dopisi.',
+        benefit: 'Kadrovske, podporne in administrativne ekipe z akademijo razbremenijo rutino: hitra priprava 30-60-90 onboarding načrtov, empatični in večjezični odgovori na reklamacije, gradnja FAQ baze ter avtomatizacija uradnih dopisov ob polni skladnosti z GDPR.',
+        highlightWorkshops: 'Ključni poudarki za vas: Delavnice 03 (GDPR), 15 (HR), 16 (Podpora & FAQ), 17 (Administracija) in 22 (Interni AI asistent).'
+      },
+      {
+        id: 'vodstvo',
+        name: 'Vodstvo / Pravo / Compliance',
+        shortDesc: 'Strateško odločanje, NDA pogodbe, AI kultura in EU AI Act.',
+        benefit: 'Vodstvu in pravnim službam akademija prinaša AI kot strateškega sparing partnerja (SWOT, scenariji), hiter prvi pregled tveganih klavzul v NDA/pogodbah ter jasen načrt za vpeljavo AI kulture, 1-stranski AI Policy in izpolnjevanje zahtev EU AI Acta.',
+        highlightWorkshops: 'Ključni poudarki za vas: Delavnice 08 (Pogodbe), 18 (Pravo & Compliance), 19 (Vodstvo), 23 (Uvajanje AI) in 24 (EU AI Act).'
+      }
+    ];
+
+    const PILLARS = {
+      1: { name: 'Temelji & prompti', color: 'bg-mzBlue' },
+      2: { name: 'Varnost & EU AI Act', color: 'bg-rose-500' },
+      3: { name: 'Podatki & dokumenti', color: 'bg-emerald-500' },
+      4: { name: 'Procesi & AI agenti', color: 'bg-mzOrange' }
+    };
+
+    const QUIZ_QUESTIONS = [
+      // Steber 1: Osnove & Prompting (3 vprašanja)
+      {
+        id: 1, pillar: 1,
+        question: 'Katera struktura navodila (prompta) najzanesljiveje prinese uporaben poslovni rezultat brez dolgotrajnega ročnega popravljanja?',
+        options: [
+          { text: 'Opredelitev vloge, poslovnega konteksta (po potrebi s priloženim virom), jasne naloge in želene oblike izpisa.', correct: true },
+          { text: 'Čim krajše enovrstično vprašanje brez dodatnega konteksta, da ima model čim več ustvarjalne svobode.', correct: false },
+          { text: 'Pisanje ukazov izključno v angleščini, ker AI orodja ne obvladajo slovenskih poslovnih besedil.', correct: false },
+          { text: 'Večkratno ponavljanje iste zahteve z velikimi črkami in klicaji.', correct: false }
+        ],
+        explanation: 'Vrhunski poslovni prompt vedno vsebuje štiri stebre: vlogo, kontekst, jasno nalogo in format izpisa (obdelano v Delavnici 02).'
+      },
+      {
+        id: 2, pillar: 1,
+        question: 'Kaj v poslovni praksi pomeni »halucinacija« umetne inteligence in kako jo najučinkoviteje omejimo?',
+        options: [
+          { text: 'Pojav, ko AI prepričljivo navede napačno ali izmišljeno dejstvo; omejimo ga s priloženimi viri, zahtevo po citiranju in kritičnim preverjanjem.', correct: true },
+          { text: 'Tehnična napaka zaslona, ki izgine, ko znova zaženemo spletni brskalnik.', correct: false },
+          { text: 'Pojav, ki se zgodi le v brezplačnih orodjih, plačljivi modeli pa nikoli ne naredijo vsebinske napake.', correct: false },
+          { text: 'Zakasnitev pri generiranju dolgih besedil ob veliki obremenitvi strežnikov.', correct: false }
+        ],
+        explanation: 'Jezikovni modeli napovedujejo najverjetnejše besedilo in si lahko podatke izmislijo – zato vedno priložimo vir in ključne številke preverimo.'
+      },
+      {
+        id: 3, pillar: 1,
+        question: 'Zakaj je iterativno delo z AI (postopno vodenje s podvprašanji) učinkovitejše od iskanja popolnega odgovora v prvem poskusu?',
+        options: [
+          { text: 'Omogoča, da izhodiščni osnutek ciljano prilagodimo tonu, ciljni skupini in poslovnim omejitvam, podobno kot pri sodelovanju s sodelavcem.', correct: true },
+          { text: 'Ker AI orodja tehnično ne znajo obdelati navodil, daljših od dveh stavkov.', correct: false },
+          { text: 'Iterativno delo je uporabno le pri programiranju, pri pisanju poročil in e-pošte pa zmanjšuje kakovost.', correct: false },
+          { text: 'Ker se s tem izognemo potrebi po pregledu končnega besedila.', correct: false }
+        ],
+        explanation: 'Najboljši rezultati nastanejo v kratkem dialogu: osnutek → povratna informacija (krajše, bolj konkretno, v obliki tabele) → končni izdelek.'
+      },
+
+      // Steber 2: Varnost, GDPR & EU AI Act (3 vprašanja)
+      {
+        id: 4, pillar: 2,
+        question: 'Preden v javno (brezplačno) AI orodje naložite tabelo prodaje ali dopis stranke za analizo, kaj morate nujno storiti?',
+        options: [
+          { text: 'Odstraniti oz. anonimizirati vse osebne podatke (GDPR), imena strank, davčne številke in poslovne skrivnosti ali uporabiti zaščiteno poslovno (Enterprise) okolje.', correct: true },
+          { text: 'Na konec poziva dopisati zahtevo »prosim ohrani te podatke zaupne in jih ne deli«.', correct: false },
+          { text: 'Datoteko pretvoriti iz Excela v PDF, saj javni AI modeli ne shranjujejo vsebine PDF datotek.', correct: false },
+          { text: 'Ničesar, saj vsa brezplačna AI orodja v Evropi samodejno brišejo podatke in jih nikoli ne uporabijo za učenje.', correct: false }
+        ],
+        explanation: 'V brezplačnih javnih orodjih se lahko vneseni podatki uporabljajo za učenje modelov. Zaupne podatke vedno anonimiziramo ali obdelujemo v Enterprise okolju (Delavnica 03).'
+      },
+      {
+        id: 5, pillar: 2,
+        question: 'Kako Microsoft 365 Copilot ravna z dostopom do internih datotek podjetja v SharePointu in OneDrivu?',
+        options: [
+          { text: 'Upošteva obstoječe pravice dostopa posameznega uporabnika znotraj podjetniškega okolja in podatkov ne uporablja za učenje javnih modelov.', correct: true },
+          { text: 'Vsem zaposlenim samodejno odklene vpogled v plačilne liste in direktorjeve mape za boljše povzetke.', correct: false },
+          { text: 'Za delovanje zahteva, da podjetje vse interne datoteke najprej objavi na javnem spletu.', correct: false },
+          { text: 'Deluje popolnoma brez povezave z datotekami podjetja in odgovarja le na podlagi javnega interneta.', correct: false }
+        ],
+        explanation: 'M365 Copilot spoštuje uporabnikove obstoječe dovolilnice v najemniku (tenant) podjetja, zato pa je urejena struktura pravic v SharePointu ključna (Delavnica 04).'
+      },
+      {
+        id: 6, pillar: 2,
+        question: 'Kaj za slovenska podjetja v praksi prinaša določilo o »AI pismenosti« (AI Literacy) v evropskem aktu EU AI Act?',
+        options: [
+          { text: 'Obveznost, da podjetje poskrbi za zadostno raven znanja in usposobljenosti zaposlenih za varno, etično in odgovorno uporabo AI pri delu.', correct: true },
+          { text: 'Popolno prepoved uporabe orodij, kot sta ChatGPT in Microsoft Copilot, v vseh podjetjih znotraj EU.', correct: false },
+          { text: 'Zahtevo, da mora vsak pisarniški uporabnik opraviti izpit iz programiranja nevronskih mrež.', correct: false },
+          { text: 'Obveznost velja izključno za IT podjetja, ki sama razvijajo jezikovne modele, ne pa za njihove poslovne uporabnike.', correct: false }
+        ],
+        explanation: 'EU AI Act zavezuje organizacije, ki uporabljajo AI sisteme, k zagotavljanju AI pismenosti zaposlenih. Sistematično usposabljanje s certifikati podpira dokazljivost teh aktivnosti (Delavnica 24).'
+      },
+
+      // Steber 3: Podatki, Excel & Dokumenti (3 vprašanja)
+      {
+        id: 7, pillar: 3,
+        question: 'Kako lahko poslovni uporabnik brez naprednega znanja Excela z AI najhitreje reši zapleteno formulo (npr. XLOOKUP) ali napako #N/A?',
+        options: [
+          { text: 'V slovenskem jeziku opiše stolpce, želeni izračun in primer podatkov, AI pa generira točno formulo, razloži delovanje in odpravi vzrok napake.', correct: true },
+          { text: 'AI zna v Excelu pomagati samo pri osnovnem seštevanju (SUM), naprednih formul in VBA makrov pa ne podpira.', correct: false },
+          { text: 'Podatke je treba najprej ročno pretvoriti v bazo SQL, šele nato jih AI razume.', correct: false },
+          { text: 'Zamenjava celotnega Excela z besedilnim urejevalnikom, ker AI ne zna delati s tabelami.', correct: false }
+        ],
+        explanation: 'AI deluje kot osebni Excel inštruktor: na podlagi opisa v slovenščini pripravi formule, odpravi napake (#N/A, #VALUE!) in celo spiše preproste VBA makre (Delavnica 05).'
+      },
+      {
+        id: 8, pillar: 3,
+        question: 'Kateri pristop je najzanesljivejši pri preučevanju 100-stranskega razpisa, tehničnega priročnika ali pogodbe brez tveganja za izmišljene podatke?',
+        options: [
+          { text: 'Uporaba orodij, utemeljenih na priloženih virih (npr. Google NotebookLM), z zahtevo po odgovorih izključno iz dokumenta in citiranjem strani oz. členov.', correct: true },
+          { text: 'Splošno vprašanje klepetalniku brez nalaganja dokumenta, da sam povzame standardne pogoje razpisov.', correct: false },
+          { text: 'Kopiranje naključnih dveh odstavkov iz uvoda dokumenta in zahteva, naj AI predvidi preostale člene.', correct: false },
+          { text: 'Izklop vseh preverjanj, saj AI pri dokumentih, daljših od 50 strani, nikoli ne spregleda podrobnosti.', correct: false }
+        ],
+        explanation: 'Google NotebookLM in sorodna orodja odgovarjajo strogo na podlagi naloženih dokumentov in vrnejo točne citate členov ter strani (Delavnica 08).'
+      },
+      {
+        id: 9, pillar: 3,
+        question: 'Kaj je ključna prednost uporabe AI pri pripravi rednih poslovnih poročil in vodstvenih povzetkov (Executive Summary)?',
+        options: [
+          { text: 'Hitro združevanje surovih ugotovitev v strukturiran povzetek z odstopanji (plan vs. realizacija) in prilagajanje sporočila različnim ciljnim skupinam.', correct: true },
+          { text: 'Da poročilo lahko pošljemo upravi brez kakršnegakoli preverjanja številk in konteksta.', correct: false },
+          { text: 'Povečanje števila strani poročila s splošnimi opisi, da deluje obsežnejše.', correct: false },
+          { text: 'Avtomatsko brisanje vseh negativnih odstopanj iz finančnih tabel.', correct: false }
+        ],
+        explanation: 'Standardizirana predloga prompta skrajša pripravo rednih poročil za vsaj 50 % in izpostavi bistvo za odločevalce (Delavnica 06).'
+      },
+
+      // Steber 4: Procesi, Workflows & AI agenti (3 vprašanja)
+      {
+        id: 10, pillar: 4,
+        question: 'Kaj je prvi korak, preden obstoječi oddelčni proces poskušamo pospešiti ali avtomatizirati z umetno inteligenco?',
+        options: [
+          { text: 'Popis obstoječega procesa (As-Is), identifikacija ozkih grl in odprava nepotrebnih korakov (Lean To-Be), šele nato vključitev AI.', correct: true },
+          { text: 'Takojšen nakup čim več različnih AI naročnin za vse oddelke brez analize poteka dela.', correct: false },
+          { text: 'Avtomatizacija vseh obstoječih korakov natanko takšnih, kot so, vključno z ročnim podvajanjem podatkov.', correct: false },
+          { text: 'Čakanje, da IT oddelek zamenja celoten ERP sistem.', correct: false }
+        ],
+        explanation: 'Avtomatizacija neučinkovitega procesa le pospeši nered – najprej optimiziramo korake (As-Is → To-Be), nato dodamo AI (Delavnica 20).'
+      },
+      {
+        id: 11, pillar: 4,
+        question: 'Kaj v poslovni rabi pomeni prehod od posameznih promptov k AI delovnim tokovom (Workflows / Prompt Chaining) in prilagojenim AI agentom?',
+        options: [
+          { text: 'Standardizirano zaporedje korakov in lastni no-code pomočniki (npr. Copilot Studio, Custom GPT, Claude Projects), opremljeni z internimi dokumenti in pravili podjetja.', correct: true },
+          { text: 'Razvoj lastnega velikega jezikovnega modela iz ničle s pomočjo ekipe programerjev.', correct: false },
+          { text: 'Pošiljanje istega splošnega prompta več različnim zaposlenim po e-pošti.', correct: false },
+          { text: 'Zamenjava celotnega oddelka z avtonomnim robotom brez človeškega nadzora.', correct: false }
+        ],
+        explanation: 'Z veriženjem korakov in no-code AI agenti poenotimo kakovost dela celotnega oddelka na podlagi internih pravilnikov in baze znanja (Delavnici 21 in 22).'
+      },
+      {
+        id: 12, pillar: 4,
+        question: 'Kateri dejavnik v praksi najbolj odloča o tem, ali bo uvedba AI v podjetju prinesla merljiv prihranek časa (ROI)?',
+        options: [
+          { text: 'Kombinacija sistematičnega učenja ob delu (mikroučenje), mreže internih AI ambasadorjev, jasnega 1-stranskega AI pravilnika in spremljanja prihranjenih ur.', correct: true },
+          { text: 'Izključno nakup najdražjih licenc brez usposabljanja zaposlenih.', correct: false },
+          { text: 'Enkratno 2-urno uvodno predavanje za celotno podjetje enkrat na tri leta.', correct: false },
+          { text: 'Prepustitev uporabe AI le posameznikom, ki se orodij naučijo sami v prostem času.', correct: false }
+        ],
+        explanation: 'Tehnologija sama ne ustvari ROI – trajen učinek nastane šele s kulturo uporabe, jasnimi pravili (1× A4 AI Policy) in tedenskim mikroučenjem (Delavnica 23).'
+      }
+    ];
+
+    const AI_LEVELS = [
+      {
+        id: 1,
+        tag: 'Raven 1 (0–33 %)',
+        title: 'AI Začetnik – Priložnost za največji skok',
+        meaning: 'AI uporabljate redko ali še sploh ne, odgovori so pogosto generični, obstaja pa tudi tveganje nenamernega vnosa zaupnih podatkov v javna orodja.',
+        ringColor: '#e11d48',
+        badgeClass: 'bg-rose-600 text-white',
+        benefits: [
+          { title: 'Takojšnja odprava strahu in »praznega lista«', desc: 'Že v prvih 2 tednih spoznate konkretne primere in takoj začnete uporabljati AI pri vsakodnevnih pisarniških nalogah.' },
+          { title: 'Jasna varnostna pravila (GDPR in anonimizacija)', desc: 'Natančno veste, katerih podatkov ne smete vnašati v javni AI in kako dokumente varno zaščitite, da ne ogrozite podjetja.' },
+          { title: 'Formula za prompte in prihranek 3+ ur tedensko', desc: 'Osvojite preverjeno strukturo navodil za e-pošto, povzetke, poročila in Excel brez ugibanja.' },
+          { title: 'Neobremenjujoč ritem 45 minut tedensko', desc: 'Brez tehničnega žargona in celodnevnih odsotnosti – postopno mikroučenje vas varno pripelje do samostojne uporabe.' }
+        ]
+      },
+      {
+        id: 2,
+        tag: 'Raven 2 (34–66 %)',
+        title: 'Praktični AI uporabnik – Čas za sistem in varnost',
+        meaning: 'AI že poznate za osnovna besedila, a delo ostaja na ravni posameznih vprašanj (improvizacija), z neizkoriščenim potencialom pri Excelu, dolgih dokumentih in oddelčnih nalogah.',
+        ringColor: '#f39200',
+        badgeClass: 'bg-mzOrange text-white',
+        benefits: [
+          { title: 'Prehod v preverljivo formulo brez halucinacij', desc: 'Namesto povprečnih odgovorov osvojite iterativno delo in citiranje virov za zanesljive poslovne izdelke.' },
+          { title: '50 % hitrejše poročanje ter analiza 100-stranskih PDF-jev', desc: 'S pomočjo Excela in orodja Google NotebookLM v nekaj minutah obvladate dolge pogodbe, razpise in tabele.' },
+          { title: 'Specializirani prompti za vaš oddelek in zapisniki v 5 min', desc: 'V Sklopu 3 dobite neposredno uporabne predloge za svojo funkcijo ter avtomatizirate zapisnike sestankov.' },
+          { title: 'Uradni certifikati in utrjevanje navad s mikroučenjem', desc: 'Tedenski 45-minutni ritem, ponavljanje in certifikati po vsaki delavnici spremenijo občasno rabo v trajno prednost.' }
+        ]
+      },
+      {
+        id: 3,
+        tag: 'Raven 3 (67–83 %)',
+        title: 'Napredni AI uporabnik – Korak do delovnih tokov in agentov',
+        meaning: 'Dobro obvladate vsakodnevne prompte in osnovno varnost, največjo vrednost pa boste dobili s standardizacijo, veriženjem korakov in lastnimi AI pomočniki.',
+        ringColor: '#004b93',
+        badgeClass: 'bg-mzBlue text-white',
+        benefits: [
+          { title: 'Ponovljivi oddelčni AI delovni tokovi (Prompt Chaining)', desc: 'Prehod od enkratnih pozivov k standardiziranim verigam korakov in deljeni knjižnici promptov za celotno ekipo.' },
+          { title: 'Gradnja lastnih no-code AI agentov na internih dokumentih', desc: 'V Microsoft Copilot Studio, Custom GPT ali Claude Projects brez programiranja sestavite pomočnika z vašimi pravilniki.' },
+          { title: 'Lean optimizacija procesov (As-Is → To-Be)', desc: 'Naučite se sistematično odkrivati ozka grla in pred avtomatizacijo odstraniti odvečne korake v procesih.' },
+          { title: 'Stalno spremljanje novosti in formalna skladnost (EU AI Act)', desc: 'Z delavnico AI Update ostanete v koraku z novimi orodji ter pridobite dokumentirano dokazilo o AI pismenosti.' }
+        ]
+      },
+      {
+        id: 4,
+        tag: 'Raven 4 (84–100 %)',
+        title: 'AI Strateg in ambasador – Množenje učinka v celotni ekipi',
+        meaning: 'Imate visoko osebno AI pismenost; ključni izziv zdaj ni več vaše individualno znanje, temveč dvig celotne ekipe, poenotenje standardov in merljiv ROI na ravni podjetja.',
+        ringColor: '#059669',
+        badgeClass: 'bg-emerald-600 text-white',
+        benefits: [
+          { title: 'Enoten 24-tedenski sistem mikroučenja za celotno organizacijo', desc: 'Poskrbite, da AI znanje ne ostane le pri posameznih navdušencih, temveč ga poenoteno osvoji celotno podjetje.' },
+          { title: 'Orodja za AI ambasadorje, 1-stranski AI Policy in merjenje ROI', desc: 'Delavnici 23 in 24 prinašata konkreten načrt za premagovanje odpora, organizacijo dela in spremljanje prihrankov.' },
+          { title: 'Strateški sparing partner čez vseh 10 poslovnih funkcij', desc: 'Poglobite uporabo za strateško odločanje ter dobite vpogled v najboljše prakse od proizvodnje in financ do prava in prodaje.' },
+          { title: 'Dokumentirana sledljivost in certifikati za HR in revizije', desc: 'Avtomatski certifikati za vsak mini tečaj zagotavljajo pregledno evidenco AI pismenosti v skladu z EU AI Actom.' }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. APPLICATION STATE
+    // =========================================================================
+    let selectedDeptId = 'pisarna';
+    let currentQIdx = 0;
+    let userAnswers = new Array(QUIZ_QUESTIONS.length).fill(null);
+    let lastAssessmentResult = null;
+    let activeCatalogFilter = 0;
+
+    // =========================================================================
+    // 5. INITIALIZATION
+    // =========================================================================
+    function initApp() {
+      try {
+        renderDepartmentCards();
+        renderCatalog();
+      } catch (err) {
+        console.error('Napaka pri inicializaciji strani:', err);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+
+    function toggleMobileMenu() {
+      const m = document.getElementById('mobileMenu');
+      if (m) m.classList.toggle('hidden');
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toastContainer');
+      if (!container) return;
+      const el = document.createElement('div');
+      el.className = 'bg-mzBlue text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 pointer-events-auto transition-opacity duration-300';
+      el.innerHTML = `<span class="w-2 h-2 rounded-full bg-mzOrange shrink-0"></span><span>${msg}</span>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 2800);
+    }
+
+    // =========================================================================
+    // 6. ASSESSMENT LOGIC (EVALUATES LEVEL + SHOWS CONCRETE BENEFITS)
+    // =========================================================================
+    function renderDepartmentCards() {
+      const grid = document.getElementById('deptGrid');
+      if (!grid) return;
+      grid.innerHTML = DEPARTMENTS.map(d => {
+        const active = d.id === selectedDeptId;
+        return `
+          <button
+            type="button"
+            onclick="selectDepartment('${d.id}')"
+            class="text-left p-4 rounded-2xl border-2 transition-all cursor-pointer ${
+              active
+                ? 'border-mzBlue bg-white shadow-sm ring-1 ring-mzBlue/20'
+                : 'border-slate-200 bg-white/80 hover:border-mzBlue/40 hover:bg-white'
+            }"
+          >
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-sm font-extrabold ${active ? 'text-mzBlue' : 'text-mzText'}">${d.name}</span>
+              <span class="w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 ${
+                active ? 'border-mzBlue bg-mzBlue' : 'border-slate-300'
+              }">
+                ${active ? '<span class="w-1.5 h-1.5 rounded-full bg-white"></span>' : ''}
+              </span>
+            </div>
+            <p class="text-xs text-mzMuted leading-relaxed">${d.shortDesc}</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectDepartment(id) {
+      selectedDeptId = id;
+      renderDepartmentCards();
+    }
+
+    function startAssessment() {
+      currentQIdx = 0;
+      userAnswers = new Array(QUIZ_QUESTIONS.length).fill(null);
+      document.getElementById('quizIntroCard').classList.add('hidden');
+      document.getElementById('quizResultCard').classList.add('hidden');
+      document.getElementById('quizActiveCard').classList.remove('hidden');
+      renderQuizQuestion();
+    }
+
+    function renderQuizQuestion() {
+      const q = QUIZ_QUESTIONS[currentQIdx];
+      const pillar = PILLARS[q.pillar];
+      document.getElementById('qPillarBadge').textContent = `Steber ${q.pillar}: ${pillar.name}`;
+      document.getElementById('qCounterText').textContent = `Vprašanje ${currentQIdx + 1} od ${QUIZ_QUESTIONS.length}`;
+      document.getElementById('qProgressBar').style.width = `${((currentQIdx + 1) / QUIZ_QUESTIONS.length) * 100}%`;
+      document.getElementById('qText').textContent = q.question;
+
+      const letters = ['A', 'B', 'C', 'D'];
+      const container = document.getElementById('qOptionsContainer');
+      container.innerHTML = q.options.map((opt, idx) => {
+        const selected = userAnswers[currentQIdx] === idx;
+        return `
+          <button
+            type="button"
+            onclick="selectQuizOption(${idx})"
+            class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-start gap-3.5 cursor-pointer ${
+              selected
+                ? 'border-mzBlue bg-mzBlue-light text-mzBlue font-semibold shadow-sm'
+                : 'border-slate-200 bg-white text-mzText hover:border-mzBlue/40 hover:bg-mzBg'
+            }"
+          >
+            <span class="w-6 h-6 mt-0.5 rounded-lg text-xs font-extrabold flex items-center justify-center shrink-0 ${
+              selected ? 'bg-mzBlue text-white' : 'bg-slate-100 text-mzMuted'
+            }">${letters[idx]}</span>
+            <span class="text-sm leading-relaxed">${opt.text}</span>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('qPrevBtn').style.visibility = currentQIdx === 0 ? 'hidden' : 'visible';
+      document.getElementById('qNextBtn').textContent =
+        currentQIdx === QUIZ_QUESTIONS.length - 1
+          ? 'Prikaži mojo raven AI znanja in koristi →'
+          : 'Naprej →';
+    }
+
+    function selectQuizOption(optIdx) {
+      userAnswers[currentQIdx] = optIdx;
+      renderQuizQuestion();
+    }
+
+    function prevQuizQuestion() {
+      if (currentQIdx > 0) {
+        currentQIdx--;
+        renderQuizQuestion();
+      }
+    }
+
+    function nextQuizQuestion() {
+      if (userAnswers[currentQIdx] === null) {
+        showToast('Izberite enega od odgovorov za nadaljevanje.');
+        return;
+      }
+      if (currentQIdx < QUIZ_QUESTIONS.length - 1) {
+        currentQIdx++;
+        renderQuizQuestion();
+      } else {
+        completeAssessment();
+      }
+    }
+
+    function completeAssessment() {
+      let totalCorrect = 0;
+      const pillarScores = {
+        1: { correct: 0, total: 0 },
+        2: { correct: 0, total: 0 },
+        3: { correct: 0, total: 0 },
+        4: { correct: 0, total: 0 }
+      };
+
+      QUIZ_QUESTIONS.forEach((q, i) => {
+        pillarScores[q.pillar].total++;
+        const chosen = userAnswers[i];
+        if (chosen !== null && q.options[chosen].correct) {
+          totalCorrect++;
+          pillarScores[q.pillar].correct++;
+        }
+      });
+
+      const pct = Math.round((totalCorrect / QUIZ_QUESTIONS.length) * 100);
+      let levelObj = AI_LEVELS[0];
+      if (pct >= 84) levelObj = AI_LEVELS[3];
+      else if (pct >= 67) levelObj = AI_LEVELS[2];
+      else if (pct >= 34) levelObj = AI_LEVELS[1];
+
+      const dept = DEPARTMENTS.find(d => d.id === selectedDeptId) || DEPARTMENTS[0];
+      lastAssessmentResult = { totalCorrect, total: QUIZ_QUESTIONS.length, pct, levelObj, dept, pillarScores };
+
+      // Update Donut Chart
+      const circumference = 2 * Math.PI * 50; // 314.159
+      const offset = circumference - (pct / 100) * circumference;
+      const donut = document.getElementById('scoreDonutCircle');
+      donut.setAttribute('stroke', levelObj.ringColor);
+      donut.style.strokeDashoffset = offset;
+
+      document.getElementById('resScorePct').textContent = `${pct}%`;
+      document.getElementById('resScoreFrac').textContent = `${totalCorrect} / ${QUIZ_QUESTIONS.length}`;
+
+      const lvlTag = document.getElementById('resLevelTag');
+      lvlTag.textContent = levelObj.tag;
+      lvlTag.className = `text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full ${levelObj.badgeClass}`;
+
+      document.getElementById('resDeptTag').textContent = dept.name;
+      document.getElementById('resLevelTitle').textContent = levelObj.title;
+      document.getElementById('resLevelMeaning').textContent = levelObj.meaning;
+
+      // Render 4 Pillar Bars
+      document.getElementById('resPillarBars').innerHTML = [1, 2, 3, 4].map(pid => {
+        const st = pillarScores[pid];
+        const pPct = Math.round((st.correct / st.total) * 100);
+        const pMeta = PILLARS[pid];
+        return `
+          <div class="bg-white rounded-2xl p-4 border border-slate-200/80">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-extrabold text-mzText">${pMeta.name}</span>
+              <span class="text-xs font-bold text-mzMuted">${st.correct}/${st.total} (${pPct}%)</span>
+            </div>
+            <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+              <div class="h-full ${pMeta.color} rounded-full transition-all duration-500" style="width: ${pPct}%;"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Render 4 Level-Specific Concrete Benefits
+      document.getElementById('resBenefitsList').innerHTML = levelObj.benefits.map((b, idx) => `
+        <div class="bg-mzBg rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
+          <span class="w-8 h-8 rounded-xl bg-mzOrange text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span>
+          <div>
+            <h4 class="text-sm font-extrabold text-mzText mb-1">${b.title}</h4>
+            <p class="text-xs text-mzMuted leading-relaxed">${b.desc}</p>
+          </div>
+        </div>
+      `).join('');
+
+      // Personalized Department Section
+      document.getElementById('resDeptHeading').textContent = `Kako akademija konkretno pomaga področju: ${dept.name}`;
+      document.getElementById('resDeptBenefit').textContent = dept.benefit;
+      document.getElementById('resDeptWorkshops').textContent = dept.highlightWorkshops;
+
+      // Build Collapsible Review Panel
+      renderAnswersReview();
+      document.getElementById('answersReviewPanel').classList.add('hidden');
+      document.getElementById('reviewChevron').classList.remove('rotate-180');
+
+      // Auto-sync into corporate inquiry form
+      syncAssessmentToInquiry(false);
+
+      // Show Result Card
+      document.getElementById('quizActiveCard').classList.add('hidden');
+      document.getElementById('quizResultCard').classList.remove('hidden');
+      document.getElementById('preizkus').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderAnswersReview() {
+      const panel = document.getElementById('answersReviewPanel');
+      panel.innerHTML = QUIZ_QUESTIONS.map((q, idx) => {
+        const chosenIdx = userAnswers[idx];
+        const chosenOpt = chosenIdx !== null ? q.options[chosenIdx] : null;
+        const correctOpt = q.options.find(o => o.correct);
+        const isCorrect = chosenOpt && chosenOpt.correct;
+
+        return `
+          <div class="bg-white rounded-2xl p-4 border ${isCorrect ? 'border-emerald-200' : 'border-rose-200'}">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <span class="text-xs font-extrabold text-mzBlue">${idx + 1}. ${PILLARS[q.pillar].name}</span>
+              <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full shrink-0 ${
+                isCorrect ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'
+              }">${isCorrect ? '✓ Pravilno' : '✕ Priložnost za napredek'}</span>
+            </div>
+            <p class="text-sm font-bold text-mzText mb-2">${q.question}</p>
+            ${!isCorrect && chosenOpt ? `<p class="text-xs text-rose-700 mb-1"><strong>Vaš odgovor:</strong> ${chosenOpt.text}</p>` : ''}
+            <p class="text-xs text-emerald-800 mb-2"><strong>Pravilen odgovor:</strong> ${correctOpt.text}</p>
+            <p class="text-xs text-mzMuted bg-mzBg rounded-xl px-3 py-2 border border-slate-100"><strong>Razlaga:</strong> ${q.explanation}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleAnswersReview() {
+      const panel = document.getElementById('answersReviewPanel');
+      const chev = document.getElementById('reviewChevron');
+      panel.classList.toggle('hidden');
+      chev.classList.toggle('rotate-180');
+    }
+
+    function restartAssessment() {
+      document.getElementById('quizResultCard').classList.add('hidden');
+      document.getElementById('quizActiveCard').classList.add('hidden');
+      document.getElementById('quizIntroCard').classList.remove('hidden');
+      document.getElementById('preizkus').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function printAssessmentReport() {
+      if (!lastAssessmentResult) return;
+      document.getElementById('printDateText').textContent = `Datum poročila: ${new Date().toLocaleDateString('sl-SI')}`;
+      document.getElementById('printDeptText').textContent = `Področje: ${lastAssessmentResult.dept.name}`;
+      window.print();
+    }
+
+    // =========================================================================
+    // 7. CATALOG FILTERING, SEARCH & MODAL
+    // =========================================================================
+    function filterByModuleAndScroll(modId) {
+      setCatalogFilter(modId);
+      const sec = document.getElementById('katalog');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function setCatalogFilter(modId) {
+      activeCatalogFilter = modId;
+      document.querySelectorAll('.catalog-tab').forEach(btn => {
+        const isMatch = Number(btn.dataset.mod) === modId;
+        btn.className = isMatch
+          ? 'catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-colors cursor-pointer bg-mzBlue text-white shadow-sm'
+          : 'catalog-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer bg-white text-mzMuted border border-slate-200 hover:bg-mzBlue-light hover:text-mzBlue';
+      });
+      renderCatalog();
+    }
+
+    function resetCatalogSearch() {
+      const input = document.getElementById('catalogSearch');
+      if (input) input.value = '';
+      setCatalogFilter(0);
+    }
+
+    function renderCatalog() {
+      const query = (document.getElementById('catalogSearch')?.value || '').trim().toLowerCase();
+      const filtered = WORKSHOPS.filter(w => {
+        if (activeCatalogFilter !== 0 && w.module !== activeCatalogFilter) return false;
+        if (!query) return true;
+        const vis = getWorkshopVisual(w.num);
+        const hay = `${w.num} delavnica ${w.title} ${w.question} ${w.desc} ${w.audience} ${w.content.join(' ')} ${w.result} ${vis.tag}`.toLowerCase();
+        return hay.includes(query);
+      });
+
+      const grid = document.getElementById('catalogGrid');
+      const empty = document.getElementById('catalogEmpty');
+      if (!grid || !empty) return;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(w => {
+        const vis = getWorkshopVisual(w.num);
+        const mod = MODULES[w.module];
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md hover:border-mzBlue/40 transition-all flex flex-col justify-between group">
+            <div>
+              <!-- Top SVG Illustration Strip -->
+              <div
+                onclick="openWorkshopModal('${w.num}')"
+                class="relative h-[126px] px-4 py-3 border-b border-slate-100 visual-dot-grid flex items-center justify-center cursor-pointer overflow-hidden"
+                style="background: ${vis.bg};"
+              >
+                <div class="absolute top-2.5 left-3 flex items-center gap-1.5">
+                  <span class="text-[10px] font-extrabold tracking-wide px-2.5 py-0.5 rounded-lg bg-mzBlue text-white shadow-sm">
+                    DELAVNICA ${w.num}
+                  </span>
+                  <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-lg bg-mzOrange text-white shadow-sm">
+                    45 min
+                  </span>
+                </div>
+                <span class="absolute top-2.5 right-3 text-[10px] font-bold px-2 py-0.5 rounded-md bg-white/95 text-mzMuted border border-slate-200/80">
+                  ${vis.tag}
+                </span>
+                <div class="w-40 h-20 mt-4 transition-transform duration-300 group-hover:scale-105">
+                  ${vis.svg}
+                </div>
+              </div>
+
+              <!-- Card Content -->
+              <div class="p-5 pb-4">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${mod.badgeClass}">Sklop ${w.module}</span>
+                  <span class="text-[11px] font-medium text-mzMuted">V živo / Videoteka</span>
+                </div>
+                <h3
+                  onclick="openWorkshopModal('${w.num}')"
+                  class="text-base font-extrabold text-mzText leading-snug mb-2 group-hover:text-mzBlue transition-colors cursor-pointer"
+                >
+                  ${w.num} · ${w.title}
+                </h3>
+                <p class="text-xs font-semibold text-mzBlue/90 leading-relaxed mb-2">
+                  ${w.question}
+                </p>
+                <p class="text-xs text-mzMuted leading-relaxed mb-3 line-clamp-3">
+                  ${w.desc}
+                </p>
+                <div class="text-xs text-mzMuted bg-mzBg rounded-xl p-2.5 border border-slate-100 leading-relaxed">
+                  <strong class="text-mzText">Praktični rezultat:</strong> ${w.result}
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Footer -->
+            <div class="px-5 py-3.5 border-t border-slate-100 bg-slate-50/60 flex items-center justify-between gap-2">
+              <span class="text-[11px] font-semibold text-mzMuted">5 vsebinskih točk · 45 min</span>
+              <button
+                type="button"
+                onclick="openWorkshopModal('${w.num}')"
+                class="inline-flex items-center gap-1 text-xs font-extrabold text-mzBlue hover:text-mzOrange transition-colors cursor-pointer"
+              >
+                Podrobnosti delavnice &rarr;
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openWorkshopModal(num) {
+      const w = WORKSHOPS.find(item => item.num === num);
+      if (!w) return;
+      const vis = getWorkshopVisual(w.num);
+      const mod = MODULES[w.module];
+
+      document.getElementById('modalCode').textContent = `DELAVNICA ${w.num}`;
+      const mBadge = document.getElementById('modalModuleBadge');
+      mBadge.textContent = mod.name;
+      mBadge.className = `text-xs font-bold px-2.5 py-0.5 rounded-md ${mod.badgeClass}`;
+      document.getElementById('modalTitle').textContent = w.title;
+
+      const banner = document.getElementById('modalVisualBanner');
+      banner.style.background = vis.bg;
+      banner.innerHTML = `<div class="w-60 h-28">${vis.svg}</div>`;
+
+      document.getElementById('modalQuestion').textContent = w.question;
+      document.getElementById('modalDesc').textContent = w.desc;
+      document.getElementById('modalAudience').textContent = w.audience;
+      document.getElementById('modalContent').innerHTML = w.content.map(pt => `<li>${pt}</li>`).join('');
+      document.getElementById('modalResult').textContent = w.result;
+
+      document.getElementById('workshopModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('workshopModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('workshopModal').addEventListener('click', (e) => {
+      if (e.target.id === 'workshopModal') closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // =========================================================================
+    // 8. CORPORATE INQUIRY FORM, MAILTO & CLIPBOARD COPY
+    // =========================================================================
+    function syncAssessmentToInquiry(shouldScroll) {
+      if (!lastAssessmentResult) return;
+      const { pct, totalCorrect, total, levelObj, dept } = lastAssessmentResult;
+      const msgField = document.getElementById('inqMessage');
+      const summaryLine = `Rezultat preizkusa AI znanja:\n- Dosežena raven: ${levelObj.tag} – ${levelObj.title}\n- Rezultat: ${totalCorrect}/${total} (${pct} %)\n- Izbrano področje: ${dept.name}\n\nZanimamo se za korporativno izvedbo programa AI Akademija (24 delavnic × 45 min) na portalu MojeZnanje.si.`;
+
+      if (!msgField.value.trim() || msgField.value.includes('Rezultat preizkusa AI znanja:')) {
+        msgField.value = summaryLine;
+      } else {
+        msgField.value = `${summaryLine}\n\nDodatno:\n${msgField.value.trim()}`;
+      }
+
+      document.getElementById('quizAttachedBadge').classList.remove('hidden');
+      if (shouldScroll) {
+        document.getElementById('kontakt').scrollIntoView({ behavior: 'smooth' });
+        showToast('Rezultat preizkusa AI znanja je prenesen v povpraševanje.');
+        setTimeout(() => document.getElementById('inqName').focus(), 450);
+      }
+    }
+
+    function transferResultToInquiry() {
+      syncAssessmentToInquiry(true);
+    }
+
+    function buildInquiryBody() {
+      const name = document.getElementById('inqName').value.trim();
+      const company = document.getElementById('inqCompany').value.trim();
+      const email = document.getElementById('inqEmail').value.trim();
+      const participants = document.getElementById('inqParticipants').value.trim();
+      const message = document.getElementById('inqMessage').value.trim();
+
+      let body = `Pozdravljeni,\n\npošiljamo povpraševanje za izobraževalni program AI Akademija za poslovne uporabnike (24 delavnic × 45 min) na portalu MojeZnanje.si.\n\n`;
+      body += `Kontaktna oseba: ${name || '-'}\n`;
+      body += `Podjetje / organizacija: ${company || '-'}\n`;
+      body += `Poslovna e-pošta: ${email || '-'}\n`;
+      body += `Okvirno število udeležencev: ${participants || 'ni navedeno'}\n\n`;
+      if (message) {
+        body += `Opombe / rezultat preizkusa:\n${message}\n\n`;
+      }
+      body += `Prosimo za pripravo korporativne ponudbe in predlog terminov.\nLep pozdrav`;
+      return body;
+    }
+
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      const company = document.getElementById('inqCompany').value.trim() || 'Podjetje';
+      const subject = encodeURIComponent(`Povpraševanje: AI Akademija (24 × 45 min) – ${company}`);
+      const body = encodeURIComponent(buildInquiryBody());
+      const mailtoHref = `mailto:sales@housing.si?subject=${subject}&body=${body}`;
+
+      const linkEl = document.getElementById('directMailtoLink');
+      linkEl.setAttribute('href', mailtoHref);
+      document.getElementById('inquiryConfirmation').classList.remove('hidden');
+
+      window.location.href = mailtoHref;
+      showToast('E-pošta za sales@housing.si je pripravljena.');
+    }
+
+    function copyInquiryToClipboard() {
+      const text = buildInquiryBody();
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      tempArea.style.position = 'fixed';
+      tempArea.style.left = '-9999px';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Povpraševanje je kopirano v odložišče.');
+      } catch (err) {
+        showToast('Kopiranje ni uspelo – besedilo označite ročno.');
+      }
+      document.body.removeChild(tempArea);
+    }
+  </script>
+</body>
+</html>
