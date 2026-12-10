@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI Akademija za poslovne uporabnike: 24 × 45 min | MojeZnanje.si</title>
-  <meta name="description" content="AI Akademija za poslovne uporabnike na portalu MojeZnanje.si: 24 praktičnih delavnic po 45 minut za merljiv prihranek 3+ ur tedensko, varno delo s podatki in dokazljivo AI pismenost po EU AI Actu. Izvajalec: Housing Co. d.o.o." />
+  <meta name="description" content="AI Akademija za podjetja na MojeZnanje.si. 24 praktičnih delavnic po 45 minut za učinkovito in varno uporabo umetne inteligence." />
 
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -79,6 +79,7 @@
       }
     }
   </style>
+<link rel="stylesheet" href="variants.css">
 </head>
 <body class="antialiased selection:bg-mzOrange-light selection:text-mzBlue overflow-x-hidden">
 
@@ -86,11 +87,11 @@
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20 gap-3">
-        <!-- Brand Logo (Unaltered MZ logo.png) -->
+        <!-- Brand Logo (Unaltered data:image/webp;base64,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) -->
         <a href="#hero" class="flex items-center gap-3 shrink-0">
           <div class="bg-white rounded-xl p-1 flex items-center">
             <img
-              src="MZ logo.png"
+              src="data:image/webp;base64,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"
               alt="MojeZnanje.si"
               class="h-12 w-auto object-contain"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
@@ -106,29 +107,22 @@
         </a>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-mzMuted">
+        <nav class="hidden lg:flex ml-auto items-center gap-6 text-sm font-semibold text-mzMuted">
           <a href="#mikroucenje" class="hover:text-mzBlue transition-colors">Mikroučenje 24×45</a>
           <a href="#sklopi" class="hover:text-mzBlue transition-colors">4 sklopi</a>
           <a href="#preizkus" class="hover:text-mzBlue transition-colors">Preizkus AI znanja</a>
-          <a href="#katalog" class="hover:text-mzBlue transition-colors">Katalog 24 delavnic</a>
-          <a href="#kontakt" class="hover:text-mzBlue transition-colors">Povpraševanje</a>
         </nav>
 
         <!-- Right CTA & Mobile Menu Button -->
         <div class="flex items-center gap-2.5">
-          <a
-            href="#preizkus"
-            class="hidden sm:inline-flex items-center gap-2 bg-mzOrange hover:bg-mzOrange-hover text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all"
-          >
-            <span>Preizkus AI znanja</span>
-          </a>
+          <a href="#inquiryForm" class="sale-button header-offer">Pridobite ponudbo za podjetje</a>
 
           <button
             id="mobileMenuBtn"
             type="button"
             onclick="toggleMobileMenu()"
             class="lg:hidden p-2.5 rounded-xl text-mzMuted hover:text-mzBlue hover:bg-mzBlue-light transition-colors cursor-pointer"
-            aria-label="Odpri navigacijo"
+            aria-label="Odprite navigacijo"
           >
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -143,8 +137,6 @@
           <a href="#mikroucenje" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">Mikroučenje 24×45</a>
           <a href="#sklopi" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">4 sklopi</a>
           <a href="#preizkus" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">Preizkus AI znanja</a>
-          <a href="#katalog" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl hover:bg-mzBlue-light hover:text-mzBlue">Katalog 24 delavnic</a>
-          <a href="#kontakt" onclick="toggleMobileMenu()" class="px-3.5 py-2.5 rounded-xl bg-mzOrange-light text-mzOrange-hover font-bold">Povpraševanje</a>
         </div>
       </div>
     </div>
@@ -158,35 +150,26 @@
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <!-- Left Hero Content -->
-        <div class="lg:col-span-7">
+        <div class="lg:col-span-6">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mzOrange/20 border border-mzOrange/40 text-mzOrange-light text-xs font-bold tracking-wider uppercase mb-6">
             <span class="w-2 h-2 rounded-full bg-mzOrange"></span>
             MIKROUČENJE NA MOJEZNANJE.SI · 24 DELAVNIC × 45 MINUT
           </div>
 
-          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5">
-            AI Akademija za poslovne uporabnike: <span class="text-mzOrange">24 praktičnih delavnic po 45 minut</span>
-          </h1>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5">Spremenite umetno inteligenco v <span class="text-mzOrange">konkurenčno prednost vašega podjetja</span></h1>
 
-          <p class="text-base sm:text-lg text-blue-100 leading-relaxed mb-8 max-w-2xl">
-            Spremenite umetno inteligenco v osebnega asistenta vsakega zaposlenega. Sistematično mikroučenje 1× tedensko po 45 minut brez motenja delovnega procesa prinaša merljiv prihranek časa (3+ ure tedensko), varno delo s podatki in dokazljivo AI pismenost po EU AI Actu.
+          <p class="text-base sm:text-lg text-blue-100 leading-relaxed mb-8 max-w-2xl" id="hero-copy">
+            Sistematično razvijte AI kompetence v celotnem podjetju preko 24 praktičnih delavnic po 45 minut. Vsak zaposleni se lahko pridruži delavnicam, ki mu pri delu najbolj koristijo.
           </p>
+          <p class="hero-ai-act text-sm sm:text-base text-blue-100 mb-6"><strong class="text-mzOrange">EU AI Act</strong> · Program vključuje AI pismenost ter varno in odgovorno uporabo umetne inteligence.</p>
 
           <div class="flex flex-wrap items-center gap-4">
-            <a
-              href="#preizkus"
-              class="inline-flex items-center gap-2.5 bg-mzOrange hover:bg-mzOrange-hover text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-black/20 transition-all"
-            >
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              Preveri svojo raven AI znanja
-            </a>
+            <a class="sale-button" href="#inquiryForm">Pridobite ponudbo za podjetje</a>
             <a
               href="#katalog"
               class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/35 font-semibold px-6 py-3.5 rounded-xl transition-all"
             >
-              Prelistaj vseh 24 delavnic (45 min)
+              Prelistajte vseh 24 delavnic
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
@@ -194,95 +177,17 @@
           </div>
         </div>
 
-        <!-- Right Hero Visual: Mikroučenje Card -->
-        <div class="lg:col-span-5">
-          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-7 shadow-2xl">
-            <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/15 mb-5">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-mzOrange-light">Ritem učenja ob delu</span>
-                <h2 class="text-lg sm:text-xl font-extrabold text-white mt-0.5">24 tednov · 24 delavnic · 45 min / teden</h2>
-              </div>
-              <div class="w-14 h-14 rounded-2xl bg-mzOrange text-white font-extrabold flex flex-col items-center justify-center shrink-0 shadow-lg">
-                <span class="text-lg leading-none">45</span>
-                <span class="text-[10px] font-bold uppercase tracking-wide mt-0.5">min</span>
-              </div>
-            </div>
-
-            <!-- 4-Step Formula Chain -->
-            <div class="space-y-3 mb-5">
-              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
-                <span class="w-8 h-8 rounded-xl bg-mzOrange text-white text-xs font-extrabold flex items-center justify-center shrink-0">01</span>
-                <div class="text-sm">
-                  <span class="font-bold text-white">Znanje (45 min)</span>
-                  <span class="block text-xs text-blue-100">V živo ali s posnetkom v videoteki MojeZnanje.si</span>
-                </div>
-              </div>
-              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
-                <span class="w-8 h-8 rounded-xl bg-white text-mzBlue text-xs font-extrabold flex items-center justify-center shrink-0">02</span>
-                <div class="text-sm">
-                  <span class="font-bold text-white">Ponavljanje</span>
-                  <span class="block text-xs text-blue-100">Utrjevanje in knjižnica preizkušenih promptov</span>
-                </div>
-              </div>
-              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
-                <span class="w-8 h-8 rounded-xl bg-blue-300 text-mzBlue-dark text-xs font-extrabold flex items-center justify-center shrink-0">03</span>
-                <div class="text-sm">
-                  <span class="font-bold text-white">3 kratka vprašanja</span>
-                  <span class="block text-xs text-blue-100">Hiter preizkus znanja in merljiv napredek</span>
-                </div>
-              </div>
-              <div class="flex items-center gap-3 bg-white/10 rounded-2xl p-3 border border-white/10">
-                <span class="w-8 h-8 rounded-xl bg-emerald-500 text-white text-xs font-extrabold flex items-center justify-center shrink-0">04</span>
-                <div class="text-sm">
-                  <span class="font-bold text-white">Avtomatski certifikat</span>
-                  <span class="block text-xs text-blue-100">Dokazilo za HR evidenco in EU AI Act pismenost</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tools Strip -->
-            <div class="pt-4 border-t border-white/15">
-              <div class="text-[11px] font-semibold uppercase tracking-wider text-blue-200 mb-2">Praktično delo v vodilnih AI orodjih</div>
-              <div class="flex flex-wrap gap-2">
-                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">ChatGPT</span>
-                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">M365 Copilot</span>
-                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">Claude</span>
-                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">Gemini</span>
-                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-white/15 text-white border border-white/10">NotebookLM</span>
-              </div>
-            </div>
-          </div>
+        <!-- Fotografski uvod in metodologija -->
+        <div class="lg:col-span-6 hero-visual">
+          <img class="hero-photo" src="ekipa.webp" alt="Sodelavci ob prenosniku razpravljajo o delovni nalogi" fetchpriority="high">
         </div>
       </div>
 
-      <!-- 5 KPI Metrics Strip -->
-      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
-          <div class="text-xl sm:text-2xl font-extrabold text-mzOrange">24 delavnic</div>
-          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">1× tedensko, sistematično od osnov do AI agentov</p>
-        </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
-          <div class="text-xl sm:text-2xl font-extrabold text-white">45 minut</div>
-          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Kratka srečanja brez motenja delovnega procesa</p>
-        </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
-          <div class="text-xl sm:text-2xl font-extrabold text-mzOrange">3+ ure / teden</div>
-          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Merljiv prihranek časa pri vsakodnevnem delu</p>
-        </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5">
-          <div class="text-xl sm:text-2xl font-extrabold text-white">10 oddelkov</div>
-          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Prilagojeni primeri za vse poslovne funkcije</p>
-        </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 sm:p-5 sm:col-span-2 lg:col-span-1">
-          <div class="text-xl sm:text-2xl font-extrabold text-emerald-300">EU AI Act</div>
-          <p class="text-xs sm:text-sm text-blue-100 mt-1 leading-snug">Certifikat kot dokazilo o AI pismenosti za HR</p>
-        </div>
-      </div>
     </div>
   </section>
 
   <!-- ==================== MICROLEARNING 24x45 SECTION ==================== -->
-  <section id="mikroucenje" class="py-16 lg:py-20 bg-mzBg border-b border-slate-200">
+  <section id="mikroucenje" class="pt-16 lg:pt-20 pb-6 lg:pb-8 bg-mzBg border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
@@ -366,192 +271,37 @@
         </div>
       </div>
 
-      <!-- 4-Step MojeZnanje.si Methodology -->
-      <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200 shadow-sm">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-mzOrange">Preizkušena metodologija MojeZnanje.si</span>
-            <h3 class="text-xl sm:text-2xl font-extrabold text-mzBlue mt-1">
-              Kako poteka vsaka od 24 mini delavnic?
-            </h3>
-          </div>
-          <span class="inline-flex items-center gap-2 text-xs font-bold text-mzBlue bg-mzBlue-light px-3.5 py-1.5 rounded-full self-start md:self-auto">
-            Znanje (45 min) → Ponavljanje → 3 vprašanja → Certifikat
-          </span>
-        </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="px-2.5 py-1 rounded-lg bg-mzBlue text-white text-xs font-extrabold">01 · Znanje</span>
-                <span class="text-xs font-bold text-mzOrange">45 min</span>
-              </div>
-              <h4 class="text-base font-extrabold text-mzText mb-2">Znanje (45 min)</h4>
-              <p class="text-xs text-mzMuted leading-relaxed">
-                V živo ali posnetek v videoteki MojeZnanje.si – 100 % praktični pisarniški primeri v orodjih ChatGPT, M365 Copilot, Claude, Gemini in NotebookLM.
-              </p>
-            </div>
-          </div>
-
-          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="px-2.5 py-1 rounded-lg bg-mzOrange text-white text-xs font-extrabold">02 · Ponavljanje</span>
-                <span class="text-xs font-bold text-mzBlue">Praksa</span>
-              </div>
-              <h4 class="text-base font-extrabold text-mzText mb-2">Ponavljanje</h4>
-              <p class="text-xs text-mzMuted leading-relaxed">
-                Interaktivno utrjevanje na MojeZnanje.si in knjižnica preizkušenih promptov za takojšnjo uporabo ter izdelavo lastnih predlog na delovnem mestu.
-              </p>
-            </div>
-          </div>
-
-          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="px-2.5 py-1 rounded-lg bg-mzBlue text-white text-xs font-extrabold">03 · Preizkus</span>
-                <span class="text-xs font-bold text-mzOrange">3 vprašanja</span>
-              </div>
-              <h4 class="text-base font-extrabold text-mzText mb-2">Preizkus znanja</h4>
-              <p class="text-xs text-mzMuted leading-relaxed">
-                3 kratka vprašanja po vsaki delavnici za hitro preverjanje usvajanja vsebin in merljiv napredek posameznika ter ekipe.
-              </p>
-            </div>
-          </div>
-
-          <div class="rounded-2xl bg-mzBg p-5 border border-slate-200/80 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-extrabold">04 · Certifikat</span>
-                <span class="text-xs font-bold text-emerald-700">EU AI Act</span>
-              </div>
-              <h4 class="text-base font-extrabold text-mzText mb-2">Avtomatski certifikat</h4>
-              <p class="text-xs text-mzMuted leading-relaxed">
-                Osebni certifikat za vsak opravljen mini tečaj – uradna sledljivost za HR evidenco in podpora dokazljivi AI pismenosti (EU AI Act).
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
   <!-- ==================== CHALLENGES, HR VALUE & IMPLEMENTATION ==================== -->
-  <section id="izzivi" class="py-16 bg-white border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <!-- Challenges & HR Value Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        <!-- 3 Challenges -->
-        <div class="bg-mzBg rounded-3xl p-6 sm:p-8 border border-slate-200">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-3">
-            Izzivi pri uvajanju AI v podjetjih
-          </span>
-          <h3 class="text-xl sm:text-2xl font-extrabold text-mzText mb-6">Zakaj ad-hoc uporaba AI ni dovolj?</h3>
-          <div class="space-y-4">
-            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3.5">
-              <span class="w-9 h-9 rounded-xl bg-mzBlue-light text-mzBlue font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
-              <div>
-                <h4 class="text-sm font-extrabold text-mzText">Znanje ostaja pri posameznikih</h4>
-                <p class="text-xs text-mzMuted mt-1 leading-relaxed">AI pogosto uporabljajo predvsem posamezni navdušenci, medtem ko celotne ekipe potrebujejo skupne, poenotene osnove.</p>
-              </div>
-            </div>
-            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3.5">
-              <span class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
-              <div>
-                <h4 class="text-sm font-extrabold text-mzText">Občutljivi podatki v javnih orodjih</h4>
-                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Nenadzorovan vnos poslovnih skrivnosti, pogodb in osebnih podatkov v javna orodja ustvarja resna varnostna in GDPR tveganja.</p>
-              </div>
-            </div>
-            <div class="bg-white rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3.5">
-              <span class="w-9 h-9 rounded-xl bg-mzOrange-light text-mzOrange-hover font-extrabold text-sm flex items-center justify-center shrink-0">03</span>
-              <div>
-                <h4 class="text-sm font-extrabold text-mzText">Zahteve glede AI pismenosti</h4>
-                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Evropski Akt o umetni inteligenci (EU AI Act) odpira vprašanje dokazljive usposobljenosti in odgovorne uporabe AI pri delu.</p>
-              </div>
-            </div>
-          </div>
+  <section id="izzivi" class="py-8 lg:py-12 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-mzBlue mb-6">Kaj podjetje pridobi z AI Akademijo?</h2>
+      <dl class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-8">
+        <div class="border-t-2 border-mzBlue pt-4">
+          <dt class="text-lg font-extrabold text-mzText">Skupni temelji za uporabo AI</dt>
+          <dd class="text-sm text-mzMuted mt-2 leading-relaxed">Zaposleni osvojijo skupne osnove in jih uporabijo pri nalogah v svojih oddelkih, od priprave poročil do dela s podatki.</dd>
         </div>
-
-        <!-- 3 Benefits for HR & Management -->
-        <div class="bg-mzBlue-light/60 rounded-3xl p-6 sm:p-8 border border-blue-200/80">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzBlue bg-white border border-blue-200 px-3 py-1 rounded-full mb-3">
-            Vrednost za HR in vodstvo
-          </span>
-          <h3 class="text-xl sm:text-2xl font-extrabold text-mzBlue mb-6">Kaj podjetje pridobi z AI Akademijo?</h3>
-          <div class="space-y-4">
-            <div class="bg-white rounded-2xl p-4 border border-blue-100 flex items-start gap-3.5">
-              <span class="w-9 h-9 rounded-xl bg-mzBlue text-white flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-              </span>
-              <div>
-                <h4 class="text-sm font-extrabold text-mzText">Sistematičen razvoj kompetenc</h4>
-                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Skupna učna pot za različne ravni predznanja in vseh 10 poslovnih vlog – od osnov do postopnega nadgrajevanja znanja.</p>
-              </div>
-            </div>
-            <div class="bg-white rounded-2xl p-4 border border-blue-100 flex items-start gap-3.5">
-              <span class="w-9 h-9 rounded-xl bg-mzOrange text-white flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                </svg>
-              </span>
-              <div>
-                <h4 class="text-sm font-extrabold text-mzText">Merljiv napredek</h4>
-                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Kratek preizkus znanja po vsaki 45-minutni delavnici omogoča jasen vpogled v usvajanje vsebin na ravni oddelkov.</p>
-              </div>
-            </div>
-            <div class="bg-white rounded-2xl p-4 border border-blue-100 flex items-start gap-3.5">
-              <span class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-              </span>
-              <div>
-                <h4 class="text-sm font-extrabold text-mzText">Dokazila o usposabljanju za HR evidenco</h4>
-                <p class="text-xs text-mzMuted mt-1 leading-relaxed">Avtomatsko izdani osebni certifikati podpirajo kadrovsko evidenco izobraževanj ter izkazovanje AI pismenosti.</p>
-              </div>
-            </div>
-          </div>
+        <div class="border-t-2 border-mzOrange pt-4">
+          <dt class="text-lg font-extrabold text-mzText">Varnejše delo s podatki</dt>
+          <dd class="text-sm text-mzMuted mt-2 leading-relaxed">Zaposleni se naučijo, katere podatke lahko delijo z orodji AI in kako preveriti ustvarjene odgovore.</dd>
         </div>
-      </div>
-
-      <!-- 3-Step Implementation Strip -->
-      <div class="bg-mzBg rounded-3xl p-6 sm:p-8 border border-slate-200">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
-          <h3 class="text-lg sm:text-xl font-extrabold text-mzBlue">Enostaven začetek izvedbe v 3 korakih</h3>
-          <span class="text-xs font-semibold text-mzMuted">Cilj: samozavestnejša ekipa in odgovornejša uporaba AI</span>
+        <div class="border-t-2 border-emerald-600 pt-4">
+          <dt class="text-lg font-extrabold text-mzText">Preverjanje znanja in evidenca usposabljanja</dt>
+          <dd class="text-sm text-mzMuted mt-2 leading-relaxed">S testi spremljate osvojeno znanje, osebni certifikati pa pomagajo dokumentirati usposabljanje za AI pismenost.</dd>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
-            <span class="w-10 h-10 rounded-xl bg-mzBlue text-white font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
-            <div>
-              <h4 class="text-sm font-extrabold text-mzText">Dogovor o udeležencih</h4>
-              <p class="text-xs text-mzMuted mt-1">Opredelimo oddelke, ciljne skupine in trenutno raven predznanja v podjetju.</p>
-            </div>
-          </div>
-          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
-            <span class="w-10 h-10 rounded-xl bg-mzOrange text-white font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
-            <div>
-              <h4 class="text-sm font-extrabold text-mzText">Uskladitev tedenskega termina (45 min)</h4>
-              <p class="text-xs text-mzMuted mt-1">Določimo optimalen tedenski termin v živo ter uredimo dostop do videoteke in gradiv na MojeZnanje.si.</p>
-            </div>
-          </div>
-          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 flex items-start gap-3.5">
-            <span class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">03</span>
-            <div>
-              <h4 class="text-sm font-extrabold text-mzText">Potrditev začetka in spremljanje napredka</h4>
-              <p class="text-xs text-mzMuted mt-1">Določimo nosilca programa, spremljamo udeležbo, opravljene teste in izdane certifikate.</p>
-            </div>
-          </div>
-        </div>
-      </div>
+      </dl>
+      <p class="mt-6 text-sm text-mzMuted"><strong class="text-mzBlue">EU AI Act</strong> · Akademija podpira razvoj AI pismenosti iz 4. člena Akta EU o umetni inteligenci. <a class="font-semibold text-mzBlue underline" href="https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers" target="_blank" rel="noopener">Pojasnila Evropske komisije</a></p>
     </div>
   </section>
 
   <!-- ==================== 4 MODULES OVERVIEW ==================== -->
-  <section id="sklopi" class="py-16 bg-mzBg border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-6 lg:my-8">
+    <img class="workshop-photo" src="delavnica.webp" alt="Sodelavca med praktično delavnico pregledujeta podatke na prenosniku" loading="lazy">
+  </div>
+  <section id="sklopi" class="pt-6 lg:pt-8 pb-16 bg-mzBg border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
         <span class="inline-block text-xs font-bold uppercase tracking-wider text-mzOrange bg-mzOrange-light px-3.5 py-1 rounded-full mb-3">
@@ -586,7 +336,7 @@
           </div>
           <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
             <span>4 delavnice × 45 min</span>
-            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikažite &rarr;</span>
           </div>
         </button>
 
@@ -610,7 +360,7 @@
           </div>
           <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
             <span>5 delavnic × 45 min</span>
-            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikažite &rarr;</span>
           </div>
         </button>
 
@@ -634,7 +384,7 @@
           </div>
           <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
             <span>10 delavnic × 45 min</span>
-            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikažite &rarr;</span>
           </div>
         </button>
 
@@ -658,7 +408,7 @@
           </div>
           <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-mzBlue">
             <span>5 delavnic × 45 min</span>
-            <span class="group-hover:translate-x-1 transition-transform">Prikaži &rarr;</span>
+            <span class="group-hover:translate-x-1 transition-transform">Prikažite &rarr;</span>
           </div>
         </button>
       </div>
@@ -672,7 +422,7 @@
       <!-- Print-Only PDF Report Header -->
       <div id="printReportHeader" class="hidden items-center justify-between border-b-2 border-mzBlue pb-4 mb-6">
         <div class="flex items-center gap-4">
-          <img src="MZ logo.png" alt="MojeZnanje.si" class="h-12 w-auto object-contain" onerror="this.style.display='none';" />
+          <img src="data:image/webp;base64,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" alt="MojeZnanje.si" class="h-12 w-auto object-contain" onerror="this.style.display='none';" />
           <div>
             <h1 class="text-xl font-extrabold text-mzBlue">Poročilo: Ocena ravni AI znanja &amp; koristi AI Akademije</h1>
             <p class="text-xs text-mzMuted">AI Akademija (24 × 45 min) | Housing Co. d.o.o., Verovškova 55a, 1000 Ljubljana | www.MojeZnanje.si</p>
@@ -728,7 +478,7 @@
             onclick="startAssessment()"
             class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl text-sm font-extrabold text-white bg-mzOrange hover:bg-mzOrange-hover shadow-md transition-all cursor-pointer"
           >
-            Začni 3-minutni preizkus AI znanja (12 vprašanj)
+            Začnite 3-minutni preizkus AI znanja (12 vprašanj)
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
             </svg>
@@ -891,7 +641,7 @@
                 </svg>
               </span>
               <div>
-                <div class="text-sm font-extrabold text-mzText">Poglej razlago mojih odgovorov (vseh 12 vprašanj)</div>
+                <div class="text-sm font-extrabold text-mzText">Oglejte si razlago svojih odgovorov (vseh 12 vprašanj)</div>
                 <div class="text-xs text-mzMuted">Preverite pravilne rešitve in kratke strokovne napotke iz programa.</div>
               </div>
             </div>
@@ -913,14 +663,14 @@
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
               </svg>
-              Natisni / Shrani poročilo (PDF)
+              Natisnite / shranite poročilo (PDF)
             </button>
             <button
               type="button"
               onclick="restartAssessment()"
               class="px-5 py-3 rounded-xl text-sm font-bold text-mzMuted bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer"
             >
-              Ponovi preizkus
+              Ponovite preizkus
             </button>
           </div>
 
@@ -932,7 +682,7 @@
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
             </svg>
-            Prenesi rezultat v povpraševanje
+            Prenesite rezultat v povpraševanje
           </button>
         </div>
       </div>
@@ -965,7 +715,7 @@
             id="catalogSearch"
             type="text"
             oninput="renderCatalog()"
-            placeholder="Išči po naslovu, oddelku ali temi (npr. Excel, HR, NotebookLM, 8D)..."
+            placeholder="Iščite po naslovu, oddelku ali temi (npr. Excel, HR, NotebookLM, 8D)..."
             class="w-full pl-11 pr-4 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none transition-all"
           />
         </div>
@@ -999,13 +749,26 @@
       <div id="catalogEmpty" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200">
         <p class="text-sm font-bold text-mzText">Za iskani pojem ni bilo najdenih delavnic.</p>
         <button type="button" onclick="resetCatalogSearch()" class="mt-3 text-xs font-bold text-mzBlue hover:underline cursor-pointer">
-          Ponastavi iskanje in pokaži vseh 24 delavnic
+          Ponastavite iskanje in prikažite vseh 24 delavnic
         </button>
       </div>
     </div>
   </section>
 
   <!-- ==================== CORPORATE INQUIRY & CONTACT ==================== -->
+  <section id="prihranek" class="py-16 bg-mzBlue-dark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold mb-3">Koliko časa bi lahko sprostila vaša ekipa?</h2>
+      <p class="text-blue-100 max-w-3xl mb-7">Primeri prikazujejo <strong>vrednost povečane produktivnosti</strong>, če vsak vključeni zaposleni, plačan 8 € na uro, prihrani 3 ure na teden v 46 delovnih tednih.</p>
+      <div class="grid gap-4 sm:grid-cols-3">
+        <article class="rounded-2xl border border-white/25 bg-white/10 p-6"><h3 class="font-bold">10 zaposlenih</h3><p class="text-3xl font-extrabold text-mzOrange mt-3">1.380 ur na leto</p><p class="mt-2 text-sm text-blue-100"><strong class="text-white">11.040 € na leto</strong> ocenjene vrednosti povečane produktivnosti</p></article>
+        <article class="rounded-2xl border border-white/25 bg-white/10 p-6"><h3 class="font-bold">50 zaposlenih</h3><p class="text-3xl font-extrabold text-mzOrange mt-3">6.900 ur na leto</p><p class="mt-2 text-sm text-blue-100"><strong class="text-white">55.200 € na leto</strong> ocenjene vrednosti povečane produktivnosti</p></article>
+        <article class="rounded-2xl border border-white/25 bg-white/10 p-6"><h3 class="font-bold">100+ zaposlenih</h3><p class="text-3xl font-extrabold text-mzOrange mt-3">13.800+ ur na leto</p><p class="mt-2 text-sm text-blue-100"><strong class="text-white">110.400+ € na leto</strong> ocenjene vrednosti povečane produktivnosti</p></article>
+      </div>
+      <p class="my-6 text-sm text-blue-100">Zneski prikazujejo vrednost časa, ki ga ekipa lahko nameni drugim nalogam. Gre za ilustrativni scenarij, ne za izmerjene ali zagotovljene prihranke. Učinek je odvisen od števila vključenih zaposlenih, nalog in uporabe znanja v praksi.</p>
+      <a class="sale-button" href="#inquiryForm">Pridobite ponudbo za podjetje</a>
+    </div>
+  </section>
   <section id="kontakt" class="py-16 lg:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -1019,7 +782,7 @@
               Zagotovite svojemu podjetju AI prednost na portalu MojeZnanje.si
             </h2>
             <p class="text-sm text-mzMuted leading-relaxed">
-              V 24 tednih po 45 minut tedensko opremite vse oddelke s praktičnim znanjem, knjižnico promptov, stalnim dostopom do videoteke in uradnimi certifikati za HR evidenco ter skladnost z EU AI Actom.
+              V 24 tednih po 45 minut tedensko opremite vse oddelke s praktičnim znanjem, knjižnico promptov, stalnim dostopom do videoteke in uradnimi certifikati za kadrovsko evidenco in izkazovanje usposabljanja na področju AI pismenosti.
             </p>
           </div>
 
@@ -1058,7 +821,7 @@
         <!-- Right Inquiry Form -->
         <div class="lg:col-span-7 bg-mzBg rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
-            <h3 class="text-lg font-extrabold text-mzText">Pošljite povpraševanje za AI Akademijo</h3>
+            <h3 class="text-lg font-extrabold text-mzText">Povpraševanje za AI Akademijo</h3>
             <span id="quizAttachedBadge" class="hidden text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
               ✓ Rezultat preizkusa je priložen
             </span>
@@ -1082,13 +845,15 @@
                 <input id="inqEmail" type="email" required placeholder="ime.priimek@podjetje.si" class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none" />
               </div>
               <div>
+                <label for="inqPhone" class="block text-xs font-bold text-mzMuted mb-1.5">Telefonska številka *</label>
+                <input id="inqPhone" type="tel" autocomplete="tel" required class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 mb-3" />
                 <label for="inqParticipants" class="block text-xs font-bold text-mzMuted mb-1.5">Okvirno število udeležencev</label>
                 <input id="inqParticipants" type="text" placeholder="npr. 30 zaposlenih" class="w-full px-3.5 py-2.5 text-sm bg-white rounded-xl border border-slate-300 focus:border-mzBlue focus:ring-2 focus:ring-mzBlue/20 outline-none" />
               </div>
             </div>
 
             <div>
-              <label for="inqMessage" class="block text-xs font-bold text-mzMuted mb-1.5">Opombe, želeni termin ali rezultat preizkusa</label>
+              <label for="inqMessage" class="block text-xs font-bold text-mzMuted mb-1.5">Opombe ali rezultat preizkusa</label>
               <textarea
                 id="inqMessage"
                 rows="5"
@@ -1106,14 +871,14 @@
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
-                Kopiraj povpraševanje v odložišče
+                Kopirajte povpraševanje v odložišče
               </button>
 
               <button
                 type="submit"
                 class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-mzOrange hover:bg-mzOrange-hover shadow-sm transition-all cursor-pointer"
               >
-                Odpri e-pošto (sales@housing.si)
+                Odprite e-pošto (sales@housing.si)
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
@@ -1124,11 +889,7 @@
           <!-- Confirmation Panel -->
           <div id="inquiryConfirmation" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900">
             <div class="font-extrabold mb-1">Povpraševanje je pripravljeno!</div>
-            <p class="leading-relaxed">
-              Če se vaš e-poštni program ni odprl samodejno, kliknite
-              <a id="directMailtoLink" href="mailto:sales@housing.si" class="underline font-bold text-mzBlue">tukaj za neposredno odprtje e-pošte za sales@housing.si</a>
-              ali uporabite gumb za kopiranje povpraševanja v odložišče.
-            </p>
+            <p>Če se vaš e-poštni program ni odprl, <a id="directMailtoLink" class="underline font-bold text-mzBlue" href="mailto:sales@housing.si">odprite pripravljeno e-pošto</a> ali kopirajte povpraševanje v odložišče. Sporočilo pošljite iz svojega e-poštnega programa.</p>
           </div>
         </div>
       </div>
@@ -1142,7 +903,7 @@
         <div class="flex items-center gap-4">
           <div class="bg-white p-1.5 rounded-xl border border-slate-200/80">
             <img
-              src="MZ logo.png"
+              src="data:image/webp;base64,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"
               alt="MojeZnanje.si"
               class="h-11 w-auto object-contain"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
@@ -1189,7 +950,7 @@
           type="button"
           onclick="closeModal()"
           class="p-2 rounded-xl text-slate-400 hover:text-mzText hover:bg-slate-100 transition-colors cursor-pointer shrink-0"
-          aria-label="Zapri okno"
+          aria-label="Zaprite okno"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -1235,7 +996,7 @@
         <!-- Microlearning Footer Strip -->
         <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/80 text-xs text-mzMuted flex flex-wrap gap-x-6 gap-y-1.5">
           <span><strong>Trajanje:</strong> 45 min (v živo ali videoteka MojeZnanje.si)</span>
-          <span><strong>Formula:</strong> Znanje → Ponavljanje → 3 vprašanja → Certifikat</span>
+          <span><strong>Metodologija:</strong> Znanje, ponavljanje in preverjanje znanja</span>
         </div>
       </div>
 
@@ -1246,7 +1007,7 @@
           onclick="closeModal()"
           class="px-5 py-2.5 rounded-xl text-sm font-bold text-mzMuted bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer"
         >
-          Zapri
+          Zaprite
         </button>
         <a
           href="#kontakt"
@@ -2105,10 +1866,10 @@
         id: 1, pillar: 1,
         question: 'Katera struktura navodila (prompta) najzanesljiveje prinese uporaben poslovni rezultat brez dolgotrajnega ročnega popravljanja?',
         options: [
-          { text: 'Opredelitev vloge, poslovnega konteksta (po potrebi s priloženim virom), jasne naloge in želene oblike izpisa.', correct: true },
-          { text: 'Čim krajše enovrstično vprašanje brez dodatnega konteksta, da ima model čim več ustvarjalne svobode.', correct: false },
-          { text: 'Pisanje ukazov izključno v angleščini, ker AI orodja ne obvladajo slovenskih poslovnih besedil.', correct: false },
-          { text: 'Večkratno ponavljanje iste zahteve z velikimi črkami in klicaji.', correct: false }
+          { text: 'Določimo vlogo, opišemo poslovni kontekst, navedemo nalogo in želeno obliko odgovora.', correct: true },
+          { text: 'Podamo kratko vprašanje brez konteksta in obliko odgovora prepustimo orodju.', correct: false },
+          { text: 'Navodilo napišemo v angleščini, zahtevano obliko pa izberemo šele po odgovoru.', correct: false },
+          { text: 'Večkrat ponovimo enako zahtevo in ključne besede v njej posebej poudarimo.', correct: false }
         ],
         explanation: 'Vrhunski poslovni prompt vedno vsebuje štiri stebre: vlogo, kontekst, jasno nalogo in format izpisa (obdelano v Delavnici 02).'
       },
@@ -2116,10 +1877,10 @@
         id: 2, pillar: 1,
         question: 'Kaj v poslovni praksi pomeni »halucinacija« umetne inteligence in kako jo najučinkoviteje omejimo?',
         options: [
-          { text: 'Pojav, ko AI prepričljivo navede napačno ali izmišljeno dejstvo; omejimo ga s priloženimi viri, zahtevo po citiranju in kritičnim preverjanjem.', correct: true },
-          { text: 'Tehnična napaka zaslona, ki izgine, ko znova zaženemo spletni brskalnik.', correct: false },
-          { text: 'Pojav, ki se zgodi le v brezplačnih orodjih, plačljivi modeli pa nikoli ne naredijo vsebinske napake.', correct: false },
-          { text: 'Zakasnitev pri generiranju dolgih besedil ob veliki obremenitvi strežnikov.', correct: false }
+          { text: 'AI navede izmišljeno dejstvo. Zahtevamo navedbo virov in trditve preverimo.', correct: true },
+          { text: 'AI odgovori preveč splošno. Zaprosimo za več primerov iz naše panoge.', correct: false },
+          { text: 'AI odgovarja prepočasi. Poziv razdelimo na krajše naloge in jih ponovimo.', correct: false },
+          { text: 'AI uporablja neprimeren ton. Priložimo primer besedila z želenim slogom.', correct: false }
         ],
         explanation: 'Jezikovni modeli napovedujejo najverjetnejše besedilo in si lahko podatke izmislijo – zato vedno priložimo vir in ključne številke preverimo.'
       },
@@ -2127,10 +1888,10 @@
         id: 3, pillar: 1,
         question: 'Zakaj je iterativno delo z AI (postopno vodenje s podvprašanji) učinkovitejše od iskanja popolnega odgovora v prvem poskusu?',
         options: [
-          { text: 'Omogoča, da izhodiščni osnutek ciljano prilagodimo tonu, ciljni skupini in poslovnim omejitvam, podobno kot pri sodelovanju s sodelavcem.', correct: true },
-          { text: 'Ker AI orodja tehnično ne znajo obdelati navodil, daljših od dveh stavkov.', correct: false },
-          { text: 'Iterativno delo je uporabno le pri programiranju, pri pisanju poročil in e-pošte pa zmanjšuje kakovost.', correct: false },
-          { text: 'Ker se s tem izognemo potrebi po pregledu končnega besedila.', correct: false }
+          { text: 'Osnutek lahko postopoma prilagodimo občinstvu, tonu in omejitvam konkretne poslovne naloge.', correct: true },
+          { text: 'Podvprašanja so potrebna, ker orodje praviloma prezre navodila, daljša od dveh stavkov.', correct: false },
+          { text: 'Postopno delo koristi predvsem pri programiranju, pri poročilih pa praviloma znižuje kakovost.', correct: false },
+          { text: 'Več krogov popravkov omogoča, da na koncu izpustimo pregled pripravljenega besedila.', correct: false }
         ],
         explanation: 'Najboljši rezultati nastanejo v kratkem dialogu: osnutek → povratna informacija (krajše, bolj konkretno, v obliki tabele) → končni izdelek.'
       },
@@ -2140,10 +1901,10 @@
         id: 4, pillar: 2,
         question: 'Preden v javno (brezplačno) AI orodje naložite tabelo prodaje ali dopis stranke za analizo, kaj morate nujno storiti?',
         options: [
-          { text: 'Odstraniti oz. anonimizirati vse osebne podatke (GDPR), imena strank, davčne številke in poslovne skrivnosti ali uporabiti zaščiteno poslovno (Enterprise) okolje.', correct: true },
-          { text: 'Na konec poziva dopisati zahtevo »prosim ohrani te podatke zaupne in jih ne deli«.', correct: false },
-          { text: 'Datoteko pretvoriti iz Excela v PDF, saj javni AI modeli ne shranjujejo vsebine PDF datotek.', correct: false },
-          { text: 'Ničesar, saj vsa brezplačna AI orodja v Evropi samodejno brišejo podatke in jih nikoli ne uporabijo za učenje.', correct: false }
+          { text: 'Odstranimo zaupne podatke in anonimiziramo osebne podatke ali uporabimo odobreno poslovno okolje.', correct: true },
+          { text: 'Zaupne podatke obdržimo v dokumentu, orodju pa z navodilom prepovemo njihovo shranjevanje.', correct: false },
+          { text: 'Tabelo pretvorimo v PDF, saj naj bi oblika datoteke preprečila shranjevanje vsebine.', correct: false },
+          { text: 'Uporabimo javno orodje v Evropi, saj zanj domnevamo, da vedno izbriše podatke.', correct: false }
         ],
         explanation: 'V brezplačnih javnih orodjih se lahko vneseni podatki uporabljajo za učenje modelov. Zaupne podatke vedno anonimiziramo ali obdelujemo v Enterprise okolju (Delavnica 03).'
       },
@@ -2151,10 +1912,10 @@
         id: 5, pillar: 2,
         question: 'Kako Microsoft 365 Copilot ravna z dostopom do internih datotek podjetja v SharePointu in OneDrivu?',
         options: [
-          { text: 'Upošteva obstoječe pravice dostopa posameznega uporabnika znotraj podjetniškega okolja in podatkov ne uporablja za učenje javnih modelov.', correct: true },
-          { text: 'Vsem zaposlenim samodejno odklene vpogled v plačilne liste in direktorjeve mape za boljše povzetke.', correct: false },
-          { text: 'Za delovanje zahteva, da podjetje vse interne datoteke najprej objavi na javnem spletu.', correct: false },
-          { text: 'Deluje popolnoma brez povezave z datotekami podjetja in odgovarja le na podlagi javnega interneta.', correct: false }
+          { text: 'Pri dostopu do internih datotek upošteva obstoječa dovoljenja posameznega uporabnika.', correct: true },
+          { text: 'Zaposlenim samodejno razširi dostop do internih map, potrebnih za pripravo povzetkov.', correct: false },
+          { text: 'Interne datoteke lahko uporabi šele po tem, ko jih podjetje javno objavi.', correct: false },
+          { text: 'Interne datoteke prezre in pri pripravi odgovorov uporablja samo javne spletne vire.', correct: false }
         ],
         explanation: 'M365 Copilot spoštuje uporabnikove obstoječe dovolilnice v najemniku (tenant) podjetja, zato pa je urejena struktura pravic v SharePointu ključna (Delavnica 04).'
       },
@@ -2162,10 +1923,10 @@
         id: 6, pillar: 2,
         question: 'Kaj za slovenska podjetja v praksi prinaša določilo o »AI pismenosti« (AI Literacy) v evropskem aktu EU AI Act?',
         options: [
-          { text: 'Obveznost, da podjetje poskrbi za zadostno raven znanja in usposobljenosti zaposlenih za varno, etično in odgovorno uporabo AI pri delu.', correct: true },
-          { text: 'Popolno prepoved uporabe orodij, kot sta ChatGPT in Microsoft Copilot, v vseh podjetjih znotraj EU.', correct: false },
-          { text: 'Zahtevo, da mora vsak pisarniški uporabnik opraviti izpit iz programiranja nevronskih mrež.', correct: false },
-          { text: 'Obveznost velja izključno za IT podjetja, ki sama razvijajo jezikovne modele, ne pa za njihove poslovne uporabnike.', correct: false }
+          { text: 'Podjetje sprejme ukrepe za razvoj AI pismenosti oseb, ki uporabljajo sisteme AI.', correct: true },
+          { text: 'Podjetje umakne splošna orodja AI iz vseh delovnih procesov svojih zaposlenih.', correct: false },
+          { text: 'Podjetje od vsakega uporabnika zahteva formalni izpit iz programiranja nevronskih mrež.', correct: false },
+          { text: 'Podjetje usposablja samo zaposlene, ki sami razvijajo velike jezikovne modele.', correct: false }
         ],
         explanation: 'EU AI Act zavezuje organizacije, ki uporabljajo AI sisteme, k zagotavljanju AI pismenosti zaposlenih. Sistematično usposabljanje s certifikati podpira dokazljivost teh aktivnosti (Delavnica 24).'
       },
@@ -2175,10 +1936,10 @@
         id: 7, pillar: 3,
         question: 'Kako lahko poslovni uporabnik brez naprednega znanja Excela z AI najhitreje reši zapleteno formulo (npr. XLOOKUP) ali napako #N/A?',
         options: [
-          { text: 'V slovenskem jeziku opiše stolpce, želeni izračun in primer podatkov, AI pa generira točno formulo, razloži delovanje in odpravi vzrok napake.', correct: true },
-          { text: 'AI zna v Excelu pomagati samo pri osnovnem seštevanju (SUM), naprednih formul in VBA makrov pa ne podpira.', correct: false },
-          { text: 'Podatke je treba najprej ročno pretvoriti v bazo SQL, šele nato jih AI razume.', correct: false },
-          { text: 'Zamenjava celotnega Excela z besedilnim urejevalnikom, ker AI ne zna delati s tabelami.', correct: false }
+          { text: 'Opiše stolpce in cilj, pokaže primer podatkov ter preveri predlagano formulo.', correct: true },
+          { text: 'AI uporabi za osnovno seštevanje, zahtevnejše formule pa vedno sestavi ročno.', correct: false },
+          { text: 'Tabelo najprej pretvori v podatkovno zbirko SQL in šele nato opiše težavo.', correct: false },
+          { text: 'Vse tabele pretvori v prosto besedilo, ker AI formul ne more obdelati.', correct: false }
         ],
         explanation: 'AI deluje kot osebni Excel inštruktor: na podlagi opisa v slovenščini pripravi formule, odpravi napake (#N/A, #VALUE!) in celo spiše preproste VBA makre (Delavnica 05).'
       },
@@ -2186,10 +1947,10 @@
         id: 8, pillar: 3,
         question: 'Kateri pristop je najzanesljivejši pri preučevanju 100-stranskega razpisa, tehničnega priročnika ali pogodbe brez tveganja za izmišljene podatke?',
         options: [
-          { text: 'Uporaba orodij, utemeljenih na priloženih virih (npr. Google NotebookLM), z zahtevo po odgovorih izključno iz dokumenta in citiranjem strani oz. členov.', correct: true },
-          { text: 'Splošno vprašanje klepetalniku brez nalaganja dokumenta, da sam povzame standardne pogoje razpisov.', correct: false },
-          { text: 'Kopiranje naključnih dveh odstavkov iz uvoda dokumenta in zahteva, naj AI predvidi preostale člene.', correct: false },
-          { text: 'Izklop vseh preverjanj, saj AI pri dokumentih, daljših od 50 strani, nikoli ne spregleda podrobnosti.', correct: false }
+          { text: 'Orodju priložimo dokument in zahtevamo odgovore z navedbo ustreznih strani ali členov.', correct: true },
+          { text: 'Brez dokumenta zahtevamo povzetek pogojev, ki so običajni za takšne razpise.', correct: false },
+          { text: 'Priložimo uvod in prosimo AI, naj iz njega sklepa o preostalih členih.', correct: false },
+          { text: 'Priložimo dokument in povzetek uporabimo takoj, če je dovolj podroben in prepričljiv.', correct: false }
         ],
         explanation: 'Google NotebookLM in sorodna orodja odgovarjajo strogo na podlagi naloženih dokumentov in vrnejo točne citate členov ter strani (Delavnica 08).'
       },
@@ -2197,10 +1958,10 @@
         id: 9, pillar: 3,
         question: 'Kaj je ključna prednost uporabe AI pri pripravi rednih poslovnih poročil in vodstvenih povzetkov (Executive Summary)?',
         options: [
-          { text: 'Hitro združevanje surovih ugotovitev v strukturiran povzetek z odstopanji (plan vs. realizacija) in prilagajanje sporočila različnim ciljnim skupinam.', correct: true },
-          { text: 'Da poročilo lahko pošljemo upravi brez kakršnegakoli preverjanja številk in konteksta.', correct: false },
-          { text: 'Povečanje števila strani poročila s splošnimi opisi, da deluje obsežnejše.', correct: false },
-          { text: 'Avtomatsko brisanje vseh negativnih odstopanj iz finančnih tabel.', correct: false }
+          { text: 'Ugotovitve uredimo v povzetek, izpostavimo odstopanja in sporočilo prilagodimo različnim bralcem.', correct: true },
+          { text: 'Poročilo pošljemo vodstvu brez pregleda številk, če ga je AI jasno strukturiral.', correct: false },
+          { text: 'Poročilo razširimo s splošnimi opisi, da je po obsegu primerljivo s prejšnjimi.', correct: false },
+          { text: 'Iz povzetka odstranimo vsa negativna odstopanja, da bo pregled rezultatov bolj jedrnat.', correct: false }
         ],
         explanation: 'Standardizirana predloga prompta skrajša pripravo rednih poročil za vsaj 50 % in izpostavi bistvo za odločevalce (Delavnica 06).'
       },
@@ -2210,10 +1971,10 @@
         id: 10, pillar: 4,
         question: 'Kaj je prvi korak, preden obstoječi oddelčni proces poskušamo pospešiti ali avtomatizirati z umetno inteligenco?',
         options: [
-          { text: 'Popis obstoječega procesa (As-Is), identifikacija ozkih grl in odprava nepotrebnih korakov (Lean To-Be), šele nato vključitev AI.', correct: true },
-          { text: 'Takojšen nakup čim več različnih AI naročnin za vse oddelke brez analize poteka dela.', correct: false },
-          { text: 'Avtomatizacija vseh obstoječih korakov natanko takšnih, kot so, vključno z ročnim podvajanjem podatkov.', correct: false },
-          { text: 'Čakanje, da IT oddelek zamenja celoten ERP sistem.', correct: false }
+          { text: 'Popišemo trenutni proces, poiščemo ozka grla in odpravimo nepotrebne korake.', correct: true },
+          { text: 'Za vse oddelke kupimo licence in izbiro procesov prepustimo posameznim zaposlenim.', correct: false },
+          { text: 'Najprej avtomatiziramo vse obstoječe korake, tudi tiste z ročnimi podvajanji podatkov.', correct: false },
+          { text: 'Pred začetkom počakamo na zamenjavo ERP sistema in prenovo celotne infrastrukture.', correct: false }
         ],
         explanation: 'Avtomatizacija neučinkovitega procesa le pospeši nered – najprej optimiziramo korake (As-Is → To-Be), nato dodamo AI (Delavnica 20).'
       },
@@ -2221,10 +1982,10 @@
         id: 11, pillar: 4,
         question: 'Kaj v poslovni rabi pomeni prehod od posameznih promptov k AI delovnim tokovom (Workflows / Prompt Chaining) in prilagojenim AI agentom?',
         options: [
-          { text: 'Standardizirano zaporedje korakov in lastni no-code pomočniki (npr. Copilot Studio, Custom GPT, Claude Projects), opremljeni z internimi dokumenti in pravili podjetja.', correct: true },
-          { text: 'Razvoj lastnega velikega jezikovnega modela iz ničle s pomočjo ekipe programerjev.', correct: false },
-          { text: 'Pošiljanje istega splošnega prompta več različnim zaposlenim po e-pošti.', correct: false },
-          { text: 'Zamenjava celotnega oddelka z avtonomnim robotom brez človeškega nadzora.', correct: false }
+          { text: 'Določimo ponovljivo zaporedje korakov ter pomočnike opremimo z internimi viri in pravili.', correct: true },
+          { text: 'Razvijemo lastni veliki jezikovni model in vanj prenesemo vse znanje oddelka.', correct: false },
+          { text: 'Sodelavcem razpošljemo enak splošen poziv in vsak sam določi nadaljnje korake.', correct: false },
+          { text: 'Celoten oddelek nadomestimo z robotom, ki vse naloge opravlja brez človeškega nadzora.', correct: false }
         ],
         explanation: 'Z veriženjem korakov in no-code AI agenti poenotimo kakovost dela celotnega oddelka na podlagi internih pravilnikov in baze znanja (Delavnici 21 in 22).'
       },
@@ -2232,10 +1993,10 @@
         id: 12, pillar: 4,
         question: 'Kateri dejavnik v praksi najbolj odloča o tem, ali bo uvedba AI v podjetju prinesla merljiv prihranek časa (ROI)?',
         options: [
-          { text: 'Kombinacija sistematičnega učenja ob delu (mikroučenje), mreže internih AI ambasadorjev, jasnega 1-stranskega AI pravilnika in spremljanja prihranjenih ur.', correct: true },
-          { text: 'Izključno nakup najdražjih licenc brez usposabljanja zaposlenih.', correct: false },
-          { text: 'Enkratno 2-urno uvodno predavanje za celotno podjetje enkrat na tri leta.', correct: false },
-          { text: 'Prepustitev uporabe AI le posameznikom, ki se orodij naučijo sami v prostem času.', correct: false }
+          { text: 'Povežemo učenje ob delu, interna pravila, podporo ambasadorjev in merjenje prihrankov.', correct: true },
+          { text: 'Kupimo dodatne licence in spremljamo predvsem, koliko računov je bilo dodeljenih zaposlenim.', correct: false },
+          { text: 'Organiziramo en uvodni seminar in nato ocenimo uspeh po številu prijavljenih zaposlenih.', correct: false },
+          { text: 'Uporabo prepustimo navdušencem in učinek ocenimo na podlagi njihovih neformalnih vtisov.', correct: false }
         ],
         explanation: 'Tehnologija sama ne ustvari ROI – trajen učinek nastane šele s kulturo uporabe, jasnimi pravili (1× A4 AI Policy) in tedenskim mikroučenjem (Delavnica 23).'
       }
@@ -2267,7 +2028,7 @@
           { title: 'Prehod v preverljivo formulo brez halucinacij', desc: 'Namesto povprečnih odgovorov osvojite iterativno delo in citiranje virov za zanesljive poslovne izdelke.' },
           { title: '50 % hitrejše poročanje ter analiza 100-stranskih PDF-jev', desc: 'S pomočjo Excela in orodja Google NotebookLM v nekaj minutah obvladate dolge pogodbe, razpise in tabele.' },
           { title: 'Specializirani prompti za vaš oddelek in zapisniki v 5 min', desc: 'V Sklopu 3 dobite neposredno uporabne predloge za svojo funkcijo ter avtomatizirate zapisnike sestankov.' },
-          { title: 'Uradni certifikati in utrjevanje navad s mikroučenjem', desc: 'Tedenski 45-minutni ritem, ponavljanje in certifikati po vsaki delavnici spremenijo občasno rabo v trajno prednost.' }
+          { title: 'Uradni certifikati in utrjevanje navad s mikroučenjem', desc: 'Tedenski ritem in ponavljanje pomagata utrditi uporabo AI pri delu. Osebni certifikati omogočajo evidenco usposabljanja.' }
         ]
       },
       {
@@ -2295,7 +2056,7 @@
           { title: 'Enoten 24-tedenski sistem mikroučenja za celotno organizacijo', desc: 'Poskrbite, da AI znanje ne ostane le pri posameznih navdušencih, temveč ga poenoteno osvoji celotno podjetje.' },
           { title: 'Orodja za AI ambasadorje, 1-stranski AI Policy in merjenje ROI', desc: 'Delavnici 23 in 24 prinašata konkreten načrt za premagovanje odpora, organizacijo dela in spremljanje prihrankov.' },
           { title: 'Strateški sparing partner čez vseh 10 poslovnih funkcij', desc: 'Poglobite uporabo za strateško odločanje ter dobite vpogled v najboljše prakse od proizvodnje in financ do prava in prodaje.' },
-          { title: 'Dokumentirana sledljivost in certifikati za HR in revizije', desc: 'Avtomatski certifikati za vsak mini tečaj zagotavljajo pregledno evidenco AI pismenosti v skladu z EU AI Actom.' }
+          { title: 'Dokumentirana sledljivost in certifikati za HR in revizije', desc: 'Osebni certifikati pomagajo voditi pregledno evidenco usposabljanja na področju AI pismenosti.' }
         ]
       }
     ];
@@ -2306,6 +2067,7 @@
     let selectedDeptId = 'pisarna';
     let currentQIdx = 0;
     let userAnswers = new Array(QUIZ_QUESTIONS.length).fill(null);
+    let answerOrder = [];
     let lastAssessmentResult = null;
     let activeCatalogFilter = 0;
 
@@ -2385,6 +2147,14 @@
     function startAssessment() {
       currentQIdx = 0;
       userAnswers = new Array(QUIZ_QUESTIONS.length).fill(null);
+      answerOrder = QUIZ_QUESTIONS.map(question => {
+        const indices = question.options.map((_, index) => index);
+        for (let index = indices.length - 1; index > 0; index--) {
+          const swapWith = Math.floor(Math.random() * (index + 1));
+          [indices[index], indices[swapWith]] = [indices[swapWith], indices[index]];
+        }
+        return indices;
+      });
       document.getElementById('quizIntroCard').classList.add('hidden');
       document.getElementById('quizResultCard').classList.add('hidden');
       document.getElementById('quizActiveCard').classList.remove('hidden');
@@ -2401,7 +2171,8 @@
 
       const letters = ['A', 'B', 'C', 'D'];
       const container = document.getElementById('qOptionsContainer');
-      container.innerHTML = q.options.map((opt, idx) => {
+      container.innerHTML = answerOrder[currentQIdx].map((idx, displayIndex) => {
+        const opt = q.options[idx];
         const selected = userAnswers[currentQIdx] === idx;
         return `
           <button
@@ -2415,7 +2186,7 @@
           >
             <span class="w-6 h-6 mt-0.5 rounded-lg text-xs font-extrabold flex items-center justify-center shrink-0 ${
               selected ? 'bg-mzBlue text-white' : 'bg-slate-100 text-mzMuted'
-            }">${letters[idx]}</span>
+            }">${letters[displayIndex]}</span>
             <span class="text-sm leading-relaxed">${opt.text}</span>
           </button>
         `;
@@ -2424,7 +2195,7 @@
       document.getElementById('qPrevBtn').style.visibility = currentQIdx === 0 ? 'hidden' : 'visible';
       document.getElementById('qNextBtn').textContent =
         currentQIdx === QUIZ_QUESTIONS.length - 1
-          ? 'Prikaži mojo raven AI znanja in koristi →'
+          ? 'Prikažite svojo raven AI znanja in koristi →'
           : 'Naprej →';
     }
 
@@ -2776,6 +2547,7 @@
       const name = document.getElementById('inqName').value.trim();
       const company = document.getElementById('inqCompany').value.trim();
       const email = document.getElementById('inqEmail').value.trim();
+      const phone = document.getElementById('inqPhone').value.trim();
       const participants = document.getElementById('inqParticipants').value.trim();
       const message = document.getElementById('inqMessage').value.trim();
 
@@ -2783,27 +2555,24 @@
       body += `Kontaktna oseba: ${name || '-'}\n`;
       body += `Podjetje / organizacija: ${company || '-'}\n`;
       body += `Poslovna e-pošta: ${email || '-'}\n`;
+      body += `Telefon: ${phone}\n`;
       body += `Okvirno število udeležencev: ${participants || 'ni navedeno'}\n\n`;
       if (message) {
         body += `Opombe / rezultat preizkusa:\n${message}\n\n`;
       }
-      body += `Prosimo za pripravo korporativne ponudbe in predlog terminov.\nLep pozdrav`;
+      body += `Prosimo za pripravo korporativne ponudbe in informacije o objavljenem urniku.\nLep pozdrav`;
       return body;
     }
 
     function handleInquirySubmit(e) {
       e.preventDefault();
-      const company = document.getElementById('inqCompany').value.trim() || 'Podjetje';
-      const subject = encodeURIComponent(`Povpraševanje: AI Akademija (24 × 45 min) – ${company}`);
+      const company = document.getElementById('inqCompany').value.trim();
+      const subject = encodeURIComponent(`Povpraševanje za AI Akademijo – ${company}`);
       const body = encodeURIComponent(buildInquiryBody());
       const mailtoHref = `mailto:sales@housing.si?subject=${subject}&body=${body}`;
-
-      const linkEl = document.getElementById('directMailtoLink');
-      linkEl.setAttribute('href', mailtoHref);
+      document.getElementById('directMailtoLink').href = mailtoHref;
       document.getElementById('inquiryConfirmation').classList.remove('hidden');
-
       window.location.href = mailtoHref;
-      showToast('E-pošta za sales@housing.si je pripravljena.');
     }
 
     function copyInquiryToClipboard() {
@@ -2823,5 +2592,12 @@
       document.body.removeChild(tempArea);
     }
   </script>
+<script>
+const previewOptions = new URLSearchParams(location.search);
+document.body.classList.add(previewOptions.get('design') === 'b' ? 'direction-b' : 'direction-a');
+if (previewOptions.get('copy') === 'proposal') {
+  document.getElementById('hero-copy').textContent = 'Pomagajte zaposlenim hitreje pripraviti poročila, analize in ponudbe ter varno uporabljati AI pri vsakodnevnem delu. Podjetje dobi dostop do vseh 24 praktičnih delavnic, vsak zaposleni pa se lahko pridruži tistim, ki mu pri delu najbolj koristijo.';
+}
+</script>
 </body>
 </html>
